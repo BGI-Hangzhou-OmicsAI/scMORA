@@ -1,0 +1,6 @@
+category	Astrocyte	OPC	Oligodendrocyte	total
+strict	23	49	21	93
+direction_only	6	13	4	23
+RNA_only	5	5	4	14
+ATAC_only	1	14	1	16
+neither	10	9	1	20

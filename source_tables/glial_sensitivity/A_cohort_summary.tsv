@@ -1,0 +1,6 @@
+study_id	study_code	species	context	selected_libraries	complete_libraries	glial_cells	Astrocyte	Oligodendrocyte	OPC
+GSE193688	H1	Human	Unaffected midbrain	19	17	35319	2762	29723	2834
+GSE212630	H2	Human	Control dlPFC	7	7	15156	2980	10902	1274
+GSE272082	H3	Human	Control PFC	5	3	1839	716	697	426
+GSE267831	M1	Mouse	Substantia nigra	8	8	33845	1095	31482	1268
+GSE276656	M2	Mouse	mPFC, WT GFP controls	3	2	1507	238	1042	227

@@ -1,0 +1,25 @@
+group	metric	stage	libraries	minimum	q25	median	q75	maximum
+All	rna_n_genes	before	1520	1.0	1180.25	1956.0	2744.625	7125.0
+All	rna_n_genes	after	1520	244.0	1367.625	2080.0	2929.75	7251.0
+All	atac_n_peaks	before	1520	2.0	2613.25	4435.5	6911.75	38185.0
+All	atac_n_peaks	after	1520	608.0	3220.875	5175.0	7555.75	40011.0
+Human	rna_n_genes	before	909	1.0	1262.0	2030.0	2951.0	7125.0
+Human	rna_n_genes	after	909	349.0	1494.0	2195.0	3094.0	7251.0
+Human	atac_n_peaks	before	909	9.0	2419.0	4172.0	6426.0	38185.0
+Human	atac_n_peaks	after	909	608.0	3046.5	4960.0	7242.0	40011.0
+Mouse	rna_n_genes	before	412	2.0	1344.75	2017.5	2638.875	7002.0
+Mouse	rna_n_genes	after	412	244.0	1530.5	2089.5	2717.25	7179.0
+Mouse	atac_n_peaks	before	412	2.0	3612.25	5500.5	8219.75	25926.0
+Mouse	atac_n_peaks	after	412	1090.0	4332.25	6289.5	9131.5	29835.5
+Other mammals	rna_n_genes	before	74	537.5	1725.5	2134.5	2590.0	4053.0
+Other mammals	rna_n_genes	after	74	984.0	1866.25	2272.0	2758.875	4326.5
+Other mammals	atac_n_peaks	before	74	91.5	1702.25	2981.75	5202.375	12875.0
+Other mammals	atac_n_peaks	after	74	657.0	2398.75	3571.0	5863.25	12981.5
+Other animals	rna_n_genes	before	90	412.5	668.5	1051.0	1592.25	3840.5
+Other animals	rna_n_genes	after	90	444.0	703.25	1103.0	1612.5	3874.0
+Other animals	atac_n_peaks	before	90	683.0	2308.0	3817.25	5551.125	12748.0
+Other animals	atac_n_peaks	after	90	1351.0	2696.5	4123.0	6002.0	13306.0
+Plants	rna_n_genes	before	35	410.0	553.5	972.0	1442.25	2587.0
+Plants	rna_n_genes	after	35	436.0	767.5	1064.0	1534.75	2723.0
+Plants	atac_n_peaks	before	35	206.0	2417.5	3905.5	8107.5	15148.0
+Plants	atac_n_peaks	after	35	2264.0	3532.5	5092.0	9165.75	16908.0

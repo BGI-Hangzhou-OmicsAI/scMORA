@@ -1,0 +1,4 @@
+﻿cohort	evaluated_source_files	accepted_cells_before	cells_after_count_QC	removed_cells	retention_percent
+qc_legacy_human	241	1902761	1473675	429086	77.44929604926736
+qc_new_human	661	5322078	4349814	972264	81.73149660715232
+qc_other	551	4657422	3833027	824395	82.2993278255653

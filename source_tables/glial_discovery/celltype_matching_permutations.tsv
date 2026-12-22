@@ -1,0 +1,13 @@
+modality	mapping	mean_match_score	identity
+rna	Astrocyte -> Astrocyte;Oligodendrocyte -> Oligodendrocyte;OPC -> OPC	0.46996928226097917	True
+rna	Astrocyte -> Astrocyte;Oligodendrocyte -> OPC;OPC -> Oligodendrocyte	-0.04735259101105884	False
+rna	Astrocyte -> Oligodendrocyte;Oligodendrocyte -> Astrocyte;OPC -> OPC	0.043412943142255724	False
+rna	Astrocyte -> Oligodendrocyte;Oligodendrocyte -> OPC;OPC -> Astrocyte	-0.17134131449045195	False
+rna	Astrocyte -> OPC;Oligodendrocyte -> Astrocyte;OPC -> Oligodendrocyte	-0.2519118587063253	False
+rna	Astrocyte -> OPC;Oligodendrocyte -> Oligodendrocyte;OPC -> Astrocyte	0.05065575693300504	False
+atac	Astrocyte -> Astrocyte;Oligodendrocyte -> Oligodendrocyte;OPC -> OPC	0.33709565256468493	True
+atac	Astrocyte -> Astrocyte;Oligodendrocyte -> OPC;OPC -> Oligodendrocyte	-0.022791274885290414	False
+atac	Astrocyte -> Oligodendrocyte;Oligodendrocyte -> Astrocyte;OPC -> OPC	0.02136720346002698	False
+atac	Astrocyte -> Oligodendrocyte;Oligodendrocyte -> OPC;OPC -> Astrocyte	-0.0959960909890855	False
+atac	Astrocyte -> OPC;Oligodendrocyte -> Astrocyte;OPC -> Oligodendrocyte	-0.2288124866915492	False
+atac	Astrocyte -> OPC;Oligodendrocyte -> Oligodendrocyte;OPC -> Astrocyte	0.013711146309313702	False

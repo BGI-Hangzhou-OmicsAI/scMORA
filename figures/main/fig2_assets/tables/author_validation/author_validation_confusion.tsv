@@ -1,0 +1,1376 @@
+scope	group	author_major	scmora_major	cells
+panel	All	B cell	B cell	4137
+panel	All	B cell	Endothelial cell	3
+panel	All	B cell	Epithelial cell	28
+panel	All	B cell	Immune cell	1
+panel	All	B cell	Mesenchymal cell	7
+panel	All	B cell	Muscle cell	5
+panel	All	B cell	Myeloid cell	150
+panel	All	B cell	Natural killer cell	503
+panel	All	B cell	T cell	1125
+panel	All	Endothelial cell	Endothelial cell	16018
+panel	All	Endothelial cell	Epithelial cell	1262
+panel	All	Endothelial cell	Glial cell	113
+panel	All	Endothelial cell	Mesenchymal cell	1573
+panel	All	Endothelial cell	Muscle cell	676
+panel	All	Endothelial cell	Myeloid cell	92
+panel	All	Endothelial cell	Neural lineage cell	5
+panel	All	Endothelial cell	Neuron	69
+panel	All	Endothelial cell	T cell	5
+panel	All	Endothelial cell	Unresolved	171
+panel	All	Epithelial cell	B cell	1
+panel	All	Epithelial cell	Endothelial cell	451
+panel	All	Epithelial cell	Epithelial cell	98569
+panel	All	Epithelial cell	Glial cell	156
+panel	All	Epithelial cell	Mesenchymal cell	143
+panel	All	Epithelial cell	Muscle cell	89
+panel	All	Epithelial cell	Myeloid cell	30
+panel	All	Epithelial cell	T cell	8
+panel	All	Epithelial cell	Unresolved	881
+panel	All	Glial cell	Endothelial cell	25
+panel	All	Glial cell	Epithelial cell	2
+panel	All	Glial cell	Glial cell	26165
+panel	All	Glial cell	Mesenchymal cell	59
+panel	All	Glial cell	Muscle cell	55
+panel	All	Glial cell	Myeloid cell	5
+panel	All	Glial cell	Neural lineage cell	285
+panel	All	Glial cell	Neuron	241
+panel	All	Glial cell	Unresolved	1
+panel	All	Hematopoietic progenitor cell	B cell	129
+panel	All	Hematopoietic progenitor cell	Hematopoietic progenitor cell	22362
+panel	All	Hematopoietic progenitor cell	Myeloid cell	447
+panel	All	Hematopoietic progenitor cell	Unresolved	744
+panel	All	Mesenchymal cell	B cell	1
+panel	All	Mesenchymal cell	Endothelial cell	427
+panel	All	Mesenchymal cell	Epithelial cell	279
+panel	All	Mesenchymal cell	Glial cell	24
+panel	All	Mesenchymal cell	Mesenchymal cell	8430
+panel	All	Mesenchymal cell	Muscle cell	541
+panel	All	Mesenchymal cell	Myeloid cell	90
+panel	All	Mesenchymal cell	Natural killer cell	2
+panel	All	Mesenchymal cell	Neural lineage cell	2
+panel	All	Mesenchymal cell	Neuron	9
+panel	All	Mesenchymal cell	T cell	13
+panel	All	Mesenchymal cell	Unresolved	38
+panel	All	Muscle cell	Endothelial cell	83
+panel	All	Muscle cell	Epithelial cell	3
+panel	All	Muscle cell	Immune cell	2
+panel	All	Muscle cell	Mesenchymal cell	239
+panel	All	Muscle cell	Muscle cell	8982
+panel	All	Muscle cell	Myeloid cell	93
+panel	All	Muscle cell	Natural killer cell	1
+panel	All	Muscle cell	Unresolved	7
+panel	All	Myeloid cell	B cell	45
+panel	All	Myeloid cell	Endothelial cell	196
+panel	All	Myeloid cell	Epithelial cell	40
+panel	All	Myeloid cell	Glial cell	490
+panel	All	Myeloid cell	Hematopoietic progenitor cell	6
+panel	All	Myeloid cell	Immune cell	8
+panel	All	Myeloid cell	Mesenchymal cell	786
+panel	All	Myeloid cell	Muscle cell	402
+panel	All	Myeloid cell	Myeloid cell	7226
+panel	All	Myeloid cell	Natural killer cell	7
+panel	All	Myeloid cell	Neural lineage cell	253
+panel	All	Myeloid cell	Neuron	106
+panel	All	Myeloid cell	T cell	294
+panel	All	Myeloid cell	Unresolved	104
+panel	All	Natural killer cell	B cell	21
+panel	All	Natural killer cell	Myeloid cell	8
+panel	All	Natural killer cell	Natural killer cell	6771
+panel	All	Natural killer cell	T cell	639
+panel	All	Neuron	Endothelial cell	8
+panel	All	Neuron	Glial cell	450
+panel	All	Neuron	Mesenchymal cell	5
+panel	All	Neuron	Myeloid cell	6
+panel	All	Neuron	Neural lineage cell	207
+panel	All	Neuron	Neuron	30954
+panel	All	T cell	B cell	28
+panel	All	T cell	Endothelial cell	6
+panel	All	T cell	Epithelial cell	42
+panel	All	T cell	Mesenchymal cell	1
+panel	All	T cell	Myeloid cell	87
+panel	All	T cell	Natural killer cell	2433
+panel	All	T cell	T cell	41662
+panel	All	T cell	Unresolved	1
+species	Homo_sapiens	B cell	B cell	4048
+species	Homo_sapiens	B cell	Endothelial cell	1
+species	Homo_sapiens	B cell	Epithelial cell	1
+species	Homo_sapiens	B cell	Immune cell	1
+species	Homo_sapiens	B cell	Mesenchymal cell	7
+species	Homo_sapiens	B cell	Muscle cell	5
+species	Homo_sapiens	B cell	Myeloid cell	8
+species	Homo_sapiens	B cell	Natural killer cell	503
+species	Homo_sapiens	B cell	T cell	1124
+species	Homo_sapiens	Endothelial cell	Endothelial cell	3480
+species	Homo_sapiens	Endothelial cell	Epithelial cell	8
+species	Homo_sapiens	Endothelial cell	Glial cell	113
+species	Homo_sapiens	Endothelial cell	Mesenchymal cell	1573
+species	Homo_sapiens	Endothelial cell	Muscle cell	676
+species	Homo_sapiens	Endothelial cell	Myeloid cell	90
+species	Homo_sapiens	Endothelial cell	Neural lineage cell	5
+species	Homo_sapiens	Endothelial cell	Neuron	69
+species	Homo_sapiens	Endothelial cell	T cell	4
+species	Homo_sapiens	Endothelial cell	Unresolved	170
+species	Homo_sapiens	Epithelial cell	Endothelial cell	11
+species	Homo_sapiens	Epithelial cell	Epithelial cell	114
+species	Homo_sapiens	Epithelial cell	Mesenchymal cell	71
+species	Homo_sapiens	Epithelial cell	Muscle cell	89
+species	Homo_sapiens	Epithelial cell	Myeloid cell	2
+species	Homo_sapiens	Epithelial cell	Unresolved	3
+species	Homo_sapiens	Glial cell	Endothelial cell	25
+species	Homo_sapiens	Glial cell	Epithelial cell	2
+species	Homo_sapiens	Glial cell	Glial cell	26165
+species	Homo_sapiens	Glial cell	Mesenchymal cell	59
+species	Homo_sapiens	Glial cell	Muscle cell	55
+species	Homo_sapiens	Glial cell	Myeloid cell	5
+species	Homo_sapiens	Glial cell	Neural lineage cell	285
+species	Homo_sapiens	Glial cell	Neuron	241
+species	Homo_sapiens	Glial cell	Unresolved	1
+species	Homo_sapiens	Hematopoietic progenitor cell	B cell	129
+species	Homo_sapiens	Hematopoietic progenitor cell	Hematopoietic progenitor cell	22362
+species	Homo_sapiens	Hematopoietic progenitor cell	Myeloid cell	447
+species	Homo_sapiens	Hematopoietic progenitor cell	Unresolved	744
+species	Homo_sapiens	Mesenchymal cell	Endothelial cell	409
+species	Homo_sapiens	Mesenchymal cell	Epithelial cell	6
+species	Homo_sapiens	Mesenchymal cell	Glial cell	24
+species	Homo_sapiens	Mesenchymal cell	Mesenchymal cell	5932
+species	Homo_sapiens	Mesenchymal cell	Muscle cell	541
+species	Homo_sapiens	Mesenchymal cell	Myeloid cell	68
+species	Homo_sapiens	Mesenchymal cell	Natural killer cell	2
+species	Homo_sapiens	Mesenchymal cell	Neural lineage cell	2
+species	Homo_sapiens	Mesenchymal cell	Neuron	9
+species	Homo_sapiens	Mesenchymal cell	T cell	10
+species	Homo_sapiens	Mesenchymal cell	Unresolved	38
+species	Homo_sapiens	Muscle cell	Endothelial cell	83
+species	Homo_sapiens	Muscle cell	Epithelial cell	3
+species	Homo_sapiens	Muscle cell	Immune cell	2
+species	Homo_sapiens	Muscle cell	Mesenchymal cell	239
+species	Homo_sapiens	Muscle cell	Muscle cell	8982
+species	Homo_sapiens	Muscle cell	Myeloid cell	93
+species	Homo_sapiens	Muscle cell	Natural killer cell	1
+species	Homo_sapiens	Muscle cell	Unresolved	7
+species	Homo_sapiens	Myeloid cell	B cell	30
+species	Homo_sapiens	Myeloid cell	Endothelial cell	189
+species	Homo_sapiens	Myeloid cell	Epithelial cell	4
+species	Homo_sapiens	Myeloid cell	Glial cell	490
+species	Homo_sapiens	Myeloid cell	Hematopoietic progenitor cell	6
+species	Homo_sapiens	Myeloid cell	Immune cell	8
+species	Homo_sapiens	Myeloid cell	Mesenchymal cell	785
+species	Homo_sapiens	Myeloid cell	Muscle cell	402
+species	Homo_sapiens	Myeloid cell	Myeloid cell	5516
+species	Homo_sapiens	Myeloid cell	Natural killer cell	7
+species	Homo_sapiens	Myeloid cell	Neural lineage cell	253
+species	Homo_sapiens	Myeloid cell	Neuron	106
+species	Homo_sapiens	Myeloid cell	T cell	294
+species	Homo_sapiens	Myeloid cell	Unresolved	103
+species	Homo_sapiens	Natural killer cell	B cell	21
+species	Homo_sapiens	Natural killer cell	Myeloid cell	8
+species	Homo_sapiens	Natural killer cell	Natural killer cell	6771
+species	Homo_sapiens	Natural killer cell	T cell	639
+species	Homo_sapiens	Neuron	Endothelial cell	8
+species	Homo_sapiens	Neuron	Glial cell	450
+species	Homo_sapiens	Neuron	Mesenchymal cell	3
+species	Homo_sapiens	Neuron	Myeloid cell	6
+species	Homo_sapiens	Neuron	Neural lineage cell	207
+species	Homo_sapiens	Neuron	Neuron	26248
+species	Homo_sapiens	T cell	B cell	28
+species	Homo_sapiens	T cell	Myeloid cell	8
+species	Homo_sapiens	T cell	Natural killer cell	2433
+species	Homo_sapiens	T cell	T cell	41249
+species	Mus_musculus	B cell	B cell	89
+species	Mus_musculus	B cell	Endothelial cell	2
+species	Mus_musculus	B cell	Epithelial cell	27
+species	Mus_musculus	B cell	Myeloid cell	142
+species	Mus_musculus	B cell	T cell	1
+species	Mus_musculus	Endothelial cell	Endothelial cell	12538
+species	Mus_musculus	Endothelial cell	Epithelial cell	1254
+species	Mus_musculus	Endothelial cell	Myeloid cell	2
+species	Mus_musculus	Endothelial cell	T cell	1
+species	Mus_musculus	Endothelial cell	Unresolved	1
+species	Mus_musculus	Epithelial cell	B cell	1
+species	Mus_musculus	Epithelial cell	Endothelial cell	440
+species	Mus_musculus	Epithelial cell	Epithelial cell	98455
+species	Mus_musculus	Epithelial cell	Glial cell	156
+species	Mus_musculus	Epithelial cell	Mesenchymal cell	72
+species	Mus_musculus	Epithelial cell	Myeloid cell	28
+species	Mus_musculus	Epithelial cell	T cell	8
+species	Mus_musculus	Epithelial cell	Unresolved	878
+species	Mus_musculus	Mesenchymal cell	B cell	1
+species	Mus_musculus	Mesenchymal cell	Endothelial cell	18
+species	Mus_musculus	Mesenchymal cell	Epithelial cell	273
+species	Mus_musculus	Mesenchymal cell	Mesenchymal cell	2498
+species	Mus_musculus	Mesenchymal cell	Myeloid cell	22
+species	Mus_musculus	Mesenchymal cell	T cell	3
+species	Mus_musculus	Myeloid cell	B cell	15
+species	Mus_musculus	Myeloid cell	Endothelial cell	7
+species	Mus_musculus	Myeloid cell	Epithelial cell	36
+species	Mus_musculus	Myeloid cell	Mesenchymal cell	1
+species	Mus_musculus	Myeloid cell	Myeloid cell	1710
+species	Mus_musculus	Myeloid cell	Unresolved	1
+species	Mus_musculus	Neuron	Mesenchymal cell	2
+species	Mus_musculus	Neuron	Neuron	4706
+species	Mus_musculus	T cell	Endothelial cell	6
+species	Mus_musculus	T cell	Epithelial cell	42
+species	Mus_musculus	T cell	Mesenchymal cell	1
+species	Mus_musculus	T cell	Myeloid cell	79
+species	Mus_musculus	T cell	T cell	413
+species	Mus_musculus	T cell	Unresolved	1
+study	GSE268494	B cell	B cell	89
+study	GSE268494	B cell	Endothelial cell	2
+study	GSE268494	B cell	Epithelial cell	27
+study	GSE268494	B cell	Myeloid cell	142
+study	GSE268494	B cell	T cell	1
+study	GSE268494	Endothelial cell	Endothelial cell	12538
+study	GSE268494	Endothelial cell	Epithelial cell	1254
+study	GSE268494	Endothelial cell	Myeloid cell	2
+study	GSE268494	Endothelial cell	T cell	1
+study	GSE268494	Endothelial cell	Unresolved	1
+study	GSE268494	Epithelial cell	B cell	1
+study	GSE268494	Epithelial cell	Endothelial cell	440
+study	GSE268494	Epithelial cell	Epithelial cell	98455
+study	GSE268494	Epithelial cell	Glial cell	156
+study	GSE268494	Epithelial cell	Mesenchymal cell	72
+study	GSE268494	Epithelial cell	Myeloid cell	28
+study	GSE268494	Epithelial cell	T cell	8
+study	GSE268494	Epithelial cell	Unresolved	878
+study	GSE268494	Mesenchymal cell	B cell	1
+study	GSE268494	Mesenchymal cell	Endothelial cell	18
+study	GSE268494	Mesenchymal cell	Epithelial cell	273
+study	GSE268494	Mesenchymal cell	Mesenchymal cell	2498
+study	GSE268494	Mesenchymal cell	Myeloid cell	22
+study	GSE268494	Mesenchymal cell	T cell	3
+study	GSE268494	Myeloid cell	B cell	15
+study	GSE268494	Myeloid cell	Endothelial cell	7
+study	GSE268494	Myeloid cell	Epithelial cell	36
+study	GSE268494	Myeloid cell	Mesenchymal cell	1
+study	GSE268494	Myeloid cell	Myeloid cell	1710
+study	GSE268494	Myeloid cell	Unresolved	1
+study	GSE268494	T cell	Endothelial cell	6
+study	GSE268494	T cell	Epithelial cell	42
+study	GSE268494	T cell	Mesenchymal cell	1
+study	GSE268494	T cell	Myeloid cell	79
+study	GSE268494	T cell	T cell	413
+study	GSE268494	T cell	Unresolved	1
+study	GSE268807	Endothelial cell	Endothelial cell	501
+study	GSE268807	Endothelial cell	Glial cell	113
+study	GSE268807	Endothelial cell	Mesenchymal cell	791
+study	GSE268807	Endothelial cell	Myeloid cell	18
+study	GSE268807	Endothelial cell	Neural lineage cell	5
+study	GSE268807	Endothelial cell	Neuron	69
+study	GSE268807	Endothelial cell	Unresolved	60
+study	GSE268807	Glial cell	Endothelial cell	2
+study	GSE268807	Glial cell	Glial cell	26165
+study	GSE268807	Glial cell	Mesenchymal cell	9
+study	GSE268807	Glial cell	Myeloid cell	3
+study	GSE268807	Glial cell	Neural lineage cell	285
+study	GSE268807	Glial cell	Neuron	241
+study	GSE268807	Mesenchymal cell	Endothelial cell	3
+study	GSE268807	Mesenchymal cell	Glial cell	24
+study	GSE268807	Mesenchymal cell	Mesenchymal cell	95
+study	GSE268807	Mesenchymal cell	Myeloid cell	2
+study	GSE268807	Mesenchymal cell	Neural lineage cell	2
+study	GSE268807	Mesenchymal cell	Neuron	9
+study	GSE268807	Myeloid cell	B cell	30
+study	GSE268807	Myeloid cell	Endothelial cell	1
+study	GSE268807	Myeloid cell	Glial cell	490
+study	GSE268807	Myeloid cell	Mesenchymal cell	2
+study	GSE268807	Myeloid cell	Myeloid cell	3445
+study	GSE268807	Myeloid cell	Neural lineage cell	253
+study	GSE268807	Myeloid cell	Neuron	106
+study	GSE268807	Myeloid cell	T cell	282
+study	GSE268807	Neuron	Endothelial cell	8
+study	GSE268807	Neuron	Glial cell	450
+study	GSE268807	Neuron	Mesenchymal cell	3
+study	GSE268807	Neuron	Myeloid cell	6
+study	GSE268807	Neuron	Neural lineage cell	207
+study	GSE268807	Neuron	Neuron	26248
+study	GSE270788	B cell	Endothelial cell	1
+study	GSE270788	B cell	Mesenchymal cell	7
+study	GSE270788	B cell	Muscle cell	5
+study	GSE270788	B cell	Myeloid cell	5
+study	GSE270788	B cell	T cell	1
+study	GSE270788	Endothelial cell	Endothelial cell	2979
+study	GSE270788	Endothelial cell	Epithelial cell	8
+study	GSE270788	Endothelial cell	Mesenchymal cell	782
+study	GSE270788	Endothelial cell	Muscle cell	676
+study	GSE270788	Endothelial cell	Myeloid cell	72
+study	GSE270788	Endothelial cell	T cell	4
+study	GSE270788	Endothelial cell	Unresolved	110
+study	GSE270788	Epithelial cell	Endothelial cell	11
+study	GSE270788	Epithelial cell	Epithelial cell	114
+study	GSE270788	Epithelial cell	Mesenchymal cell	71
+study	GSE270788	Epithelial cell	Muscle cell	89
+study	GSE270788	Epithelial cell	Myeloid cell	2
+study	GSE270788	Epithelial cell	Unresolved	3
+study	GSE270788	Glial cell	Endothelial cell	23
+study	GSE270788	Glial cell	Epithelial cell	2
+study	GSE270788	Glial cell	Mesenchymal cell	50
+study	GSE270788	Glial cell	Muscle cell	55
+study	GSE270788	Glial cell	Myeloid cell	2
+study	GSE270788	Glial cell	Unresolved	1
+study	GSE270788	Mesenchymal cell	Endothelial cell	406
+study	GSE270788	Mesenchymal cell	Epithelial cell	6
+study	GSE270788	Mesenchymal cell	Mesenchymal cell	5837
+study	GSE270788	Mesenchymal cell	Muscle cell	541
+study	GSE270788	Mesenchymal cell	Myeloid cell	66
+study	GSE270788	Mesenchymal cell	Natural killer cell	2
+study	GSE270788	Mesenchymal cell	T cell	10
+study	GSE270788	Mesenchymal cell	Unresolved	38
+study	GSE270788	Muscle cell	Endothelial cell	83
+study	GSE270788	Muscle cell	Epithelial cell	3
+study	GSE270788	Muscle cell	Immune cell	2
+study	GSE270788	Muscle cell	Mesenchymal cell	239
+study	GSE270788	Muscle cell	Muscle cell	8982
+study	GSE270788	Muscle cell	Myeloid cell	93
+study	GSE270788	Muscle cell	Natural killer cell	1
+study	GSE270788	Muscle cell	Unresolved	7
+study	GSE270788	Myeloid cell	Endothelial cell	188
+study	GSE270788	Myeloid cell	Epithelial cell	4
+study	GSE270788	Myeloid cell	Immune cell	8
+study	GSE270788	Myeloid cell	Mesenchymal cell	783
+study	GSE270788	Myeloid cell	Muscle cell	402
+study	GSE270788	Myeloid cell	Myeloid cell	1972
+study	GSE270788	Myeloid cell	Natural killer cell	7
+study	GSE270788	Myeloid cell	T cell	12
+study	GSE270788	Myeloid cell	Unresolved	12
+study	GSE287551	Neuron	Mesenchymal cell	2
+study	GSE287551	Neuron	Neuron	4706
+study	GSE290616	T cell	T cell	21274
+study	GSE317321	Hematopoietic progenitor cell	B cell	129
+study	GSE317321	Hematopoietic progenitor cell	Hematopoietic progenitor cell	22362
+study	GSE317321	Hematopoietic progenitor cell	Myeloid cell	447
+study	GSE317321	Hematopoietic progenitor cell	Unresolved	744
+study	GSE317321	Myeloid cell	Hematopoietic progenitor cell	6
+study	GSE317321	Myeloid cell	Myeloid cell	99
+study	GSE317321	Myeloid cell	Unresolved	91
+study	GSE319044	B cell	B cell	4048
+study	GSE319044	B cell	Epithelial cell	1
+study	GSE319044	B cell	Immune cell	1
+study	GSE319044	B cell	Myeloid cell	3
+study	GSE319044	B cell	Natural killer cell	503
+study	GSE319044	B cell	T cell	1123
+study	GSE319044	Natural killer cell	B cell	21
+study	GSE319044	Natural killer cell	Myeloid cell	8
+study	GSE319044	Natural killer cell	Natural killer cell	6771
+study	GSE319044	Natural killer cell	T cell	639
+study	GSE319044	T cell	B cell	28
+study	GSE319044	T cell	Myeloid cell	8
+study	GSE319044	T cell	Natural killer cell	2433
+study	GSE319044	T cell	T cell	19975
+study_tissue	GSE268494 / Kidney	B cell	B cell	89
+study_tissue	GSE268494 / Kidney	B cell	Endothelial cell	2
+study_tissue	GSE268494 / Kidney	B cell	Epithelial cell	27
+study_tissue	GSE268494 / Kidney	B cell	Myeloid cell	142
+study_tissue	GSE268494 / Kidney	B cell	T cell	1
+study_tissue	GSE268494 / Kidney	Endothelial cell	Endothelial cell	12538
+study_tissue	GSE268494 / Kidney	Endothelial cell	Epithelial cell	1254
+study_tissue	GSE268494 / Kidney	Endothelial cell	Myeloid cell	2
+study_tissue	GSE268494 / Kidney	Endothelial cell	T cell	1
+study_tissue	GSE268494 / Kidney	Endothelial cell	Unresolved	1
+study_tissue	GSE268494 / Kidney	Epithelial cell	B cell	1
+study_tissue	GSE268494 / Kidney	Epithelial cell	Endothelial cell	440
+study_tissue	GSE268494 / Kidney	Epithelial cell	Epithelial cell	98455
+study_tissue	GSE268494 / Kidney	Epithelial cell	Glial cell	156
+study_tissue	GSE268494 / Kidney	Epithelial cell	Mesenchymal cell	72
+study_tissue	GSE268494 / Kidney	Epithelial cell	Myeloid cell	28
+study_tissue	GSE268494 / Kidney	Epithelial cell	T cell	8
+study_tissue	GSE268494 / Kidney	Epithelial cell	Unresolved	878
+study_tissue	GSE268494 / Kidney	Mesenchymal cell	B cell	1
+study_tissue	GSE268494 / Kidney	Mesenchymal cell	Endothelial cell	18
+study_tissue	GSE268494 / Kidney	Mesenchymal cell	Epithelial cell	273
+study_tissue	GSE268494 / Kidney	Mesenchymal cell	Mesenchymal cell	2498
+study_tissue	GSE268494 / Kidney	Mesenchymal cell	Myeloid cell	22
+study_tissue	GSE268494 / Kidney	Mesenchymal cell	T cell	3
+study_tissue	GSE268494 / Kidney	Myeloid cell	B cell	15
+study_tissue	GSE268494 / Kidney	Myeloid cell	Endothelial cell	7
+study_tissue	GSE268494 / Kidney	Myeloid cell	Epithelial cell	36
+study_tissue	GSE268494 / Kidney	Myeloid cell	Mesenchymal cell	1
+study_tissue	GSE268494 / Kidney	Myeloid cell	Myeloid cell	1710
+study_tissue	GSE268494 / Kidney	Myeloid cell	Unresolved	1
+study_tissue	GSE268494 / Kidney	T cell	Endothelial cell	6
+study_tissue	GSE268494 / Kidney	T cell	Epithelial cell	42
+study_tissue	GSE268494 / Kidney	T cell	Mesenchymal cell	1
+study_tissue	GSE268494 / Kidney	T cell	Myeloid cell	79
+study_tissue	GSE268494 / Kidney	T cell	T cell	413
+study_tissue	GSE268494 / Kidney	T cell	Unresolved	1
+study_tissue	GSE268807 / cerebral cortex	Endothelial cell	Endothelial cell	501
+study_tissue	GSE268807 / cerebral cortex	Endothelial cell	Glial cell	113
+study_tissue	GSE268807 / cerebral cortex	Endothelial cell	Mesenchymal cell	791
+study_tissue	GSE268807 / cerebral cortex	Endothelial cell	Myeloid cell	18
+study_tissue	GSE268807 / cerebral cortex	Endothelial cell	Neural lineage cell	5
+study_tissue	GSE268807 / cerebral cortex	Endothelial cell	Neuron	69
+study_tissue	GSE268807 / cerebral cortex	Endothelial cell	Unresolved	60
+study_tissue	GSE268807 / cerebral cortex	Glial cell	Endothelial cell	2
+study_tissue	GSE268807 / cerebral cortex	Glial cell	Glial cell	26165
+study_tissue	GSE268807 / cerebral cortex	Glial cell	Mesenchymal cell	9
+study_tissue	GSE268807 / cerebral cortex	Glial cell	Myeloid cell	3
+study_tissue	GSE268807 / cerebral cortex	Glial cell	Neural lineage cell	285
+study_tissue	GSE268807 / cerebral cortex	Glial cell	Neuron	241
+study_tissue	GSE268807 / cerebral cortex	Mesenchymal cell	Endothelial cell	3
+study_tissue	GSE268807 / cerebral cortex	Mesenchymal cell	Glial cell	24
+study_tissue	GSE268807 / cerebral cortex	Mesenchymal cell	Mesenchymal cell	95
+study_tissue	GSE268807 / cerebral cortex	Mesenchymal cell	Myeloid cell	2
+study_tissue	GSE268807 / cerebral cortex	Mesenchymal cell	Neural lineage cell	2
+study_tissue	GSE268807 / cerebral cortex	Mesenchymal cell	Neuron	9
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	B cell	30
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	Endothelial cell	1
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	Glial cell	490
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	Mesenchymal cell	2
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	Myeloid cell	3445
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	Neural lineage cell	253
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	Neuron	106
+study_tissue	GSE268807 / cerebral cortex	Myeloid cell	T cell	282
+study_tissue	GSE268807 / cerebral cortex	Neuron	Endothelial cell	8
+study_tissue	GSE268807 / cerebral cortex	Neuron	Glial cell	450
+study_tissue	GSE268807 / cerebral cortex	Neuron	Mesenchymal cell	3
+study_tissue	GSE268807 / cerebral cortex	Neuron	Myeloid cell	6
+study_tissue	GSE268807 / cerebral cortex	Neuron	Neural lineage cell	207
+study_tissue	GSE268807 / cerebral cortex	Neuron	Neuron	26248
+study_tissue	GSE270788 / Heart	B cell	Endothelial cell	1
+study_tissue	GSE270788 / Heart	B cell	Mesenchymal cell	7
+study_tissue	GSE270788 / Heart	B cell	Muscle cell	5
+study_tissue	GSE270788 / Heart	B cell	Myeloid cell	5
+study_tissue	GSE270788 / Heart	B cell	T cell	1
+study_tissue	GSE270788 / Heart	Endothelial cell	Endothelial cell	2979
+study_tissue	GSE270788 / Heart	Endothelial cell	Epithelial cell	8
+study_tissue	GSE270788 / Heart	Endothelial cell	Mesenchymal cell	782
+study_tissue	GSE270788 / Heart	Endothelial cell	Muscle cell	676
+study_tissue	GSE270788 / Heart	Endothelial cell	Myeloid cell	72
+study_tissue	GSE270788 / Heart	Endothelial cell	T cell	4
+study_tissue	GSE270788 / Heart	Endothelial cell	Unresolved	110
+study_tissue	GSE270788 / Heart	Epithelial cell	Endothelial cell	11
+study_tissue	GSE270788 / Heart	Epithelial cell	Epithelial cell	114
+study_tissue	GSE270788 / Heart	Epithelial cell	Mesenchymal cell	71
+study_tissue	GSE270788 / Heart	Epithelial cell	Muscle cell	89
+study_tissue	GSE270788 / Heart	Epithelial cell	Myeloid cell	2
+study_tissue	GSE270788 / Heart	Epithelial cell	Unresolved	3
+study_tissue	GSE270788 / Heart	Glial cell	Endothelial cell	23
+study_tissue	GSE270788 / Heart	Glial cell	Epithelial cell	2
+study_tissue	GSE270788 / Heart	Glial cell	Mesenchymal cell	50
+study_tissue	GSE270788 / Heart	Glial cell	Muscle cell	55
+study_tissue	GSE270788 / Heart	Glial cell	Myeloid cell	2
+study_tissue	GSE270788 / Heart	Glial cell	Unresolved	1
+study_tissue	GSE270788 / Heart	Mesenchymal cell	Endothelial cell	406
+study_tissue	GSE270788 / Heart	Mesenchymal cell	Epithelial cell	6
+study_tissue	GSE270788 / Heart	Mesenchymal cell	Mesenchymal cell	5837
+study_tissue	GSE270788 / Heart	Mesenchymal cell	Muscle cell	541
+study_tissue	GSE270788 / Heart	Mesenchymal cell	Myeloid cell	66
+study_tissue	GSE270788 / Heart	Mesenchymal cell	Natural killer cell	2
+study_tissue	GSE270788 / Heart	Mesenchymal cell	T cell	10
+study_tissue	GSE270788 / Heart	Mesenchymal cell	Unresolved	38
+study_tissue	GSE270788 / Heart	Muscle cell	Endothelial cell	83
+study_tissue	GSE270788 / Heart	Muscle cell	Epithelial cell	3
+study_tissue	GSE270788 / Heart	Muscle cell	Immune cell	2
+study_tissue	GSE270788 / Heart	Muscle cell	Mesenchymal cell	239
+study_tissue	GSE270788 / Heart	Muscle cell	Muscle cell	8982
+study_tissue	GSE270788 / Heart	Muscle cell	Myeloid cell	93
+study_tissue	GSE270788 / Heart	Muscle cell	Natural killer cell	1
+study_tissue	GSE270788 / Heart	Muscle cell	Unresolved	7
+study_tissue	GSE270788 / Heart	Myeloid cell	Endothelial cell	188
+study_tissue	GSE270788 / Heart	Myeloid cell	Epithelial cell	4
+study_tissue	GSE270788 / Heart	Myeloid cell	Immune cell	8
+study_tissue	GSE270788 / Heart	Myeloid cell	Mesenchymal cell	783
+study_tissue	GSE270788 / Heart	Myeloid cell	Muscle cell	402
+study_tissue	GSE270788 / Heart	Myeloid cell	Myeloid cell	1972
+study_tissue	GSE270788 / Heart	Myeloid cell	Natural killer cell	7
+study_tissue	GSE270788 / Heart	Myeloid cell	T cell	12
+study_tissue	GSE270788 / Heart	Myeloid cell	Unresolved	12
+study_tissue	GSE287551 / DRG	Neuron	Mesenchymal cell	2
+study_tissue	GSE287551 / DRG	Neuron	Neuron	4706
+study_tissue	GSE290616 / colorectal tissue	T cell	T cell	21274
+study_tissue	GSE317321 / cord blood	Hematopoietic progenitor cell	B cell	129
+study_tissue	GSE317321 / cord blood	Hematopoietic progenitor cell	Hematopoietic progenitor cell	22362
+study_tissue	GSE317321 / cord blood	Hematopoietic progenitor cell	Myeloid cell	447
+study_tissue	GSE317321 / cord blood	Hematopoietic progenitor cell	Unresolved	744
+study_tissue	GSE317321 / cord blood	Myeloid cell	Hematopoietic progenitor cell	6
+study_tissue	GSE317321 / cord blood	Myeloid cell	Myeloid cell	99
+study_tissue	GSE317321 / cord blood	Myeloid cell	Unresolved	91
+study_tissue	GSE319044 / Lung	B cell	B cell	2689
+study_tissue	GSE319044 / Lung	B cell	Epithelial cell	1
+study_tissue	GSE319044 / Lung	B cell	Immune cell	1
+study_tissue	GSE319044 / Lung	B cell	Myeloid cell	3
+study_tissue	GSE319044 / Lung	B cell	Natural killer cell	498
+study_tissue	GSE319044 / Lung	B cell	T cell	1021
+study_tissue	GSE319044 / Lung	Natural killer cell	B cell	18
+study_tissue	GSE319044 / Lung	Natural killer cell	Myeloid cell	8
+study_tissue	GSE319044 / Lung	Natural killer cell	Natural killer cell	6770
+study_tissue	GSE319044 / Lung	Natural killer cell	T cell	632
+study_tissue	GSE319044 / Lung	T cell	B cell	20
+study_tissue	GSE319044 / Lung	T cell	Myeloid cell	8
+study_tissue	GSE319044 / Lung	T cell	Natural killer cell	2431
+study_tissue	GSE319044 / Lung	T cell	T cell	19238
+study_tissue	GSE319044 / Spleen	B cell	B cell	1359
+study_tissue	GSE319044 / Spleen	B cell	Natural killer cell	5
+study_tissue	GSE319044 / Spleen	B cell	T cell	102
+study_tissue	GSE319044 / Spleen	Natural killer cell	B cell	3
+study_tissue	GSE319044 / Spleen	Natural killer cell	Natural killer cell	1
+study_tissue	GSE319044 / Spleen	Natural killer cell	T cell	7
+study_tissue	GSE319044 / Spleen	T cell	B cell	8
+study_tissue	GSE319044 / Spleen	T cell	Natural killer cell	2
+study_tissue	GSE319044 / Spleen	T cell	T cell	737
+library	DATASET_003aada9c80b94bd5c87	Endothelial cell	Glial cell	1
+library	DATASET_003aada9c80b94bd5c87	Endothelial cell	Myeloid cell	17
+library	DATASET_003aada9c80b94bd5c87	Glial cell	Glial cell	981
+library	DATASET_003aada9c80b94bd5c87	Glial cell	Myeloid cell	1
+library	DATASET_003aada9c80b94bd5c87	Glial cell	Neural lineage cell	3
+library	DATASET_003aada9c80b94bd5c87	Glial cell	Neuron	4
+library	DATASET_003aada9c80b94bd5c87	Mesenchymal cell	Myeloid cell	2
+library	DATASET_003aada9c80b94bd5c87	Myeloid cell	Myeloid cell	47
+library	DATASET_003aada9c80b94bd5c87	Myeloid cell	Neuron	1
+library	DATASET_003aada9c80b94bd5c87	Neuron	Glial cell	11
+library	DATASET_003aada9c80b94bd5c87	Neuron	Neuron	532
+library	DATASET_013d216e2bb730d1b4a6	B cell	B cell	428
+library	DATASET_013d216e2bb730d1b4a6	B cell	Epithelial cell	1
+library	DATASET_013d216e2bb730d1b4a6	B cell	Myeloid cell	3
+library	DATASET_013d216e2bb730d1b4a6	B cell	Natural killer cell	227
+library	DATASET_013d216e2bb730d1b4a6	B cell	T cell	185
+library	DATASET_013d216e2bb730d1b4a6	Natural killer cell	B cell	9
+library	DATASET_013d216e2bb730d1b4a6	Natural killer cell	Myeloid cell	4
+library	DATASET_013d216e2bb730d1b4a6	Natural killer cell	Natural killer cell	1638
+library	DATASET_013d216e2bb730d1b4a6	Natural killer cell	T cell	206
+library	DATASET_013d216e2bb730d1b4a6	T cell	B cell	5
+library	DATASET_013d216e2bb730d1b4a6	T cell	Myeloid cell	1
+library	DATASET_013d216e2bb730d1b4a6	T cell	Natural killer cell	691
+library	DATASET_013d216e2bb730d1b4a6	T cell	T cell	1922
+library	DATASET_049a646f7e0402c6f851	T cell	T cell	5728
+library	DATASET_04f8c8d3fd810eb1b072	B cell	B cell	388
+library	DATASET_04f8c8d3fd810eb1b072	B cell	Natural killer cell	220
+library	DATASET_04f8c8d3fd810eb1b072	B cell	T cell	31
+library	DATASET_04f8c8d3fd810eb1b072	Natural killer cell	B cell	7
+library	DATASET_04f8c8d3fd810eb1b072	Natural killer cell	Natural killer cell	1073
+library	DATASET_04f8c8d3fd810eb1b072	Natural killer cell	T cell	118
+library	DATASET_04f8c8d3fd810eb1b072	T cell	B cell	7
+library	DATASET_04f8c8d3fd810eb1b072	T cell	Myeloid cell	4
+library	DATASET_04f8c8d3fd810eb1b072	T cell	Natural killer cell	1623
+library	DATASET_04f8c8d3fd810eb1b072	T cell	T cell	4036
+library	DATASET_0902ed11bd319ea5dadc	Endothelial cell	Endothelial cell	334
+library	DATASET_0902ed11bd319ea5dadc	Endothelial cell	Mesenchymal cell	60
+library	DATASET_0902ed11bd319ea5dadc	Endothelial cell	Muscle cell	28
+library	DATASET_0902ed11bd319ea5dadc	Endothelial cell	Myeloid cell	20
+library	DATASET_0902ed11bd319ea5dadc	Epithelial cell	Mesenchymal cell	9
+library	DATASET_0902ed11bd319ea5dadc	Epithelial cell	Muscle cell	6
+library	DATASET_0902ed11bd319ea5dadc	Glial cell	Mesenchymal cell	7
+library	DATASET_0902ed11bd319ea5dadc	Glial cell	Muscle cell	2
+library	DATASET_0902ed11bd319ea5dadc	Glial cell	Myeloid cell	1
+library	DATASET_0902ed11bd319ea5dadc	Mesenchymal cell	Endothelial cell	27
+library	DATASET_0902ed11bd319ea5dadc	Mesenchymal cell	Mesenchymal cell	999
+library	DATASET_0902ed11bd319ea5dadc	Mesenchymal cell	Muscle cell	95
+library	DATASET_0902ed11bd319ea5dadc	Mesenchymal cell	Myeloid cell	11
+library	DATASET_0902ed11bd319ea5dadc	Muscle cell	Endothelial cell	2
+library	DATASET_0902ed11bd319ea5dadc	Muscle cell	Mesenchymal cell	14
+library	DATASET_0902ed11bd319ea5dadc	Muscle cell	Muscle cell	502
+library	DATASET_0902ed11bd319ea5dadc	Muscle cell	Myeloid cell	1
+library	DATASET_0902ed11bd319ea5dadc	Myeloid cell	Endothelial cell	6
+library	DATASET_0902ed11bd319ea5dadc	Myeloid cell	Mesenchymal cell	68
+library	DATASET_0902ed11bd319ea5dadc	Myeloid cell	Muscle cell	23
+library	DATASET_0902ed11bd319ea5dadc	Myeloid cell	Myeloid cell	286
+library	DATASET_09e1c45fc4119067432c	B cell	B cell	24
+library	DATASET_09e1c45fc4119067432c	B cell	Natural killer cell	4
+library	DATASET_09e1c45fc4119067432c	Natural killer cell	B cell	1
+library	DATASET_09e1c45fc4119067432c	Natural killer cell	T cell	1
+library	DATASET_09e1c45fc4119067432c	T cell	Natural killer cell	1
+library	DATASET_0b1458362f6fef52f6f4	B cell	Endothelial cell	1
+library	DATASET_0b1458362f6fef52f6f4	B cell	Epithelial cell	1
+library	DATASET_0b1458362f6fef52f6f4	B cell	Myeloid cell	25
+library	DATASET_0b1458362f6fef52f6f4	Endothelial cell	Endothelial cell	879
+library	DATASET_0b1458362f6fef52f6f4	Endothelial cell	Epithelial cell	120
+library	DATASET_0b1458362f6fef52f6f4	Epithelial cell	Endothelial cell	42
+library	DATASET_0b1458362f6fef52f6f4	Epithelial cell	Epithelial cell	6195
+library	DATASET_0b1458362f6fef52f6f4	Epithelial cell	Glial cell	69
+library	DATASET_0b1458362f6fef52f6f4	Epithelial cell	Mesenchymal cell	8
+library	DATASET_0b1458362f6fef52f6f4	Mesenchymal cell	Epithelial cell	7
+library	DATASET_0b1458362f6fef52f6f4	Mesenchymal cell	Mesenchymal cell	108
+library	DATASET_0b1458362f6fef52f6f4	Mesenchymal cell	Myeloid cell	5
+library	DATASET_0b1458362f6fef52f6f4	Myeloid cell	Epithelial cell	3
+library	DATASET_0b1458362f6fef52f6f4	Myeloid cell	Myeloid cell	106
+library	DATASET_0b1458362f6fef52f6f4	T cell	Epithelial cell	24
+library	DATASET_0b1458362f6fef52f6f4	T cell	Mesenchymal cell	1
+library	DATASET_134b3fb4424d7b280dff	B cell	Epithelial cell	3
+library	DATASET_134b3fb4424d7b280dff	B cell	Myeloid cell	10
+library	DATASET_134b3fb4424d7b280dff	Endothelial cell	Endothelial cell	858
+library	DATASET_134b3fb4424d7b280dff	Endothelial cell	Epithelial cell	130
+library	DATASET_134b3fb4424d7b280dff	Epithelial cell	Endothelial cell	4
+library	DATASET_134b3fb4424d7b280dff	Epithelial cell	Epithelial cell	5913
+library	DATASET_134b3fb4424d7b280dff	Epithelial cell	Unresolved	52
+library	DATASET_134b3fb4424d7b280dff	Mesenchymal cell	Epithelial cell	15
+library	DATASET_134b3fb4424d7b280dff	Mesenchymal cell	Mesenchymal cell	97
+library	DATASET_134b3fb4424d7b280dff	Myeloid cell	Endothelial cell	1
+library	DATASET_134b3fb4424d7b280dff	Myeloid cell	Epithelial cell	5
+library	DATASET_134b3fb4424d7b280dff	Myeloid cell	Myeloid cell	95
+library	DATASET_134b3fb4424d7b280dff	T cell	Epithelial cell	4
+library	DATASET_134b3fb4424d7b280dff	T cell	T cell	42
+library	DATASET_134b3fb4424d7b280dff	T cell	Unresolved	1
+library	DATASET_1b642bf7807261aaae90	B cell	B cell	16
+library	DATASET_1b642bf7807261aaae90	B cell	Epithelial cell	3
+library	DATASET_1b642bf7807261aaae90	Endothelial cell	Endothelial cell	505
+library	DATASET_1b642bf7807261aaae90	Endothelial cell	Epithelial cell	170
+library	DATASET_1b642bf7807261aaae90	Endothelial cell	T cell	1
+library	DATASET_1b642bf7807261aaae90	Endothelial cell	Unresolved	1
+library	DATASET_1b642bf7807261aaae90	Epithelial cell	Endothelial cell	7
+library	DATASET_1b642bf7807261aaae90	Epithelial cell	Epithelial cell	6323
+library	DATASET_1b642bf7807261aaae90	Epithelial cell	Myeloid cell	1
+library	DATASET_1b642bf7807261aaae90	Epithelial cell	T cell	5
+library	DATASET_1b642bf7807261aaae90	Epithelial cell	Unresolved	117
+library	DATASET_1b642bf7807261aaae90	Mesenchymal cell	Endothelial cell	1
+library	DATASET_1b642bf7807261aaae90	Mesenchymal cell	Epithelial cell	50
+library	DATASET_1b642bf7807261aaae90	Mesenchymal cell	Mesenchymal cell	267
+library	DATASET_1b642bf7807261aaae90	Mesenchymal cell	T cell	3
+library	DATASET_1b642bf7807261aaae90	Myeloid cell	B cell	1
+library	DATASET_1b642bf7807261aaae90	Myeloid cell	Endothelial cell	2
+library	DATASET_1b642bf7807261aaae90	Myeloid cell	Epithelial cell	2
+library	DATASET_1b642bf7807261aaae90	Myeloid cell	Myeloid cell	150
+library	DATASET_1b642bf7807261aaae90	T cell	T cell	50
+library	DATASET_1c88b0a9b662c8979754	Endothelial cell	Mesenchymal cell	25
+library	DATASET_1c88b0a9b662c8979754	Endothelial cell	Muscle cell	6
+library	DATASET_1c88b0a9b662c8979754	Endothelial cell	Unresolved	38
+library	DATASET_1c88b0a9b662c8979754	Epithelial cell	Mesenchymal cell	7
+library	DATASET_1c88b0a9b662c8979754	Epithelial cell	Unresolved	1
+library	DATASET_1c88b0a9b662c8979754	Glial cell	Mesenchymal cell	2
+library	DATASET_1c88b0a9b662c8979754	Mesenchymal cell	Mesenchymal cell	98
+library	DATASET_1c88b0a9b662c8979754	Mesenchymal cell	Muscle cell	9
+library	DATASET_1c88b0a9b662c8979754	Mesenchymal cell	Unresolved	11
+library	DATASET_1c88b0a9b662c8979754	Muscle cell	Mesenchymal cell	12
+library	DATASET_1c88b0a9b662c8979754	Muscle cell	Muscle cell	394
+library	DATASET_1c88b0a9b662c8979754	Myeloid cell	Mesenchymal cell	7
+library	DATASET_1c88b0a9b662c8979754	Myeloid cell	Muscle cell	2
+library	DATASET_1c88b0a9b662c8979754	Myeloid cell	Unresolved	9
+library	DATASET_1ef6b4821dfd9e9b85f0	B cell	Muscle cell	1
+library	DATASET_1ef6b4821dfd9e9b85f0	Endothelial cell	Mesenchymal cell	75
+library	DATASET_1ef6b4821dfd9e9b85f0	Endothelial cell	Muscle cell	11
+library	DATASET_1ef6b4821dfd9e9b85f0	Epithelial cell	Mesenchymal cell	1
+library	DATASET_1ef6b4821dfd9e9b85f0	Epithelial cell	Muscle cell	2
+library	DATASET_1ef6b4821dfd9e9b85f0	Glial cell	Mesenchymal cell	7
+library	DATASET_1ef6b4821dfd9e9b85f0	Glial cell	Muscle cell	4
+library	DATASET_1ef6b4821dfd9e9b85f0	Mesenchymal cell	Mesenchymal cell	141
+library	DATASET_1ef6b4821dfd9e9b85f0	Mesenchymal cell	Muscle cell	13
+library	DATASET_1ef6b4821dfd9e9b85f0	Muscle cell	Mesenchymal cell	39
+library	DATASET_1ef6b4821dfd9e9b85f0	Muscle cell	Muscle cell	640
+library	DATASET_1ef6b4821dfd9e9b85f0	Myeloid cell	Mesenchymal cell	38
+library	DATASET_1ef6b4821dfd9e9b85f0	Myeloid cell	Muscle cell	17
+library	DATASET_20aef5af4dc1396d2ea9	B cell	B cell	10
+library	DATASET_20aef5af4dc1396d2ea9	B cell	Epithelial cell	3
+library	DATASET_20aef5af4dc1396d2ea9	Endothelial cell	Endothelial cell	639
+library	DATASET_20aef5af4dc1396d2ea9	Endothelial cell	Epithelial cell	37
+library	DATASET_20aef5af4dc1396d2ea9	Epithelial cell	Endothelial cell	48
+library	DATASET_20aef5af4dc1396d2ea9	Epithelial cell	Epithelial cell	5778
+library	DATASET_20aef5af4dc1396d2ea9	Epithelial cell	Mesenchymal cell	4
+library	DATASET_20aef5af4dc1396d2ea9	Epithelial cell	Myeloid cell	1
+library	DATASET_20aef5af4dc1396d2ea9	Epithelial cell	T cell	1
+library	DATASET_20aef5af4dc1396d2ea9	Epithelial cell	Unresolved	148
+library	DATASET_20aef5af4dc1396d2ea9	Mesenchymal cell	Endothelial cell	3
+library	DATASET_20aef5af4dc1396d2ea9	Mesenchymal cell	Epithelial cell	21
+library	DATASET_20aef5af4dc1396d2ea9	Mesenchymal cell	Mesenchymal cell	375
+library	DATASET_20aef5af4dc1396d2ea9	Mesenchymal cell	Myeloid cell	2
+library	DATASET_20aef5af4dc1396d2ea9	Myeloid cell	Epithelial cell	3
+library	DATASET_20aef5af4dc1396d2ea9	Myeloid cell	Myeloid cell	117
+library	DATASET_20aef5af4dc1396d2ea9	T cell	Endothelial cell	1
+library	DATASET_20aef5af4dc1396d2ea9	T cell	Epithelial cell	2
+library	DATASET_20aef5af4dc1396d2ea9	T cell	Myeloid cell	1
+library	DATASET_20aef5af4dc1396d2ea9	T cell	T cell	9
+library	DATASET_2364f8d27fc712135e1c	Endothelial cell	Endothelial cell	120
+library	DATASET_2364f8d27fc712135e1c	Endothelial cell	Mesenchymal cell	16
+library	DATASET_2364f8d27fc712135e1c	Endothelial cell	Muscle cell	39
+library	DATASET_2364f8d27fc712135e1c	Endothelial cell	Unresolved	29
+library	DATASET_2364f8d27fc712135e1c	Epithelial cell	Mesenchymal cell	4
+library	DATASET_2364f8d27fc712135e1c	Epithelial cell	Muscle cell	1
+library	DATASET_2364f8d27fc712135e1c	Epithelial cell	Unresolved	1
+library	DATASET_2364f8d27fc712135e1c	Glial cell	Mesenchymal cell	3
+library	DATASET_2364f8d27fc712135e1c	Glial cell	Muscle cell	1
+library	DATASET_2364f8d27fc712135e1c	Mesenchymal cell	Endothelial cell	39
+library	DATASET_2364f8d27fc712135e1c	Mesenchymal cell	Mesenchymal cell	67
+library	DATASET_2364f8d27fc712135e1c	Mesenchymal cell	Muscle cell	8
+library	DATASET_2364f8d27fc712135e1c	Mesenchymal cell	Unresolved	2
+library	DATASET_2364f8d27fc712135e1c	Muscle cell	Endothelial cell	4
+library	DATASET_2364f8d27fc712135e1c	Muscle cell	Mesenchymal cell	2
+library	DATASET_2364f8d27fc712135e1c	Muscle cell	Muscle cell	54
+library	DATASET_2364f8d27fc712135e1c	Myeloid cell	Endothelial cell	5
+library	DATASET_2364f8d27fc712135e1c	Myeloid cell	Muscle cell	19
+library	DATASET_26a47d2dd5f24602a622	Neuron	Mesenchymal cell	2
+library	DATASET_26a47d2dd5f24602a622	Neuron	Neuron	336
+library	DATASET_2f726664a25522966614	B cell	Epithelial cell	1
+library	DATASET_2f726664a25522966614	B cell	Myeloid cell	11
+library	DATASET_2f726664a25522966614	Endothelial cell	Endothelial cell	854
+library	DATASET_2f726664a25522966614	Endothelial cell	Epithelial cell	115
+library	DATASET_2f726664a25522966614	Epithelial cell	Endothelial cell	59
+library	DATASET_2f726664a25522966614	Epithelial cell	Epithelial cell	5992
+library	DATASET_2f726664a25522966614	Epithelial cell	Mesenchymal cell	1
+library	DATASET_2f726664a25522966614	Epithelial cell	Myeloid cell	1
+library	DATASET_2f726664a25522966614	Epithelial cell	Unresolved	108
+library	DATASET_2f726664a25522966614	Mesenchymal cell	Epithelial cell	1
+library	DATASET_2f726664a25522966614	Mesenchymal cell	Mesenchymal cell	77
+library	DATASET_2f726664a25522966614	Myeloid cell	Myeloid cell	87
+library	DATASET_2f726664a25522966614	T cell	Epithelial cell	2
+library	DATASET_2f726664a25522966614	T cell	T cell	26
+library	DATASET_2f72a44015db8ddeef53	Hematopoietic progenitor cell	B cell	129
+library	DATASET_2f72a44015db8ddeef53	Hematopoietic progenitor cell	Hematopoietic progenitor cell	10791
+library	DATASET_2f72a44015db8ddeef53	Hematopoietic progenitor cell	Myeloid cell	313
+library	DATASET_2f72a44015db8ddeef53	Hematopoietic progenitor cell	Unresolved	744
+library	DATASET_2f72a44015db8ddeef53	Myeloid cell	Unresolved	91
+library	DATASET_33d6fee22b1cd51f261f	Hematopoietic progenitor cell	Hematopoietic progenitor cell	11571
+library	DATASET_33d6fee22b1cd51f261f	Hematopoietic progenitor cell	Myeloid cell	134
+library	DATASET_33d6fee22b1cd51f261f	Myeloid cell	Hematopoietic progenitor cell	6
+library	DATASET_33d6fee22b1cd51f261f	Myeloid cell	Myeloid cell	99
+library	DATASET_35f3f317d7d3e455782a	B cell	B cell	22
+library	DATASET_35f3f317d7d3e455782a	B cell	Epithelial cell	2
+library	DATASET_35f3f317d7d3e455782a	Endothelial cell	Endothelial cell	573
+library	DATASET_35f3f317d7d3e455782a	Endothelial cell	Epithelial cell	57
+library	DATASET_35f3f317d7d3e455782a	Epithelial cell	Endothelial cell	31
+library	DATASET_35f3f317d7d3e455782a	Epithelial cell	Epithelial cell	4480
+library	DATASET_35f3f317d7d3e455782a	Epithelial cell	Mesenchymal cell	1
+library	DATASET_35f3f317d7d3e455782a	Epithelial cell	Myeloid cell	1
+library	DATASET_35f3f317d7d3e455782a	Mesenchymal cell	Epithelial cell	1
+library	DATASET_35f3f317d7d3e455782a	Mesenchymal cell	Mesenchymal cell	67
+library	DATASET_35f3f317d7d3e455782a	Myeloid cell	Endothelial cell	2
+library	DATASET_35f3f317d7d3e455782a	Myeloid cell	Epithelial cell	1
+library	DATASET_35f3f317d7d3e455782a	Myeloid cell	Myeloid cell	127
+library	DATASET_35f3f317d7d3e455782a	T cell	Epithelial cell	1
+library	DATASET_35f3f317d7d3e455782a	T cell	T cell	37
+library	DATASET_38fec4a6e43e90d417b7	B cell	Muscle cell	1
+library	DATASET_38fec4a6e43e90d417b7	Endothelial cell	Muscle cell	20
+library	DATASET_38fec4a6e43e90d417b7	Epithelial cell	Muscle cell	13
+library	DATASET_38fec4a6e43e90d417b7	Mesenchymal cell	Muscle cell	17
+library	DATASET_38fec4a6e43e90d417b7	Muscle cell	Muscle cell	340
+library	DATASET_38fec4a6e43e90d417b7	Myeloid cell	Muscle cell	9
+library	DATASET_3a16112312fff8d8a80f	B cell	Epithelial cell	2
+library	DATASET_3a16112312fff8d8a80f	B cell	Myeloid cell	21
+library	DATASET_3a16112312fff8d8a80f	Endothelial cell	Endothelial cell	803
+library	DATASET_3a16112312fff8d8a80f	Endothelial cell	Epithelial cell	4
+library	DATASET_3a16112312fff8d8a80f	Epithelial cell	Endothelial cell	54
+library	DATASET_3a16112312fff8d8a80f	Epithelial cell	Epithelial cell	5258
+library	DATASET_3a16112312fff8d8a80f	Mesenchymal cell	Endothelial cell	2
+library	DATASET_3a16112312fff8d8a80f	Mesenchymal cell	Epithelial cell	12
+library	DATASET_3a16112312fff8d8a80f	Mesenchymal cell	Mesenchymal cell	41
+library	DATASET_3a16112312fff8d8a80f	Mesenchymal cell	Myeloid cell	8
+library	DATASET_3a16112312fff8d8a80f	Myeloid cell	Epithelial cell	2
+library	DATASET_3a16112312fff8d8a80f	Myeloid cell	Myeloid cell	114
+library	DATASET_3a16112312fff8d8a80f	T cell	Endothelial cell	1
+library	DATASET_3a16112312fff8d8a80f	T cell	Epithelial cell	2
+library	DATASET_3a16112312fff8d8a80f	T cell	T cell	44
+library	DATASET_3a474d1f55d37c6de7a3	Endothelial cell	Endothelial cell	52
+library	DATASET_3a474d1f55d37c6de7a3	Endothelial cell	Mesenchymal cell	3
+library	DATASET_3a474d1f55d37c6de7a3	Endothelial cell	Myeloid cell	2
+library	DATASET_3a474d1f55d37c6de7a3	Glial cell	Endothelial cell	1
+library	DATASET_3a474d1f55d37c6de7a3	Glial cell	Mesenchymal cell	3
+library	DATASET_3a474d1f55d37c6de7a3	Mesenchymal cell	Endothelial cell	4
+library	DATASET_3a474d1f55d37c6de7a3	Mesenchymal cell	Mesenchymal cell	101
+library	DATASET_3a474d1f55d37c6de7a3	Mesenchymal cell	Myeloid cell	2
+library	DATASET_3a474d1f55d37c6de7a3	Muscle cell	Endothelial cell	1
+library	DATASET_3a474d1f55d37c6de7a3	Muscle cell	Mesenchymal cell	9
+library	DATASET_3a474d1f55d37c6de7a3	Muscle cell	Muscle cell	95
+library	DATASET_3a474d1f55d37c6de7a3	Muscle cell	Myeloid cell	1
+library	DATASET_3a474d1f55d37c6de7a3	Myeloid cell	Endothelial cell	1
+library	DATASET_3a474d1f55d37c6de7a3	Myeloid cell	Mesenchymal cell	9
+library	DATASET_3a474d1f55d37c6de7a3	Myeloid cell	Myeloid cell	38
+library	DATASET_3feb82917cbddef2ab67	B cell	Myeloid cell	1
+library	DATASET_3feb82917cbddef2ab67	Endothelial cell	Endothelial cell	360
+library	DATASET_3feb82917cbddef2ab67	Endothelial cell	Mesenchymal cell	28
+library	DATASET_3feb82917cbddef2ab67	Endothelial cell	Muscle cell	84
+library	DATASET_3feb82917cbddef2ab67	Endothelial cell	Myeloid cell	6
+library	DATASET_3feb82917cbddef2ab67	Epithelial cell	Mesenchymal cell	4
+library	DATASET_3feb82917cbddef2ab67	Epithelial cell	Muscle cell	1
+library	DATASET_3feb82917cbddef2ab67	Glial cell	Endothelial cell	2
+library	DATASET_3feb82917cbddef2ab67	Glial cell	Mesenchymal cell	7
+library	DATASET_3feb82917cbddef2ab67	Glial cell	Muscle cell	19
+library	DATASET_3feb82917cbddef2ab67	Glial cell	Myeloid cell	1
+library	DATASET_3feb82917cbddef2ab67	Mesenchymal cell	Endothelial cell	38
+library	DATASET_3feb82917cbddef2ab67	Mesenchymal cell	Mesenchymal cell	808
+library	DATASET_3feb82917cbddef2ab67	Mesenchymal cell	Muscle cell	64
+library	DATASET_3feb82917cbddef2ab67	Muscle cell	Endothelial cell	3
+library	DATASET_3feb82917cbddef2ab67	Muscle cell	Mesenchymal cell	17
+library	DATASET_3feb82917cbddef2ab67	Muscle cell	Muscle cell	872
+library	DATASET_3feb82917cbddef2ab67	Muscle cell	Myeloid cell	2
+library	DATASET_3feb82917cbddef2ab67	Myeloid cell	Endothelial cell	19
+library	DATASET_3feb82917cbddef2ab67	Myeloid cell	Mesenchymal cell	59
+library	DATASET_3feb82917cbddef2ab67	Myeloid cell	Muscle cell	31
+library	DATASET_3feb82917cbddef2ab67	Myeloid cell	Myeloid cell	437
+library	DATASET_41f4c730c8115d16cd07	B cell	Endothelial cell	1
+library	DATASET_41f4c730c8115d16cd07	Endothelial cell	Endothelial cell	104
+library	DATASET_41f4c730c8115d16cd07	Endothelial cell	Epithelial cell	1
+library	DATASET_41f4c730c8115d16cd07	Endothelial cell	Mesenchymal cell	182
+library	DATASET_41f4c730c8115d16cd07	Endothelial cell	Muscle cell	41
+library	DATASET_41f4c730c8115d16cd07	Epithelial cell	Epithelial cell	16
+library	DATASET_41f4c730c8115d16cd07	Epithelial cell	Mesenchymal cell	1
+library	DATASET_41f4c730c8115d16cd07	Glial cell	Endothelial cell	5
+library	DATASET_41f4c730c8115d16cd07	Glial cell	Mesenchymal cell	5
+library	DATASET_41f4c730c8115d16cd07	Glial cell	Muscle cell	4
+library	DATASET_41f4c730c8115d16cd07	Mesenchymal cell	Endothelial cell	22
+library	DATASET_41f4c730c8115d16cd07	Mesenchymal cell	Mesenchymal cell	239
+library	DATASET_41f4c730c8115d16cd07	Mesenchymal cell	Muscle cell	30
+library	DATASET_41f4c730c8115d16cd07	Muscle cell	Endothelial cell	1
+library	DATASET_41f4c730c8115d16cd07	Muscle cell	Epithelial cell	2
+library	DATASET_41f4c730c8115d16cd07	Muscle cell	Mesenchymal cell	14
+library	DATASET_41f4c730c8115d16cd07	Muscle cell	Muscle cell	475
+library	DATASET_41f4c730c8115d16cd07	Myeloid cell	Mesenchymal cell	20
+library	DATASET_41f4c730c8115d16cd07	Myeloid cell	Muscle cell	6
+library	DATASET_4d2a3b76cfcf4734fc48	B cell	B cell	9
+library	DATASET_4d2a3b76cfcf4734fc48	B cell	Epithelial cell	3
+library	DATASET_4d2a3b76cfcf4734fc48	B cell	T cell	1
+library	DATASET_4d2a3b76cfcf4734fc48	Endothelial cell	Endothelial cell	793
+library	DATASET_4d2a3b76cfcf4734fc48	Endothelial cell	Epithelial cell	14
+library	DATASET_4d2a3b76cfcf4734fc48	Epithelial cell	B cell	1
+library	DATASET_4d2a3b76cfcf4734fc48	Epithelial cell	Endothelial cell	17
+library	DATASET_4d2a3b76cfcf4734fc48	Epithelial cell	Epithelial cell	6119
+library	DATASET_4d2a3b76cfcf4734fc48	Epithelial cell	Unresolved	189
+library	DATASET_4d2a3b76cfcf4734fc48	Mesenchymal cell	Endothelial cell	3
+library	DATASET_4d2a3b76cfcf4734fc48	Mesenchymal cell	Epithelial cell	3
+library	DATASET_4d2a3b76cfcf4734fc48	Mesenchymal cell	Mesenchymal cell	82
+library	DATASET_4d2a3b76cfcf4734fc48	Myeloid cell	B cell	14
+library	DATASET_4d2a3b76cfcf4734fc48	Myeloid cell	Myeloid cell	53
+library	DATASET_4d2a3b76cfcf4734fc48	T cell	T cell	28
+library	DATASET_4e8bff5a704cf62e9cd8	Endothelial cell	Endothelial cell	63
+library	DATASET_4e8bff5a704cf62e9cd8	Endothelial cell	Mesenchymal cell	5
+library	DATASET_4e8bff5a704cf62e9cd8	Endothelial cell	Muscle cell	1
+library	DATASET_4e8bff5a704cf62e9cd8	Endothelial cell	Myeloid cell	4
+library	DATASET_4e8bff5a704cf62e9cd8	Glial cell	Endothelial cell	1
+library	DATASET_4e8bff5a704cf62e9cd8	Glial cell	Mesenchymal cell	1
+library	DATASET_4e8bff5a704cf62e9cd8	Mesenchymal cell	Endothelial cell	3
+library	DATASET_4e8bff5a704cf62e9cd8	Mesenchymal cell	Mesenchymal cell	159
+library	DATASET_4e8bff5a704cf62e9cd8	Mesenchymal cell	Muscle cell	3
+library	DATASET_4e8bff5a704cf62e9cd8	Mesenchymal cell	Myeloid cell	1
+library	DATASET_4e8bff5a704cf62e9cd8	Muscle cell	Endothelial cell	3
+library	DATASET_4e8bff5a704cf62e9cd8	Muscle cell	Mesenchymal cell	5
+library	DATASET_4e8bff5a704cf62e9cd8	Muscle cell	Muscle cell	66
+library	DATASET_4e8bff5a704cf62e9cd8	Myeloid cell	Myeloid cell	93
+library	DATASET_572b31825f6e50f4c01a	T cell	T cell	7365
+library	DATASET_59c3ec19dd0497cda943	Endothelial cell	Endothelial cell	58
+library	DATASET_59c3ec19dd0497cda943	Endothelial cell	Glial cell	4
+library	DATASET_59c3ec19dd0497cda943	Endothelial cell	Neuron	1
+library	DATASET_59c3ec19dd0497cda943	Glial cell	Glial cell	2337
+library	DATASET_59c3ec19dd0497cda943	Glial cell	Myeloid cell	1
+library	DATASET_59c3ec19dd0497cda943	Glial cell	Neural lineage cell	53
+library	DATASET_59c3ec19dd0497cda943	Glial cell	Neuron	18
+library	DATASET_59c3ec19dd0497cda943	Mesenchymal cell	Neuron	1
+library	DATASET_59c3ec19dd0497cda943	Myeloid cell	Glial cell	13
+library	DATASET_59c3ec19dd0497cda943	Myeloid cell	Myeloid cell	2313
+library	DATASET_59c3ec19dd0497cda943	Myeloid cell	Neuron	42
+library	DATASET_59c3ec19dd0497cda943	Myeloid cell	T cell	228
+library	DATASET_59c3ec19dd0497cda943	Neuron	Glial cell	20
+library	DATASET_59c3ec19dd0497cda943	Neuron	Myeloid cell	1
+library	DATASET_59c3ec19dd0497cda943	Neuron	Neuron	2968
+library	DATASET_5a9c48e79465feb3510f	T cell	T cell	527
+library	DATASET_5bdf5fb11188efeb7478	B cell	B cell	852
+library	DATASET_5bdf5fb11188efeb7478	B cell	Immune cell	1
+library	DATASET_5bdf5fb11188efeb7478	B cell	Natural killer cell	19
+library	DATASET_5bdf5fb11188efeb7478	B cell	T cell	120
+library	DATASET_5bdf5fb11188efeb7478	Natural killer cell	Natural killer cell	942
+library	DATASET_5bdf5fb11188efeb7478	Natural killer cell	T cell	14
+library	DATASET_5bdf5fb11188efeb7478	T cell	B cell	3
+library	DATASET_5bdf5fb11188efeb7478	T cell	Natural killer cell	10
+library	DATASET_5bdf5fb11188efeb7478	T cell	T cell	2440
+library	DATASET_61ef7ee42ae380a40123	B cell	Muscle cell	1
+library	DATASET_61ef7ee42ae380a40123	Endothelial cell	Endothelial cell	219
+library	DATASET_61ef7ee42ae380a40123	Endothelial cell	Mesenchymal cell	24
+library	DATASET_61ef7ee42ae380a40123	Endothelial cell	Muscle cell	200
+library	DATASET_61ef7ee42ae380a40123	Epithelial cell	Endothelial cell	3
+library	DATASET_61ef7ee42ae380a40123	Epithelial cell	Muscle cell	5
+library	DATASET_61ef7ee42ae380a40123	Glial cell	Endothelial cell	4
+library	DATASET_61ef7ee42ae380a40123	Glial cell	Mesenchymal cell	1
+library	DATASET_61ef7ee42ae380a40123	Glial cell	Muscle cell	2
+library	DATASET_61ef7ee42ae380a40123	Mesenchymal cell	Endothelial cell	100
+library	DATASET_61ef7ee42ae380a40123	Mesenchymal cell	Mesenchymal cell	36
+library	DATASET_61ef7ee42ae380a40123	Mesenchymal cell	Muscle cell	47
+library	DATASET_61ef7ee42ae380a40123	Muscle cell	Endothelial cell	2
+library	DATASET_61ef7ee42ae380a40123	Muscle cell	Mesenchymal cell	3
+library	DATASET_61ef7ee42ae380a40123	Muscle cell	Muscle cell	504
+library	DATASET_61ef7ee42ae380a40123	Myeloid cell	Endothelial cell	25
+library	DATASET_61ef7ee42ae380a40123	Myeloid cell	Mesenchymal cell	1
+library	DATASET_61ef7ee42ae380a40123	Myeloid cell	Muscle cell	14
+library	DATASET_635bc21996322983c281	Endothelial cell	Epithelial cell	7
+library	DATASET_635bc21996322983c281	Endothelial cell	Mesenchymal cell	1
+library	DATASET_635bc21996322983c281	Endothelial cell	Muscle cell	34
+library	DATASET_635bc21996322983c281	Epithelial cell	Epithelial cell	98
+library	DATASET_635bc21996322983c281	Epithelial cell	Mesenchymal cell	5
+library	DATASET_635bc21996322983c281	Epithelial cell	Muscle cell	50
+library	DATASET_635bc21996322983c281	Glial cell	Epithelial cell	2
+library	DATASET_635bc21996322983c281	Glial cell	Muscle cell	1
+library	DATASET_635bc21996322983c281	Mesenchymal cell	Epithelial cell	6
+library	DATASET_635bc21996322983c281	Mesenchymal cell	Mesenchymal cell	19
+library	DATASET_635bc21996322983c281	Mesenchymal cell	Muscle cell	28
+library	DATASET_635bc21996322983c281	Muscle cell	Epithelial cell	1
+library	DATASET_635bc21996322983c281	Muscle cell	Muscle cell	125
+library	DATASET_635bc21996322983c281	Myeloid cell	Epithelial cell	4
+library	DATASET_635bc21996322983c281	Myeloid cell	Mesenchymal cell	2
+library	DATASET_635bc21996322983c281	Myeloid cell	Muscle cell	7
+library	DATASET_65790f01cd7d2a9edca1	Endothelial cell	Neuron	30
+library	DATASET_65790f01cd7d2a9edca1	Glial cell	Glial cell	26
+library	DATASET_65790f01cd7d2a9edca1	Glial cell	Neuron	14
+library	DATASET_65790f01cd7d2a9edca1	Mesenchymal cell	Neuron	2
+library	DATASET_65790f01cd7d2a9edca1	Myeloid cell	Neuron	2
+library	DATASET_65790f01cd7d2a9edca1	Neuron	Glial cell	70
+library	DATASET_65790f01cd7d2a9edca1	Neuron	Neuron	593
+library	DATASET_6b48a6ea92e059b0546e	B cell	Myeloid cell	3
+library	DATASET_6b48a6ea92e059b0546e	Endothelial cell	Endothelial cell	73
+library	DATASET_6b48a6ea92e059b0546e	Endothelial cell	Mesenchymal cell	1
+library	DATASET_6b48a6ea92e059b0546e	Endothelial cell	Muscle cell	4
+library	DATASET_6b48a6ea92e059b0546e	Endothelial cell	Myeloid cell	1
+library	DATASET_6b48a6ea92e059b0546e	Epithelial cell	Mesenchymal cell	1
+library	DATASET_6b48a6ea92e059b0546e	Epithelial cell	Myeloid cell	1
+library	DATASET_6b48a6ea92e059b0546e	Glial cell	Mesenchymal cell	1
+library	DATASET_6b48a6ea92e059b0546e	Glial cell	Muscle cell	8
+library	DATASET_6b48a6ea92e059b0546e	Mesenchymal cell	Endothelial cell	2
+library	DATASET_6b48a6ea92e059b0546e	Mesenchymal cell	Mesenchymal cell	238
+library	DATASET_6b48a6ea92e059b0546e	Mesenchymal cell	Muscle cell	25
+library	DATASET_6b48a6ea92e059b0546e	Muscle cell	Endothelial cell	2
+library	DATASET_6b48a6ea92e059b0546e	Muscle cell	Immune cell	2
+library	DATASET_6b48a6ea92e059b0546e	Muscle cell	Mesenchymal cell	6
+library	DATASET_6b48a6ea92e059b0546e	Muscle cell	Muscle cell	242
+library	DATASET_6b48a6ea92e059b0546e	Muscle cell	Myeloid cell	2
+library	DATASET_6b48a6ea92e059b0546e	Myeloid cell	Endothelial cell	57
+library	DATASET_6b48a6ea92e059b0546e	Myeloid cell	Immune cell	8
+library	DATASET_6b48a6ea92e059b0546e	Myeloid cell	Mesenchymal cell	49
+library	DATASET_6b48a6ea92e059b0546e	Myeloid cell	Muscle cell	11
+library	DATASET_6b48a6ea92e059b0546e	Myeloid cell	Myeloid cell	262
+library	DATASET_6c18a2c0776f7d0ada9a	Endothelial cell	Glial cell	27
+library	DATASET_6c18a2c0776f7d0ada9a	Endothelial cell	Mesenchymal cell	122
+library	DATASET_6c18a2c0776f7d0ada9a	Endothelial cell	Neural lineage cell	3
+library	DATASET_6c18a2c0776f7d0ada9a	Endothelial cell	Neuron	5
+library	DATASET_6c18a2c0776f7d0ada9a	Endothelial cell	Unresolved	60
+library	DATASET_6c18a2c0776f7d0ada9a	Glial cell	Glial cell	5273
+library	DATASET_6c18a2c0776f7d0ada9a	Glial cell	Neural lineage cell	215
+library	DATASET_6c18a2c0776f7d0ada9a	Glial cell	Neuron	23
+library	DATASET_6c18a2c0776f7d0ada9a	Mesenchymal cell	Glial cell	19
+library	DATASET_6c18a2c0776f7d0ada9a	Mesenchymal cell	Mesenchymal cell	1
+library	DATASET_6c18a2c0776f7d0ada9a	Mesenchymal cell	Neural lineage cell	1
+library	DATASET_6c18a2c0776f7d0ada9a	Mesenchymal cell	Neuron	2
+library	DATASET_6c18a2c0776f7d0ada9a	Myeloid cell	Glial cell	286
+library	DATASET_6c18a2c0776f7d0ada9a	Myeloid cell	Neural lineage cell	7
+library	DATASET_6c18a2c0776f7d0ada9a	Neuron	Glial cell	116
+library	DATASET_6c18a2c0776f7d0ada9a	Neuron	Neural lineage cell	128
+library	DATASET_6c18a2c0776f7d0ada9a	Neuron	Neuron	2750
+library	DATASET_707d17fb407f4d40c8c5	B cell	B cell	468
+library	DATASET_707d17fb407f4d40c8c5	B cell	Natural killer cell	7
+library	DATASET_707d17fb407f4d40c8c5	B cell	T cell	452
+library	DATASET_707d17fb407f4d40c8c5	Natural killer cell	B cell	2
+library	DATASET_707d17fb407f4d40c8c5	Natural killer cell	Myeloid cell	1
+library	DATASET_707d17fb407f4d40c8c5	Natural killer cell	Natural killer cell	787
+library	DATASET_707d17fb407f4d40c8c5	Natural killer cell	T cell	40
+library	DATASET_707d17fb407f4d40c8c5	T cell	B cell	1
+library	DATASET_707d17fb407f4d40c8c5	T cell	Myeloid cell	1
+library	DATASET_707d17fb407f4d40c8c5	T cell	Natural killer cell	23
+library	DATASET_707d17fb407f4d40c8c5	T cell	T cell	4018
+library	DATASET_7258ecf6dbbd6ac83e89	Endothelial cell	Glial cell	1
+library	DATASET_7258ecf6dbbd6ac83e89	Endothelial cell	Mesenchymal cell	39
+library	DATASET_7258ecf6dbbd6ac83e89	Glial cell	Glial cell	146
+library	DATASET_7258ecf6dbbd6ac83e89	Glial cell	Neuron	14
+library	DATASET_7258ecf6dbbd6ac83e89	Mesenchymal cell	Mesenchymal cell	1
+library	DATASET_7258ecf6dbbd6ac83e89	Myeloid cell	Neuron	2
+library	DATASET_7258ecf6dbbd6ac83e89	Neuron	Glial cell	7
+library	DATASET_7258ecf6dbbd6ac83e89	Neuron	Neuron	831
+library	DATASET_7fe1f583bb14dad7c6eb	B cell	B cell	344
+library	DATASET_7fe1f583bb14dad7c6eb	B cell	Natural killer cell	1
+library	DATASET_7fe1f583bb14dad7c6eb	B cell	T cell	58
+library	DATASET_7fe1f583bb14dad7c6eb	Natural killer cell	Natural killer cell	129
+library	DATASET_7fe1f583bb14dad7c6eb	Natural killer cell	T cell	6
+library	DATASET_7fe1f583bb14dad7c6eb	T cell	B cell	1
+library	DATASET_7fe1f583bb14dad7c6eb	T cell	Natural killer cell	6
+library	DATASET_7fe1f583bb14dad7c6eb	T cell	T cell	1782
+library	DATASET_861a409b745438ea5c41	B cell	B cell	28
+library	DATASET_861a409b745438ea5c41	B cell	Epithelial cell	3
+library	DATASET_861a409b745438ea5c41	Endothelial cell	Endothelial cell	634
+library	DATASET_861a409b745438ea5c41	Endothelial cell	Epithelial cell	86
+library	DATASET_861a409b745438ea5c41	Epithelial cell	Endothelial cell	5
+library	DATASET_861a409b745438ea5c41	Epithelial cell	Epithelial cell	6355
+library	DATASET_861a409b745438ea5c41	Epithelial cell	Mesenchymal cell	11
+library	DATASET_861a409b745438ea5c41	Epithelial cell	Myeloid cell	1
+library	DATASET_861a409b745438ea5c41	Epithelial cell	Unresolved	65
+library	DATASET_861a409b745438ea5c41	Mesenchymal cell	Endothelial cell	1
+library	DATASET_861a409b745438ea5c41	Mesenchymal cell	Mesenchymal cell	203
+library	DATASET_861a409b745438ea5c41	Myeloid cell	Epithelial cell	5
+library	DATASET_861a409b745438ea5c41	Myeloid cell	Mesenchymal cell	1
+library	DATASET_861a409b745438ea5c41	Myeloid cell	Myeloid cell	108
+library	DATASET_861a409b745438ea5c41	Myeloid cell	Unresolved	1
+library	DATASET_861a409b745438ea5c41	T cell	Endothelial cell	1
+library	DATASET_861a409b745438ea5c41	T cell	Epithelial cell	1
+library	DATASET_861a409b745438ea5c41	T cell	Myeloid cell	2
+library	DATASET_861a409b745438ea5c41	T cell	T cell	39
+library	DATASET_88253a1f5bd6e117677e	Endothelial cell	Glial cell	2
+library	DATASET_88253a1f5bd6e117677e	Endothelial cell	Mesenchymal cell	358
+library	DATASET_88253a1f5bd6e117677e	Endothelial cell	Neuron	5
+library	DATASET_88253a1f5bd6e117677e	Glial cell	Glial cell	1532
+library	DATASET_88253a1f5bd6e117677e	Glial cell	Neuron	25
+library	DATASET_88253a1f5bd6e117677e	Mesenchymal cell	Mesenchymal cell	26
+library	DATASET_88253a1f5bd6e117677e	Myeloid cell	Glial cell	31
+library	DATASET_88253a1f5bd6e117677e	Myeloid cell	Myeloid cell	36
+library	DATASET_88253a1f5bd6e117677e	Myeloid cell	Neuron	15
+library	DATASET_88253a1f5bd6e117677e	Neuron	Glial cell	11
+library	DATASET_88253a1f5bd6e117677e	Neuron	Mesenchymal cell	1
+library	DATASET_88253a1f5bd6e117677e	Neuron	Neuron	2065
+library	DATASET_933724b5107ff2a84004	B cell	Epithelial cell	2
+library	DATASET_933724b5107ff2a84004	B cell	Myeloid cell	10
+library	DATASET_933724b5107ff2a84004	Endothelial cell	Endothelial cell	771
+library	DATASET_933724b5107ff2a84004	Endothelial cell	Epithelial cell	5
+library	DATASET_933724b5107ff2a84004	Epithelial cell	Endothelial cell	19
+library	DATASET_933724b5107ff2a84004	Epithelial cell	Epithelial cell	5751
+library	DATASET_933724b5107ff2a84004	Epithelial cell	Glial cell	35
+library	DATASET_933724b5107ff2a84004	Epithelial cell	Mesenchymal cell	3
+library	DATASET_933724b5107ff2a84004	Mesenchymal cell	Endothelial cell	3
+library	DATASET_933724b5107ff2a84004	Mesenchymal cell	Epithelial cell	22
+library	DATASET_933724b5107ff2a84004	Mesenchymal cell	Mesenchymal cell	38
+library	DATASET_933724b5107ff2a84004	Mesenchymal cell	Myeloid cell	4
+library	DATASET_933724b5107ff2a84004	Myeloid cell	Endothelial cell	1
+library	DATASET_933724b5107ff2a84004	Myeloid cell	Myeloid cell	140
+library	DATASET_933724b5107ff2a84004	T cell	Epithelial cell	1
+library	DATASET_933724b5107ff2a84004	T cell	T cell	37
+library	DATASET_952410d2f153d42524ce	Endothelial cell	Endothelial cell	95
+library	DATASET_952410d2f153d42524ce	Endothelial cell	Glial cell	75
+library	DATASET_952410d2f153d42524ce	Endothelial cell	Mesenchymal cell	116
+library	DATASET_952410d2f153d42524ce	Endothelial cell	Neural lineage cell	2
+library	DATASET_952410d2f153d42524ce	Endothelial cell	Neuron	11
+library	DATASET_952410d2f153d42524ce	Glial cell	Glial cell	3556
+library	DATASET_952410d2f153d42524ce	Glial cell	Mesenchymal cell	4
+library	DATASET_952410d2f153d42524ce	Glial cell	Neural lineage cell	14
+library	DATASET_952410d2f153d42524ce	Glial cell	Neuron	63
+library	DATASET_952410d2f153d42524ce	Mesenchymal cell	Endothelial cell	1
+library	DATASET_952410d2f153d42524ce	Mesenchymal cell	Glial cell	2
+library	DATASET_952410d2f153d42524ce	Mesenchymal cell	Mesenchymal cell	40
+library	DATASET_952410d2f153d42524ce	Mesenchymal cell	Neural lineage cell	1
+library	DATASET_952410d2f153d42524ce	Mesenchymal cell	Neuron	3
+library	DATASET_952410d2f153d42524ce	Myeloid cell	Glial cell	15
+library	DATASET_952410d2f153d42524ce	Myeloid cell	Neural lineage cell	246
+library	DATASET_952410d2f153d42524ce	Myeloid cell	Neuron	22
+library	DATASET_952410d2f153d42524ce	Neuron	Glial cell	136
+library	DATASET_952410d2f153d42524ce	Neuron	Mesenchymal cell	1
+library	DATASET_952410d2f153d42524ce	Neuron	Neural lineage cell	79
+library	DATASET_952410d2f153d42524ce	Neuron	Neuron	4400
+library	DATASET_988bc20fb3f7777d679a	B cell	Myeloid cell	13
+library	DATASET_988bc20fb3f7777d679a	Endothelial cell	Endothelial cell	1151
+library	DATASET_988bc20fb3f7777d679a	Endothelial cell	Epithelial cell	167
+library	DATASET_988bc20fb3f7777d679a	Epithelial cell	Endothelial cell	103
+library	DATASET_988bc20fb3f7777d679a	Epithelial cell	Epithelial cell	8140
+library	DATASET_988bc20fb3f7777d679a	Epithelial cell	Mesenchymal cell	7
+library	DATASET_988bc20fb3f7777d679a	Epithelial cell	Unresolved	31
+library	DATASET_988bc20fb3f7777d679a	Mesenchymal cell	Endothelial cell	1
+library	DATASET_988bc20fb3f7777d679a	Mesenchymal cell	Epithelial cell	5
+library	DATASET_988bc20fb3f7777d679a	Mesenchymal cell	Mesenchymal cell	161
+library	DATASET_988bc20fb3f7777d679a	Myeloid cell	Epithelial cell	7
+library	DATASET_988bc20fb3f7777d679a	Myeloid cell	Myeloid cell	57
+library	DATASET_988bc20fb3f7777d679a	T cell	Endothelial cell	1
+library	DATASET_988bc20fb3f7777d679a	T cell	Epithelial cell	2
+library	DATASET_988bc20fb3f7777d679a	T cell	T cell	17
+library	DATASET_99194ce8297e0ca8760a	Endothelial cell	Endothelial cell	207
+library	DATASET_99194ce8297e0ca8760a	Endothelial cell	Glial cell	1
+library	DATASET_99194ce8297e0ca8760a	Endothelial cell	Mesenchymal cell	80
+library	DATASET_99194ce8297e0ca8760a	Endothelial cell	Myeloid cell	1
+library	DATASET_99194ce8297e0ca8760a	Endothelial cell	Neuron	16
+library	DATASET_99194ce8297e0ca8760a	Glial cell	Glial cell	3838
+library	DATASET_99194ce8297e0ca8760a	Glial cell	Mesenchymal cell	5
+library	DATASET_99194ce8297e0ca8760a	Glial cell	Neuron	31
+library	DATASET_99194ce8297e0ca8760a	Mesenchymal cell	Glial cell	3
+library	DATASET_99194ce8297e0ca8760a	Mesenchymal cell	Mesenchymal cell	16
+library	DATASET_99194ce8297e0ca8760a	Mesenchymal cell	Neuron	1
+library	DATASET_99194ce8297e0ca8760a	Myeloid cell	Glial cell	106
+library	DATASET_99194ce8297e0ca8760a	Myeloid cell	Myeloid cell	206
+library	DATASET_99194ce8297e0ca8760a	Myeloid cell	Neuron	16
+library	DATASET_99194ce8297e0ca8760a	Neuron	Endothelial cell	7
+library	DATASET_99194ce8297e0ca8760a	Neuron	Glial cell	66
+library	DATASET_99194ce8297e0ca8760a	Neuron	Mesenchymal cell	1
+library	DATASET_99194ce8297e0ca8760a	Neuron	Myeloid cell	1
+library	DATASET_99194ce8297e0ca8760a	Neuron	Neuron	8629
+library	DATASET_9defdb92557d66f33ccc	Endothelial cell	Muscle cell	4
+library	DATASET_9defdb92557d66f33ccc	Epithelial cell	Muscle cell	1
+library	DATASET_9defdb92557d66f33ccc	Mesenchymal cell	Muscle cell	18
+library	DATASET_9defdb92557d66f33ccc	Muscle cell	Muscle cell	432
+library	DATASET_9defdb92557d66f33ccc	Myeloid cell	Muscle cell	4
+library	DATASET_9e53efaa6d04cd13f270	Neuron	Neuron	1474
+library	DATASET_a2383a08e8f108dde93d	Endothelial cell	Endothelial cell	121
+library	DATASET_a2383a08e8f108dde93d	Endothelial cell	Mesenchymal cell	25
+library	DATASET_a2383a08e8f108dde93d	Endothelial cell	Muscle cell	26
+library	DATASET_a2383a08e8f108dde93d	Epithelial cell	Endothelial cell	1
+library	DATASET_a2383a08e8f108dde93d	Epithelial cell	Mesenchymal cell	3
+library	DATASET_a2383a08e8f108dde93d	Epithelial cell	Muscle cell	1
+library	DATASET_a2383a08e8f108dde93d	Glial cell	Endothelial cell	1
+library	DATASET_a2383a08e8f108dde93d	Glial cell	Mesenchymal cell	2
+library	DATASET_a2383a08e8f108dde93d	Glial cell	Muscle cell	2
+library	DATASET_a2383a08e8f108dde93d	Mesenchymal cell	Endothelial cell	7
+library	DATASET_a2383a08e8f108dde93d	Mesenchymal cell	Mesenchymal cell	70
+library	DATASET_a2383a08e8f108dde93d	Mesenchymal cell	Muscle cell	9
+library	DATASET_a2383a08e8f108dde93d	Muscle cell	Endothelial cell	2
+library	DATASET_a2383a08e8f108dde93d	Muscle cell	Mesenchymal cell	3
+library	DATASET_a2383a08e8f108dde93d	Muscle cell	Muscle cell	487
+library	DATASET_a2383a08e8f108dde93d	Myeloid cell	Mesenchymal cell	9
+library	DATASET_a2383a08e8f108dde93d	Myeloid cell	Muscle cell	5
+library	DATASET_a616fd3d50543c8805dd	Endothelial cell	Endothelial cell	50
+library	DATASET_a616fd3d50543c8805dd	Endothelial cell	Mesenchymal cell	8
+library	DATASET_a616fd3d50543c8805dd	Endothelial cell	Muscle cell	45
+library	DATASET_a616fd3d50543c8805dd	Endothelial cell	Myeloid cell	8
+library	DATASET_a616fd3d50543c8805dd	Endothelial cell	Unresolved	43
+library	DATASET_a616fd3d50543c8805dd	Epithelial cell	Mesenchymal cell	2
+library	DATASET_a616fd3d50543c8805dd	Epithelial cell	Muscle cell	2
+library	DATASET_a616fd3d50543c8805dd	Epithelial cell	Unresolved	1
+library	DATASET_a616fd3d50543c8805dd	Glial cell	Muscle cell	3
+library	DATASET_a616fd3d50543c8805dd	Glial cell	Unresolved	1
+library	DATASET_a616fd3d50543c8805dd	Mesenchymal cell	Endothelial cell	3
+library	DATASET_a616fd3d50543c8805dd	Mesenchymal cell	Mesenchymal cell	198
+library	DATASET_a616fd3d50543c8805dd	Mesenchymal cell	Muscle cell	52
+library	DATASET_a616fd3d50543c8805dd	Mesenchymal cell	Myeloid cell	18
+library	DATASET_a616fd3d50543c8805dd	Mesenchymal cell	Unresolved	25
+library	DATASET_a616fd3d50543c8805dd	Muscle cell	Endothelial cell	4
+library	DATASET_a616fd3d50543c8805dd	Muscle cell	Mesenchymal cell	10
+library	DATASET_a616fd3d50543c8805dd	Muscle cell	Muscle cell	769
+library	DATASET_a616fd3d50543c8805dd	Muscle cell	Myeloid cell	40
+library	DATASET_a616fd3d50543c8805dd	Muscle cell	Unresolved	7
+library	DATASET_a616fd3d50543c8805dd	Myeloid cell	Endothelial cell	1
+library	DATASET_a616fd3d50543c8805dd	Myeloid cell	Mesenchymal cell	3
+library	DATASET_a616fd3d50543c8805dd	Myeloid cell	Muscle cell	9
+library	DATASET_a616fd3d50543c8805dd	Myeloid cell	Myeloid cell	94
+library	DATASET_a616fd3d50543c8805dd	Myeloid cell	Unresolved	3
+library	DATASET_a621767112587b8c06c4	B cell	B cell	1311
+library	DATASET_a621767112587b8c06c4	B cell	T cell	102
+library	DATASET_a621767112587b8c06c4	Natural killer cell	T cell	6
+library	DATASET_a621767112587b8c06c4	T cell	B cell	5
+library	DATASET_a621767112587b8c06c4	T cell	T cell	737
+library	DATASET_ac2b53b4e3e653f591b0	B cell	Muscle cell	1
+library	DATASET_ac2b53b4e3e653f591b0	Endothelial cell	Endothelial cell	42
+library	DATASET_ac2b53b4e3e653f591b0	Endothelial cell	Muscle cell	3
+library	DATASET_ac2b53b4e3e653f591b0	Endothelial cell	Myeloid cell	1
+library	DATASET_ac2b53b4e3e653f591b0	Glial cell	Muscle cell	3
+library	DATASET_ac2b53b4e3e653f591b0	Mesenchymal cell	Endothelial cell	3
+library	DATASET_ac2b53b4e3e653f591b0	Mesenchymal cell	Mesenchymal cell	151
+library	DATASET_ac2b53b4e3e653f591b0	Mesenchymal cell	Muscle cell	14
+library	DATASET_ac2b53b4e3e653f591b0	Muscle cell	Endothelial cell	4
+library	DATASET_ac2b53b4e3e653f591b0	Muscle cell	Mesenchymal cell	4
+library	DATASET_ac2b53b4e3e653f591b0	Muscle cell	Muscle cell	225
+library	DATASET_ac2b53b4e3e653f591b0	Myeloid cell	Muscle cell	15
+library	DATASET_ac2b53b4e3e653f591b0	Myeloid cell	Myeloid cell	90
+library	DATASET_ad5a0d21a6fd362228d6	T cell	T cell	973
+library	DATASET_adb50dcbfe348a75226f	B cell	Mesenchymal cell	5
+library	DATASET_adb50dcbfe348a75226f	Endothelial cell	Endothelial cell	416
+library	DATASET_adb50dcbfe348a75226f	Endothelial cell	Mesenchymal cell	109
+library	DATASET_adb50dcbfe348a75226f	Epithelial cell	Endothelial cell	3
+library	DATASET_adb50dcbfe348a75226f	Epithelial cell	Mesenchymal cell	16
+library	DATASET_adb50dcbfe348a75226f	Glial cell	Endothelial cell	2
+library	DATASET_adb50dcbfe348a75226f	Glial cell	Mesenchymal cell	3
+library	DATASET_adb50dcbfe348a75226f	Mesenchymal cell	Endothelial cell	77
+library	DATASET_adb50dcbfe348a75226f	Mesenchymal cell	Mesenchymal cell	572
+library	DATASET_adb50dcbfe348a75226f	Muscle cell	Endothelial cell	44
+library	DATASET_adb50dcbfe348a75226f	Muscle cell	Mesenchymal cell	34
+library	DATASET_adb50dcbfe348a75226f	Muscle cell	Muscle cell	12
+library	DATASET_adb50dcbfe348a75226f	Myeloid cell	Endothelial cell	43
+library	DATASET_adb50dcbfe348a75226f	Myeloid cell	Mesenchymal cell	398
+library	DATASET_b54bea8556d2867542f6	T cell	T cell	2797
+library	DATASET_b7187b4e55414050f987	B cell	Muscle cell	1
+library	DATASET_b7187b4e55414050f987	Endothelial cell	Endothelial cell	41
+library	DATASET_b7187b4e55414050f987	Endothelial cell	Mesenchymal cell	3
+library	DATASET_b7187b4e55414050f987	Mesenchymal cell	Endothelial cell	1
+library	DATASET_b7187b4e55414050f987	Mesenchymal cell	Mesenchymal cell	28
+library	DATASET_b7187b4e55414050f987	Muscle cell	Muscle cell	46
+library	DATASET_b7187b4e55414050f987	Myeloid cell	Mesenchymal cell	2
+library	DATASET_b7187b4e55414050f987	Myeloid cell	Muscle cell	1
+library	DATASET_b7187b4e55414050f987	Myeloid cell	Myeloid cell	33
+library	DATASET_bbc49fff4f5dd25accfd	B cell	Myeloid cell	3
+library	DATASET_bbc49fff4f5dd25accfd	Endothelial cell	Endothelial cell	812
+library	DATASET_bbc49fff4f5dd25accfd	Endothelial cell	Epithelial cell	112
+library	DATASET_bbc49fff4f5dd25accfd	Epithelial cell	Endothelial cell	3
+library	DATASET_bbc49fff4f5dd25accfd	Epithelial cell	Epithelial cell	6053
+library	DATASET_bbc49fff4f5dd25accfd	Mesenchymal cell	Endothelial cell	2
+library	DATASET_bbc49fff4f5dd25accfd	Mesenchymal cell	Epithelial cell	17
+library	DATASET_bbc49fff4f5dd25accfd	Mesenchymal cell	Mesenchymal cell	134
+library	DATASET_bbc49fff4f5dd25accfd	Myeloid cell	Epithelial cell	1
+library	DATASET_bbc49fff4f5dd25accfd	Myeloid cell	Myeloid cell	67
+library	DATASET_bbc49fff4f5dd25accfd	T cell	Myeloid cell	13
+library	DATASET_bd93184e85b1dad5f39a	Endothelial cell	Endothelial cell	111
+library	DATASET_bd93184e85b1dad5f39a	Endothelial cell	Mesenchymal cell	12
+library	DATASET_bd93184e85b1dad5f39a	Endothelial cell	Muscle cell	23
+library	DATASET_bd93184e85b1dad5f39a	Endothelial cell	Myeloid cell	2
+library	DATASET_bd93184e85b1dad5f39a	Epithelial cell	Endothelial cell	2
+library	DATASET_bd93184e85b1dad5f39a	Epithelial cell	Mesenchymal cell	3
+library	DATASET_bd93184e85b1dad5f39a	Epithelial cell	Muscle cell	2
+library	DATASET_bd93184e85b1dad5f39a	Epithelial cell	Myeloid cell	1
+library	DATASET_bd93184e85b1dad5f39a	Glial cell	Endothelial cell	1
+library	DATASET_bd93184e85b1dad5f39a	Glial cell	Mesenchymal cell	2
+library	DATASET_bd93184e85b1dad5f39a	Mesenchymal cell	Endothelial cell	26
+library	DATASET_bd93184e85b1dad5f39a	Mesenchymal cell	Mesenchymal cell	87
+library	DATASET_bd93184e85b1dad5f39a	Mesenchymal cell	Muscle cell	8
+library	DATASET_bd93184e85b1dad5f39a	Muscle cell	Mesenchymal cell	9
+library	DATASET_bd93184e85b1dad5f39a	Muscle cell	Muscle cell	516
+library	DATASET_bd93184e85b1dad5f39a	Myeloid cell	Endothelial cell	8
+library	DATASET_bd93184e85b1dad5f39a	Myeloid cell	Mesenchymal cell	12
+library	DATASET_bd93184e85b1dad5f39a	Myeloid cell	Muscle cell	1
+library	DATASET_bd93184e85b1dad5f39a	Myeloid cell	Myeloid cell	27
+library	DATASET_c4136ec9e1a6ad329fdf	B cell	Mesenchymal cell	1
+library	DATASET_c4136ec9e1a6ad329fdf	Endothelial cell	Endothelial cell	261
+library	DATASET_c4136ec9e1a6ad329fdf	Endothelial cell	Mesenchymal cell	36
+library	DATASET_c4136ec9e1a6ad329fdf	Endothelial cell	Muscle cell	58
+library	DATASET_c4136ec9e1a6ad329fdf	Endothelial cell	Myeloid cell	15
+library	DATASET_c4136ec9e1a6ad329fdf	Epithelial cell	Mesenchymal cell	5
+library	DATASET_c4136ec9e1a6ad329fdf	Epithelial cell	Muscle cell	5
+library	DATASET_c4136ec9e1a6ad329fdf	Glial cell	Endothelial cell	5
+library	DATASET_c4136ec9e1a6ad329fdf	Glial cell	Muscle cell	4
+library	DATASET_c4136ec9e1a6ad329fdf	Mesenchymal cell	Endothelial cell	10
+library	DATASET_c4136ec9e1a6ad329fdf	Mesenchymal cell	Mesenchymal cell	218
+library	DATASET_c4136ec9e1a6ad329fdf	Mesenchymal cell	Muscle cell	30
+library	DATASET_c4136ec9e1a6ad329fdf	Mesenchymal cell	Myeloid cell	12
+library	DATASET_c4136ec9e1a6ad329fdf	Muscle cell	Endothelial cell	6
+library	DATASET_c4136ec9e1a6ad329fdf	Muscle cell	Mesenchymal cell	20
+library	DATASET_c4136ec9e1a6ad329fdf	Muscle cell	Muscle cell	1109
+library	DATASET_c4136ec9e1a6ad329fdf	Muscle cell	Myeloid cell	47
+library	DATASET_c4136ec9e1a6ad329fdf	Myeloid cell	Endothelial cell	9
+library	DATASET_c4136ec9e1a6ad329fdf	Myeloid cell	Mesenchymal cell	4
+library	DATASET_c4136ec9e1a6ad329fdf	Myeloid cell	Muscle cell	8
+library	DATASET_c4136ec9e1a6ad329fdf	Myeloid cell	Myeloid cell	111
+library	DATASET_c41c597aaa53434e45ae	Neuron	Neuron	1393
+library	DATASET_c500135ce807552ed761	B cell	Myeloid cell	1
+library	DATASET_c500135ce807552ed761	Endothelial cell	Endothelial cell	245
+library	DATASET_c500135ce807552ed761	Endothelial cell	Mesenchymal cell	102
+library	DATASET_c500135ce807552ed761	Endothelial cell	Muscle cell	32
+library	DATASET_c500135ce807552ed761	Endothelial cell	Myeloid cell	13
+library	DATASET_c500135ce807552ed761	Epithelial cell	Endothelial cell	1
+library	DATASET_c500135ce807552ed761	Epithelial cell	Mesenchymal cell	6
+library	DATASET_c500135ce807552ed761	Glial cell	Endothelial cell	1
+library	DATASET_c500135ce807552ed761	Glial cell	Mesenchymal cell	3
+library	DATASET_c500135ce807552ed761	Glial cell	Muscle cell	1
+library	DATASET_c500135ce807552ed761	Mesenchymal cell	Endothelial cell	29
+library	DATASET_c500135ce807552ed761	Mesenchymal cell	Mesenchymal cell	554
+library	DATASET_c500135ce807552ed761	Mesenchymal cell	Muscle cell	44
+library	DATASET_c500135ce807552ed761	Mesenchymal cell	Myeloid cell	16
+library	DATASET_c500135ce807552ed761	Mesenchymal cell	Natural killer cell	2
+library	DATASET_c500135ce807552ed761	Muscle cell	Mesenchymal cell	27
+library	DATASET_c500135ce807552ed761	Muscle cell	Muscle cell	520
+library	DATASET_c500135ce807552ed761	Muscle cell	Natural killer cell	1
+library	DATASET_c500135ce807552ed761	Myeloid cell	Endothelial cell	5
+library	DATASET_c500135ce807552ed761	Myeloid cell	Mesenchymal cell	14
+library	DATASET_c500135ce807552ed761	Myeloid cell	Muscle cell	15
+library	DATASET_c500135ce807552ed761	Myeloid cell	Myeloid cell	259
+library	DATASET_c500135ce807552ed761	Myeloid cell	Natural killer cell	7
+library	DATASET_c9638d7eab1d8258cb10	Endothelial cell	Endothelial cell	42
+library	DATASET_c9638d7eab1d8258cb10	Endothelial cell	Neuron	1
+library	DATASET_c9638d7eab1d8258cb10	Glial cell	Glial cell	1133
+library	DATASET_c9638d7eab1d8258cb10	Glial cell	Neuron	32
+library	DATASET_c9638d7eab1d8258cb10	Mesenchymal cell	Endothelial cell	1
+library	DATASET_c9638d7eab1d8258cb10	Myeloid cell	Endothelial cell	1
+library	DATASET_c9638d7eab1d8258cb10	Myeloid cell	Neuron	2
+library	DATASET_c9638d7eab1d8258cb10	Neuron	Endothelial cell	1
+library	DATASET_c9638d7eab1d8258cb10	Neuron	Glial cell	4
+library	DATASET_c9638d7eab1d8258cb10	Neuron	Neuron	381
+library	DATASET_ca4047aba79467edb322	B cell	B cell	4
+library	DATASET_ca4047aba79467edb322	B cell	Epithelial cell	2
+library	DATASET_ca4047aba79467edb322	Endothelial cell	Endothelial cell	985
+library	DATASET_ca4047aba79467edb322	Endothelial cell	Epithelial cell	7
+library	DATASET_ca4047aba79467edb322	Epithelial cell	Endothelial cell	8
+library	DATASET_ca4047aba79467edb322	Epithelial cell	Epithelial cell	5619
+library	DATASET_ca4047aba79467edb322	Epithelial cell	Mesenchymal cell	4
+library	DATASET_ca4047aba79467edb322	Epithelial cell	Myeloid cell	2
+library	DATASET_ca4047aba79467edb322	Epithelial cell	T cell	2
+library	DATASET_ca4047aba79467edb322	Epithelial cell	Unresolved	61
+library	DATASET_ca4047aba79467edb322	Mesenchymal cell	B cell	1
+library	DATASET_ca4047aba79467edb322	Mesenchymal cell	Endothelial cell	1
+library	DATASET_ca4047aba79467edb322	Mesenchymal cell	Epithelial cell	4
+library	DATASET_ca4047aba79467edb322	Mesenchymal cell	Mesenchymal cell	412
+library	DATASET_ca4047aba79467edb322	Myeloid cell	Epithelial cell	3
+library	DATASET_ca4047aba79467edb322	Myeloid cell	Myeloid cell	133
+library	DATASET_ca4047aba79467edb322	T cell	Endothelial cell	1
+library	DATASET_ca4047aba79467edb322	T cell	T cell	45
+library	DATASET_d0334d87e4ecb48d5a32	B cell	Epithelial cell	1
+library	DATASET_d0334d87e4ecb48d5a32	B cell	Myeloid cell	9
+library	DATASET_d0334d87e4ecb48d5a32	Endothelial cell	Endothelial cell	530
+library	DATASET_d0334d87e4ecb48d5a32	Endothelial cell	Epithelial cell	56
+library	DATASET_d0334d87e4ecb48d5a32	Epithelial cell	Endothelial cell	2
+library	DATASET_d0334d87e4ecb48d5a32	Epithelial cell	Epithelial cell	8098
+library	DATASET_d0334d87e4ecb48d5a32	Epithelial cell	Glial cell	52
+library	DATASET_d0334d87e4ecb48d5a32	Epithelial cell	Mesenchymal cell	6
+library	DATASET_d0334d87e4ecb48d5a32	Epithelial cell	Myeloid cell	14
+library	DATASET_d0334d87e4ecb48d5a32	Mesenchymal cell	Endothelial cell	1
+library	DATASET_d0334d87e4ecb48d5a32	Mesenchymal cell	Epithelial cell	49
+library	DATASET_d0334d87e4ecb48d5a32	Mesenchymal cell	Mesenchymal cell	251
+library	DATASET_d0334d87e4ecb48d5a32	Myeloid cell	Epithelial cell	1
+library	DATASET_d0334d87e4ecb48d5a32	Myeloid cell	Myeloid cell	137
+library	DATASET_d0334d87e4ecb48d5a32	T cell	Epithelial cell	2
+library	DATASET_d0334d87e4ecb48d5a32	T cell	Myeloid cell	22
+library	DATASET_d178296e16ec14e38f67	B cell	Mesenchymal cell	1
+library	DATASET_d178296e16ec14e38f67	B cell	T cell	1
+library	DATASET_d178296e16ec14e38f67	Endothelial cell	Endothelial cell	367
+library	DATASET_d178296e16ec14e38f67	Endothelial cell	Mesenchymal cell	67
+library	DATASET_d178296e16ec14e38f67	Endothelial cell	Muscle cell	17
+library	DATASET_d178296e16ec14e38f67	Endothelial cell	T cell	4
+library	DATASET_d178296e16ec14e38f67	Epithelial cell	Endothelial cell	1
+library	DATASET_d178296e16ec14e38f67	Epithelial cell	Mesenchymal cell	4
+library	DATASET_d178296e16ec14e38f67	Glial cell	Mesenchymal cell	3
+library	DATASET_d178296e16ec14e38f67	Glial cell	Muscle cell	1
+library	DATASET_d178296e16ec14e38f67	Mesenchymal cell	Endothelial cell	15
+library	DATASET_d178296e16ec14e38f67	Mesenchymal cell	Mesenchymal cell	1054
+library	DATASET_d178296e16ec14e38f67	Mesenchymal cell	Muscle cell	27
+library	DATASET_d178296e16ec14e38f67	Mesenchymal cell	Myeloid cell	6
+library	DATASET_d178296e16ec14e38f67	Mesenchymal cell	T cell	10
+library	DATASET_d178296e16ec14e38f67	Muscle cell	Endothelial cell	5
+library	DATASET_d178296e16ec14e38f67	Muscle cell	Mesenchymal cell	11
+library	DATASET_d178296e16ec14e38f67	Muscle cell	Muscle cell	557
+library	DATASET_d178296e16ec14e38f67	Myeloid cell	Endothelial cell	9
+library	DATASET_d178296e16ec14e38f67	Myeloid cell	Mesenchymal cell	88
+library	DATASET_d178296e16ec14e38f67	Myeloid cell	Muscle cell	205
+library	DATASET_d178296e16ec14e38f67	Myeloid cell	Myeloid cell	242
+library	DATASET_d178296e16ec14e38f67	Myeloid cell	T cell	12
+library	DATASET_e02b7c176b802cdbc1af	Endothelial cell	Endothelial cell	99
+library	DATASET_e02b7c176b802cdbc1af	Endothelial cell	Glial cell	1
+library	DATASET_e02b7c176b802cdbc1af	Endothelial cell	Mesenchymal cell	76
+library	DATASET_e02b7c176b802cdbc1af	Glial cell	Endothelial cell	2
+library	DATASET_e02b7c176b802cdbc1af	Glial cell	Glial cell	4729
+library	DATASET_e02b7c176b802cdbc1af	Glial cell	Myeloid cell	1
+library	DATASET_e02b7c176b802cdbc1af	Glial cell	Neuron	13
+library	DATASET_e02b7c176b802cdbc1af	Mesenchymal cell	Endothelial cell	1
+library	DATASET_e02b7c176b802cdbc1af	Mesenchymal cell	Mesenchymal cell	11
+library	DATASET_e02b7c176b802cdbc1af	Myeloid cell	B cell	30
+library	DATASET_e02b7c176b802cdbc1af	Myeloid cell	Glial cell	11
+library	DATASET_e02b7c176b802cdbc1af	Myeloid cell	Mesenchymal cell	2
+library	DATASET_e02b7c176b802cdbc1af	Myeloid cell	Myeloid cell	843
+library	DATASET_e02b7c176b802cdbc1af	Myeloid cell	Neuron	2
+library	DATASET_e02b7c176b802cdbc1af	Myeloid cell	T cell	54
+library	DATASET_e02b7c176b802cdbc1af	Neuron	Glial cell	8
+library	DATASET_e02b7c176b802cdbc1af	Neuron	Myeloid cell	4
+library	DATASET_e02b7c176b802cdbc1af	Neuron	Neuron	2931
+library	DATASET_e30dd006f52b0dd85bd8	B cell	Endothelial cell	1
+library	DATASET_e30dd006f52b0dd85bd8	B cell	Myeloid cell	17
+library	DATASET_e30dd006f52b0dd85bd8	Endothelial cell	Endothelial cell	840
+library	DATASET_e30dd006f52b0dd85bd8	Endothelial cell	Epithelial cell	43
+library	DATASET_e30dd006f52b0dd85bd8	Endothelial cell	Myeloid cell	2
+library	DATASET_e30dd006f52b0dd85bd8	Epithelial cell	Endothelial cell	3
+library	DATASET_e30dd006f52b0dd85bd8	Epithelial cell	Epithelial cell	5790
+library	DATASET_e30dd006f52b0dd85bd8	Epithelial cell	Mesenchymal cell	1
+library	DATASET_e30dd006f52b0dd85bd8	Epithelial cell	Myeloid cell	6
+library	DATASET_e30dd006f52b0dd85bd8	Epithelial cell	Unresolved	107
+library	DATASET_e30dd006f52b0dd85bd8	Mesenchymal cell	Epithelial cell	23
+library	DATASET_e30dd006f52b0dd85bd8	Mesenchymal cell	Mesenchymal cell	88
+library	DATASET_e30dd006f52b0dd85bd8	Mesenchymal cell	Myeloid cell	3
+library	DATASET_e30dd006f52b0dd85bd8	Myeloid cell	Endothelial cell	1
+library	DATASET_e30dd006f52b0dd85bd8	Myeloid cell	Epithelial cell	1
+library	DATASET_e30dd006f52b0dd85bd8	Myeloid cell	Myeloid cell	92
+library	DATASET_e30dd006f52b0dd85bd8	T cell	Endothelial cell	1
+library	DATASET_e30dd006f52b0dd85bd8	T cell	Epithelial cell	1
+library	DATASET_e30dd006f52b0dd85bd8	T cell	Myeloid cell	41
+library	DATASET_e6a75ea2573e30da6472	T cell	T cell	3884
+library	DATASET_eb1d31a9be19cdb33902	Neuron	Neuron	1503
+library	DATASET_f08056dd0f51d25d17be	Endothelial cell	Glial cell	1
+library	DATASET_f08056dd0f51d25d17be	Glial cell	Glial cell	2614
+library	DATASET_f08056dd0f51d25d17be	Glial cell	Neuron	4
+library	DATASET_f08056dd0f51d25d17be	Myeloid cell	Glial cell	28
+library	DATASET_f08056dd0f51d25d17be	Myeloid cell	Neuron	2
+library	DATASET_f08056dd0f51d25d17be	Neuron	Glial cell	1
+library	DATASET_f08056dd0f51d25d17be	Neuron	Neuron	168
+library	DATASET_f0de497bc9f5d923e329	B cell	Epithelial cell	1
+library	DATASET_f0de497bc9f5d923e329	B cell	Myeloid cell	23
+library	DATASET_f0de497bc9f5d923e329	Endothelial cell	Endothelial cell	911
+library	DATASET_f0de497bc9f5d923e329	Endothelial cell	Epithelial cell	131
+library	DATASET_f0de497bc9f5d923e329	Epithelial cell	Endothelial cell	35
+library	DATASET_f0de497bc9f5d923e329	Epithelial cell	Epithelial cell	6591
+library	DATASET_f0de497bc9f5d923e329	Epithelial cell	Mesenchymal cell	26
+library	DATASET_f0de497bc9f5d923e329	Epithelial cell	Myeloid cell	1
+library	DATASET_f0de497bc9f5d923e329	Mesenchymal cell	Epithelial cell	43
+library	DATASET_f0de497bc9f5d923e329	Mesenchymal cell	Mesenchymal cell	97
+library	DATASET_f0de497bc9f5d923e329	Myeloid cell	Epithelial cell	2
+library	DATASET_f0de497bc9f5d923e329	Myeloid cell	Myeloid cell	127
+library	DATASET_f0de497bc9f5d923e329	T cell	T cell	39
+library	DATASET_f35fd5a5aed23f3a2d78	B cell	B cell	24
+library	DATASET_f35fd5a5aed23f3a2d78	B cell	Natural killer cell	1
+library	DATASET_f35fd5a5aed23f3a2d78	Natural killer cell	B cell	2
+library	DATASET_f35fd5a5aed23f3a2d78	Natural killer cell	Natural killer cell	1
+library	DATASET_f35fd5a5aed23f3a2d78	T cell	B cell	3
+library	DATASET_f35fd5a5aed23f3a2d78	T cell	Natural killer cell	1
+library	DATASET_f7d18c1e21caf28d1a7a	B cell	B cell	209
+library	DATASET_f7d18c1e21caf28d1a7a	B cell	Natural killer cell	24
+library	DATASET_f7d18c1e21caf28d1a7a	B cell	T cell	175
+library	DATASET_f7d18c1e21caf28d1a7a	Natural killer cell	Myeloid cell	3
+library	DATASET_f7d18c1e21caf28d1a7a	Natural killer cell	Natural killer cell	2201
+library	DATASET_f7d18c1e21caf28d1a7a	Natural killer cell	T cell	248
+library	DATASET_f7d18c1e21caf28d1a7a	T cell	B cell	3
+library	DATASET_f7d18c1e21caf28d1a7a	T cell	Myeloid cell	2
+library	DATASET_f7d18c1e21caf28d1a7a	T cell	Natural killer cell	78
+library	DATASET_f7d18c1e21caf28d1a7a	T cell	T cell	5040

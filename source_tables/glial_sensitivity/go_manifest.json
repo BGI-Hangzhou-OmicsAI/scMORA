@@ -1,0 +1,9 @@
+{
+  "library": "GO_Biological_Process_2025",
+  "url": "https://maayanlab.cloud/Enrichr/geneSetLibrary?mode=text&libraryName=GO_Biological_Process_2025",
+  "sha256": "0fc02458765cfce6c9348dce9f7a9397c6caf7c09ba318f468135d7ac60342ee",
+  "bytes": 1355235,
+  "terms": 5343,
+  "retrieved_utc": "2026-11-02T03:45:33.726133+00:00",
+  "use": "Download reference sets only; compute enrichment locally using measured-gene background."
+}

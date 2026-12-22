@@ -1,0 +1,34 @@
+measure	libraries	denominator_libraries	percent	source_field	interpretation
+rna_n_genes	1520	1520	100.000000	R11_QC_metrics_formal_libraries.tsv: rna_n_genes	Per-cell counts or detected features summarized within library at both QC stages.
+rna_total_counts	1520	1520	100.000000	R11_QC_metrics_formal_libraries.tsv: rna_total_counts	Per-cell counts or detected features summarized within library at both QC stages.
+atac_n_peaks	1520	1520	100.000000	R11_QC_metrics_formal_libraries.tsv: atac_n_peaks	Per-cell counts or detected features summarized within library at both QC stages.
+atac_total_peak_counts	1520	1520	100.000000	R11_QC_metrics_formal_libraries.tsv: atac_total_peak_counts	Per-cell counts or detected features summarized within library at both QC stages.
+RNA/ATAC cell IDs and row order verified	1520	1520	100.000000	pairing_revalidation_status	Current paired observation axes and retained-cell selection.
+Original-source sparse count rows independently rechecked by SHA-256	84	1520	5.526316	pairing_revalidation_scope + R6_pairing_56_library_checks.tsv + Table_S2A_joint_source_row_checks.tsv	Targeted source objects, 414,541 source-QC cells in each modality (413,053 subsequently retained).
+10x Multiome	1434	1520	94.342105	technology	Curated platform stratum.
+DOGMA-seq	30	1520	1.973684	technology	Curated platform stratum.
+Unreported	56	1520	3.684211	technology	Curated platform stratum.
+Source mitochondrial metric available	259	1520	17.039474	reuse_source_mito_available	Author-reported mitochondrial percentage in 23 fruit-fly libraries and legacy-preprocessing RNA mitochondrial percentage in 236 human libraries.
+Source TSS enrichment available	20	1520	1.315789	reuse_source_tss_available	Author-supplied TSS metric. Figure 2D separately evaluates marker-promoter accessibility.
+Source doublet flag available	23	1520	1.513158	source_qc_doublet_flag_available	Source singlet/doublet field present. Only singlet calls were observed in the available records from these 23 fruit-fly libraries; source doublet enrichment cannot be estimated.
+scMORA doublet filtering applied	0	1520	0.000000	doublet_filtering	Release-level exclusion of predicted doublets.
+Raw fragment files distributed	0	1520	0.000000	fragments_available	The release distributes peak matrices and omits raw fragment files.
+Count semantics verified	1507	1520	99.144737	reuse_count_semantics_verified	Curated evidence supports interpretation of matrix count units and processing.
+Count semantics unresolved	13	1520	0.855263	reuse_count_semantics_verified = false	Post-QC detection summaries appear in Table S2B.
+Outside native unadjusted count criterion	56	1520	3.684211	reuse_native_unadjusted_counts = false	Includes author processing, peak recounts and unresolved provenance of native counts.
+Author CellBender RNA correction documented	2	1520	0.131579	rna_count_processing	Upstream processing supplied by the original authors.
+SHA-256 source rows: ARC_whitelist_mapping_then_intersection | 10x Multiome	6	6	100.000000	Table_S2A_pairing_by_workflow_platform.tsv	6 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: ARC_whitelist_mapping_then_intersection | DOGMA-seq	0	0		Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: ARC_whitelist_mapping_then_intersection | unreported	0	0		Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: exact_full_cell_id_intersection_then_reorder | 10x Multiome	2	2	100.000000	Table_S2A_pairing_by_workflow_platform.tsv	2 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: exact_full_cell_id_intersection_then_reorder | DOGMA-seq	0	0		Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: exact_full_cell_id_intersection_then_reorder | unreported	0	0		Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_Seurat_object_exact_cell_ids | 10x Multiome	15	15	100.000000	Table_S2A_pairing_by_workflow_platform.tsv	15 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_Seurat_object_exact_cell_ids | DOGMA-seq	0	0		Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_Seurat_object_exact_cell_ids | unreported	33	33	100.000000	Table_S2A_pairing_by_workflow_platform.tsv	33 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_barcode_on_joint_source_axis | 10x Multiome	7	234	2.991453	Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 7 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_barcode_on_joint_source_axis | DOGMA-seq	0	0		Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 0 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_barcode_on_joint_source_axis | unreported	1	2	50.000000	Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 1 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_joint_matrix_barcode_axis | 10x Multiome	13	1177	1.104503	Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 13 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_joint_matrix_barcode_axis | DOGMA-seq	5	30	16.666667	Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 5 new checks in this workflow/platform stratum.
+SHA-256 source rows: same_joint_matrix_barcode_axis | unreported	2	21	9.523810	Table_S2A_pairing_by_workflow_platform.tsv	0 previous plus 2 new checks in this workflow/platform stratum.

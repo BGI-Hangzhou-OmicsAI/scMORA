@@ -1,0 +1,693 @@
+species	assembly	mito_contig	gene_id	gene_symbol	biotype	source_url
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028210		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028211		Mt_rRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028212		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028213		Mt_rRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028214		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028215	ND1	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028216		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028217		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028218		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028219	ND2	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028220		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028221		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028222		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028223		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028224		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028225	COX1	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028226		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028227		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028228	COX2	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028229		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028230	ATP8	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028231	ATP6	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028232	COX3	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028233		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028234	ND3	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028235		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028236	ND4L	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028237	ND4	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028238		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028239		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028240		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028241	ND5	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028242	ND6	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028243		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028244	CYTB	protein_coding	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028245		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Anolis_carolinensis	AnoCar2.0v2	MT	ENSACAG00000028246		Mt_tRNA	https://rest.ensembl.org/overlap/region/anolis_carolinensis/MT:1-17223?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00010		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00020		rRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00030		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00040		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00050		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00060		nontranslating_CDS	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00070		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00080	rpl16	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00090	rps3	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00100		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00110	ccb206	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00120		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00130		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00140		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00150		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00160	cox2	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00170		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00180	ccmFC	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00190		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00200	orf107b	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00210	AT2G07725	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00220		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00230		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00240		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00250		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00260		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00270	nad6	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00280		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00285		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00290		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00300		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00310		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00320		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00330		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00340		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00350		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00360		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00370		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00380		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00390		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00400		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00410		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00420		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00430	AT2G07701	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00440		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00450		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00460		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00470		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00480	atp8	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00490		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00500		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00510	nad7	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00513		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00516		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00520	MATR	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00530		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00540	AT2G07713	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00550		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00560	rpl2	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00570		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00580	nad4	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00590		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00600		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00610		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00620		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00630		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00640		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00650	nad4L	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00660		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00665		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00670		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00680		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00690		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00700		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00710		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00720		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00730		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00740		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00750		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00760		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00770		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00780		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00790		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00800		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00810		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00820		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00830	ccmFN1	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00840		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00850		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00860		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00870		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00880		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00890		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00900	ABCI5	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00910		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00920		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00930		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00940		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00950		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00960		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00970		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00980	AT2G07675	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG00990	AT2G07751	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01000		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01010		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01020		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01030		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01040		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01050		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01060		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01070		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01080	atp9	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01090		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01100		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01110		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01120		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01130		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01140		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01150	AT2G07701	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01160		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01170	atp6-2	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01180		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01190	atp1	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01200		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01210		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01220		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01230		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01240		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01250		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01260		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01270	AT2G07696	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01275		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01280		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01290		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01300		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01310		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01320		nontranslating_CDS	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01330		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01340		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01350		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01360	cox1	protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01370		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01380		rRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01390		rRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01400		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG01410		protein_coding	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG09450		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG09730		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG09740		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG09950		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG09960		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Arabidopsis_thaliana	TAIR10	Mt	ATMG09980		tRNA	https://rest.ensembl.org/overlap/region/arabidopsis_thaliana/Mt:1-366924?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043544		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043545		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043546	MT-ND6	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043547		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043548		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043549		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043550	MT-CYB	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043551		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043552		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043554		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043555		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043556	MT-CO2	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043557		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043558	ND1	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043559	MT-ND4L	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043560	COX3	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043561	COX1	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043562		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043563	ND5	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043564	MT-ATP8	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043565		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043566		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043567		Mt_rRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043568	MT-ND3	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043570		Mt_rRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043571	MT-ND2	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043572		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043573		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043574		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043575		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043576		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043577	MT-ND4	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043579		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043580		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043582		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043583		Mt_tRNA	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Bos_taurus	ARS-UCD2.0	MT	ENSBTAG00000043584	MT-ATP6	protein_coding	https://rest.ensembl.org/overlap/region/bos_taurus/MT:1-16338?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063895	mt-nd1	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063899	mt-nd2	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063905	mt-co1	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063908	mt-co2	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063910	mt-atp8	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063911	mt-atp6	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063912	mt-co3	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063914	mt-nd3	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063916	mt-nd4l	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063917	mt-nd4	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063921	mt-nd5	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063922	mt-nd6	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000063924	mt-cyb	protein_coding	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000080128		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000080151		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000080329		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000080337		Mt_rRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000080401		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000080630		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000080718		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000081280		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000081369		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000081443		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000081475		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000081758		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000081938		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000082084		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000082123		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000082716		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000082753		Mt_rRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000082789		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000083046		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000083118		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000083312		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000083462		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000083480		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Danio_rerio	GRCz11	MT	ENSDARG00000083519		Mt_tRNA	https://rest.ensembl.org/overlap/region/danio_rerio/MT:1-16596?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013672	mt:ATPase6	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013673	mt:ATPase8	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013674	mt:CoI	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013675	mt:CoII	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013676	mt:CoIII	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013678	mt:Cyt-b	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013679	mt:ND1	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013680	mt:ND2	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013681	mt:ND3	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013683	mt:ND4L	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013684	mt:ND5	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013685	mt:ND6	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013686	mt:lrRNA	rRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013687	mt:ori	pseudogene	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013688	mt:srRNA	rRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013689	mt:tRNA:Ala-TGC	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013690	mt:tRNA:Cys-GCA	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013691	mt:tRNA:Asp-GTC	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013692	mt:tRNA:Glu-TTC	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013693	mt:tRNA:Phe-GAA	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013694	mt:tRNA:Gly-TCC	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013695	mt:tRNA:His-GTG	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013696	mt:tRNA:Ile-GAT	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013697	mt:tRNA:Lys-CTT	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013698	mt:tRNA:Leu-TAG	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013699	mt:tRNA:Leu-TAA	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013700	mt:tRNA:Met-CAT	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013701	mt:tRNA:Asn-GTT	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013702	mt:tRNA:Pro-TGG	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013703	mt:tRNA:Gln-TTG	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013704	mt:tRNA:Arg-TCG	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013705	mt:tRNA:Ser-GCT	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013706	mt:tRNA:Ser-TGA	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013707	mt:tRNA:Thr-TGT	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013708	mt:tRNA:Val-TAC	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013709	mt:tRNA:Trp-TCA	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0013710	mt:tRNA:Tyr-GTA	tRNA	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Drosophila_melanogaster	BDGP6.54	mitochondrion_genome	FBgn0262952	mt:ND4	protein_coding	https://rest.ensembl.org/overlap/region/drosophila_melanogaster/mitochondrion_genome:1-19524?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027666		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027667		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027668		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027669	MT-CYB	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027670		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027671	MT-ATP6	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027672	MT-CO3	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027673		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027674		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027675	MT-ND4	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027676		Mt_rRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027677	MT-ND6	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027678		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027679	MT-ATP8	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027680		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027681	MT-ND2	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027682		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027683		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027684	MT-ND1	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027685		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027686		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027687		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027688		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027689	MT-CO1	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027690		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027691	MT-ND4L	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027692	MT-CO2	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027693		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027694	MT-ND5	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027695	MT-ND3	protein_coding	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027696		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027697		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027698		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027699		Mt_rRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027700		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027701		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Equus_caballus	EquCab3.0	MT	ENSECAG00000027702		Mt_tRNA	https://rest.ensembl.org/overlap/region/equus_caballus/MT:1-16660?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000002		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000003		Mt_rRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000004		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000005		Mt_rRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000006		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000007	ND1	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000008		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000009		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000010		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000011	ND2	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000012		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000013		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000014		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000015		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000016		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000017	COX1	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000018		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000019		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000020	COX2	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000021		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000022	ATP8	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000023	ATP6	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000024	COX3	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000025		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000026	ND3	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000027		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000028	ND4L	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000029	ND4	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000030		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000031		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000032		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000033	ND5	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000034	CYTB	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000035		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000036		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000037	ND6	protein_coding	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Gallus_gallus	bGalGal1.mat.broiler.GRCg7b	MT	ENSGALG00010000038		Mt_tRNA	https://rest.ensembl.org/overlap/region/gallus_gallus/MT:1-16784?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198695	MT-ND6	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198712	MT-CO2	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198727	MT-CYB	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198763	MT-ND2	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198786	MT-ND5	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198804	MT-CO1	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198840	MT-ND3	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198886	MT-ND4	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198888	MT-ND1	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198899	MT-ATP6	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000198938	MT-CO3	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000209082	MT-TL1	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210049	MT-TF	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210077	MT-TV	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210082	MT-RNR2	Mt_rRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210100	MT-TI	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210107	MT-TQ	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210112	MT-TM	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210117	MT-TW	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210127	MT-TA	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210135	MT-TN	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210140	MT-TC	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210144	MT-TY	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210151	MT-TS1	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210154	MT-TD	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210156	MT-TK	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210164	MT-TG	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210174	MT-TR	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210176	MT-TH	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210184	MT-TS2	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210191	MT-TL2	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210194	MT-TE	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210195	MT-TT	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000210196	MT-TP	Mt_tRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000211459	MT-RNR1	Mt_rRNA	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000212907	MT-ND4L	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Homo_sapiens	GRCh38	MT	ENSG00000228253	MT-ATP8	protein_coding	https://rest.ensembl.org/overlap/region/homo_sapiens/MT:1-16569?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000047891		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000048226	ATP8	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000048290		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000049095		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000049515	ND4L	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000049856		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000049887		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000050431	ND2	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000051125	ND6	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000052247		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000053176	ATP6	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000053671	ND5	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000054154		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000054986		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000055421		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000055554	ND1	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000055785	COX2	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000056829		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000057489	ND4	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000058496		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000059045		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000059165		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000060073	COX1	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000060632	COX3	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000061005		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000061171		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000061750		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000061977		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000062259		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000062540	CYTB	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000063415		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000063802		Mt_rRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000064104		Mt_rRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000064507		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000064764		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000064970		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_fascicularis	Macaca_fascicularis_6.0	MT	ENSMFAG00000065538	ND3	protein_coding	https://rest.ensembl.org/overlap/region/macaca_fascicularis/MT:1-16575?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065352		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065353	ND3	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065354	ND5	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065355		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065356	ND2	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065357		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065358	COX1	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065359	ND6	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065360		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065361		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065362		Mt_rRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065363		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065364		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065365		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065366	COX3	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065367		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065368		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065369		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065370		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065371		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065372	ND1	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065373		Mt_rRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065374		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065375	ATP6	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065376		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065377		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065378		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065379	ND4L	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065380	COX2	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065381		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065382	CYTB	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065383	ATP8	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065384		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065385		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065386		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065387	ND4	protein_coding	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Macaca_mulatta	Mmul_10	MT	ENSMMUG00000065388		Mt_tRNA	https://rest.ensembl.org/overlap/region/macaca_mulatta/MT:1-16564?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064336	mt-Tf	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064337	mt-Rnr1	Mt_rRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064338	mt-Tv	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064339	mt-Rnr2	Mt_rRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064340	mt-Tl1	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064341	mt-Nd1	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064342	mt-Ti	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064343	mt-Tq	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064344	mt-Tm	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064345	mt-Nd2	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064346	mt-Tw	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064347	mt-Ta	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064348	mt-Tn	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064349	mt-Tc	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064350	mt-Ty	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064351	mt-Co1	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064352	mt-Ts1	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064353	mt-Td	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064354	mt-Co2	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064355	mt-Tk	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064356	mt-Atp8	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064357	mt-Atp6	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064358	mt-Co3	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064359	mt-Tg	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064360	mt-Nd3	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064361	mt-Tr	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064363	mt-Nd4	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064364	mt-Th	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064365	mt-Ts2	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064366	mt-Tl2	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064367	mt-Nd5	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064368	mt-Nd6	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064369	mt-Te	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064370	mt-Cytb	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064371	mt-Tt	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000064372	mt-Tp	Mt_tRNA	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Mus_musculus	GRCm39	MT	ENSMUSG00000065947	mt-Nd4l	protein_coding	https://rest.ensembl.org/overlap/region/mus_musculus/MT:1-16299?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029081		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029082		Mt_rRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029083		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029084		Mt_rRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029085		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029086	ND1	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029087		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029088		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029089		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029090	ND2	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029091		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029092		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029093		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029094		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029095		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029096	COX1	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029097		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029098		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029099	COX2	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029100		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029101	ATP8	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029102	ATP6	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029103	COX3	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029104		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029105	ND3	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029106		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029107	ND4L	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029108	ND4	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029109		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029110		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029111		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029112	ND5	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029113	ND6	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029114		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029115	CYTB	protein_coding	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029116		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryctolagus_cuniculus	OryCun2.0	MT	ENSOCUG00000029117		Mt_tRNA	https://rest.ensembl.org/overlap/region/oryctolagus_cuniculus/MT:1-17245?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA049761202	tRNA-Trp	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA049761207	tRNA-Glu	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA049761212	tRNA-Glu	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA049761216	tRNA-Asn	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA049761426	tRNA-Trp	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013661	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013662	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013663	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013664	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013665	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013666	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013667	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013668	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013669	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013670	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013671	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013672	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013673	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	ENSRNA050013674	Intron_gpII	sense_intronic	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373608	rrn26	rRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373610	pseudo-trnV	tRNA_pseudogene	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373611	rrn5	rRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373612	trnF	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373613	trnI	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373614	trnM	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373615	trnR	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373616	trnM	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373619	trnD	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373620	trnC	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373621	pseudo-trnI	tRNA_pseudogene	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373624	trnfM	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373629	trnN	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373635	trnY	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373640	trnK	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373643	pseudo-trnP	tRNA_pseudogene	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373647	rrn18	rRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373650	trnS	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373652	trnH	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373653	trnS	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373657	trnS	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373669	trnQ	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	EPlORYSAT000373673	trnP	tRNA	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-atp1		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-atp6		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-atp9	atp9	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-ccmB	ccmB	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-ccmC	orf240	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-ccmFc		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-ccmFn		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-cob	cob	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-cox1		nontranslating_CDS	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-cox2		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-cox3	cox3	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-mat-r	mat-r	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad1		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad2		nontranslating_CDS	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad3	nad3	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad4		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad4L		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad5		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad6		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad7		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-nad9	nad9	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf152a	orf152a	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf152b	orf152b	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf153	orf153	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf160	orf160	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf161	orf161	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf162	orf162	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf165	orf165	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf173	orf173	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf176	orf176	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf181	orf181	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf183	orf183	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf187	orf187	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf194	orf194	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf224	orf224	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf241	orf241	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf25	orf25	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf258	orf258	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf284	orf284	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf288	orf288	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orf490	orf490	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orfB	orfB	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-orfX	orfX	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rpl2-2		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rpl5	rpl5	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps1	rps1	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps12-2	rps12	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps13	rps13	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps19-2	rps19	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps2-2	rps2	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps3-2		protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps4	rps4	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Oryza_sativa	IRGSP-1.0	Mt	gene-rps7-3	rps7	protein_coding	https://rest.ensembl.org/overlap/region/oryza_sativa/Mt:1-490520?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029042	Mt-nd6	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029070	AY172581.1	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029145	AY172581.2	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029171	AY172581.3	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029301	AY172581.4	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029389	AY172581.5	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029677	AY172581.6	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029707	Mt-nd4	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029954	AY172581.7	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000029971	Mt-nd5	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000030339	AY172581.8	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000030371	Mt-co2	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000030478	AY172581.9	Mt_rRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000030644	Mt-nd1	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000030700	Mt-co3	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031033	Mt-nd2	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031053	Mt-nd4l	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031333	AY172581.10	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031667	AY172581.11	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031685	AY172581.12	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031766	Mt-cyb	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031780	AY172581.13	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000031979	Mt-atp6	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000032112	AY172581.14	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000032274	AY172581.15	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000032320	AY172581.16	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000032578	AY172581.17	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000032609	AY172581.18	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000032882	AY172581.19	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000032997	AY172581.20	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000033299	Mt-atp8	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000033545	AY172581.21	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000033615	Mt-nd3	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000033932	AY172581.22	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000033957	AY172581.23	Mt_tRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000034234	Mt-co1	protein_coding	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json
+Rattus_norvegicus	GRCr8	MT	ENSRNOG00000081248		Mt_rRNA	https://rest.ensembl.org/overlap/region/rattus_norvegicus/MT:1-16300?feature=gene;content-type=application/json

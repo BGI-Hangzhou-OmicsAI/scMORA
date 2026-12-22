@@ -1,0 +1,303 @@
+{
+  "selected_libraries": 42,
+  "selected_retained_cells": 152384,
+  "complete_libraries": 37,
+  "glial_cells": 87666,
+  "study_count": 5,
+  "shared_ortholog_background": 6492,
+  "common_background_excluding_markers": 6468,
+  "rna_stable_genes": 951,
+  "joint_stable_genes": 268,
+  "shared_by_type": {
+    "OPC": 142,
+    "Astrocyte": 68,
+    "Oligodendrocyte": 58
+  },
+  "matching_row_best": 36,
+  "matching_column_best": 36,
+  "matching_comparisons": 36,
+  "correlations_range": {
+    "rna": [
+      0.3580946995514966,
+      0.4877491654381583
+    ],
+    "atac": [
+      0.2003756726327824,
+      0.41556764344710817
+    ]
+  },
+  "core_correlations": [
+    {
+      "human_study": "GSE193688",
+      "mouse_study": "GSE267831",
+      "pair": "H1 / M1",
+      "modality": "rna",
+      "cell_type": "Astrocyte",
+      "spearman": 0.4226622685265411,
+      "bootstrap_low": 0.3853655649172563,
+      "bootstrap_high": 0.42459060451940234,
+      "bootstrap_replicates": 300
+    },
+    {
+      "human_study": "GSE193688",
+      "mouse_study": "GSE267831",
+      "pair": "H1 / M1",
+      "modality": "rna",
+      "cell_type": "Oligodendrocyte",
+      "spearman": 0.465697671522901,
+      "bootstrap_low": 0.4345734723843671,
+      "bootstrap_high": 0.4759748468629512,
+      "bootstrap_replicates": 300
+    },
+    {
+      "human_study": "GSE193688",
+      "mouse_study": "GSE267831",
+      "pair": "H1 / M1",
+      "modality": "rna",
+      "cell_type": "OPC",
+      "spearman": 0.4464122605457029,
+      "bootstrap_low": 0.4095234745697585,
+      "bootstrap_high": 0.4487099453909113,
+      "bootstrap_replicates": 300
+    },
+    {
+      "human_study": "GSE193688",
+      "mouse_study": "GSE267831",
+      "pair": "H1 / M1",
+      "modality": "atac",
+      "cell_type": "Astrocyte",
+      "spearman": 0.3706147809276509,
+      "bootstrap_low": 0.30797352306680514,
+      "bootstrap_high": 0.3752070667651505,
+      "bootstrap_replicates": 300
+    },
+    {
+      "human_study": "GSE193688",
+      "mouse_study": "GSE267831",
+      "pair": "H1 / M1",
+      "modality": "atac",
+      "cell_type": "Oligodendrocyte",
+      "spearman": 0.3503136379131775,
+      "bootstrap_low": 0.31462827292456325,
+      "bootstrap_high": 0.3636100143183823,
+      "bootstrap_replicates": 300
+    },
+    {
+      "human_study": "GSE193688",
+      "mouse_study": "GSE267831",
+      "pair": "H1 / M1",
+      "modality": "atac",
+      "cell_type": "OPC",
+      "spearman": 0.36156781802088556,
+      "bootstrap_low": 0.3043718681660935,
+      "bootstrap_high": 0.3706369625027358,
+      "bootstrap_replicates": 300
+    }
+  ],
+  "go_tests": 10638,
+  "go_tested_terms": 1773,
+  "go_significant_by_type": {
+    "RNA": {
+      "Astrocyte": 1,
+      "OPC": 5,
+      "Oligodendrocyte": 1
+    },
+    "RNA + ATAC": {
+      "OPC": 2
+    }
+  },
+  "go_annotated_background": 5316,
+  "go_display": [
+    {
+      "cell_type": "Astrocyte",
+      "term": "Regulation of Cold-Induced Thermogenesis (GO:0120161)",
+      "program": "RNA",
+      "background_size": 6492,
+      "program_size": 321,
+      "term_background_size": 66,
+      "overlap": 13,
+      "gene_ratio": 0.040498442367601244,
+      "fold_enrichment": 3.9835740583404133,
+      "p_value": 1.573082945029739e-05,
+      "overlap_genes": "ADRB1;APPL2;DOCK7;GADD45G;ID1;LDLR;LGR4;LPIN1;MFN2;NR1D1;PPARGC1A;RHEB;ZNF423",
+      "q_value": 0.023906366241751947,
+      "minus_log10_q": 1.6214864314578983
+    },
+    {
+      "cell_type": "Astrocyte",
+      "term": "Regulation of Cold-Induced Thermogenesis (GO:0120161)",
+      "program": "RNA + ATAC",
+      "background_size": 6492,
+      "program_size": 68,
+      "term_background_size": 66,
+      "overlap": 6,
+      "gene_ratio": 0.08823529411764706,
+      "fold_enrichment": 8.679144385026738,
+      "p_value": 5.855453568644509e-05,
+      "overlap_genes": "ADRB1;DOCK7;GADD45G;ID1;LDLR;LGR4",
+      "q_value": 0.06229031506324029,
+      "minus_log10_q": 1.2055794724669946
+    },
+    {
+      "cell_type": "Oligodendrocyte",
+      "term": "Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)",
+      "program": "RNA",
+      "background_size": 6492,
+      "program_size": 227,
+      "term_background_size": 11,
+      "overlap": 5,
+      "gene_ratio": 0.022026431718061675,
+      "fold_enrichment": 12.999599519423308,
+      "p_value": 1.9455029966077087e-05,
+      "overlap_genes": "DLG1;ERBIN;FSCN1;LLGL1;MPP2",
+      "q_value": 0.025870326097391007,
+      "minus_log10_q": 1.587198096934601
+    },
+    {
+      "cell_type": "Oligodendrocyte",
+      "term": "Establishment or Maintenance of Apical/Basal Cell Polarity (GO:0035088)",
+      "program": "RNA + ATAC",
+      "background_size": 6492,
+      "program_size": 58,
+      "term_background_size": 11,
+      "overlap": 1,
+      "gene_ratio": 0.017241379310344827,
+      "fold_enrichment": 10.175548589341693,
+      "p_value": 0.0940696782649647,
+      "overlap_genes": "FSCN1",
+      "q_value": 1.0,
+      "minus_log10_q": -0.0
+    },
+    {
+      "cell_type": "OPC",
+      "term": "Modulation of Chemical Synaptic Transmission (GO:0050804)",
+      "program": "RNA",
+      "background_size": 6492,
+      "program_size": 403,
+      "term_background_size": 58,
+      "overlap": 19,
+      "gene_ratio": 0.04714640198511166,
+      "fold_enrichment": 5.277145546333534,
+      "p_value": 7.658690065239416e-10,
+      "overlap_genes": "CASK;CLSTN1;CLSTN2;DLGAP1;DLGAP4;GRIA4;GRID2;GRIK3;GRIK4;GRIK5;GRM5;HOMER1;LRRC4C;MCTP1;NLGN1;PLPPR4;SLC8A3;TMEM108;TRIO",
+      "q_value": 8.147314491401691e-06,
+      "minus_log10_q": 5.088985519328948
+    },
+    {
+      "cell_type": "OPC",
+      "term": "Modulation of Chemical Synaptic Transmission (GO:0050804)",
+      "program": "RNA + ATAC",
+      "background_size": 6492,
+      "program_size": 142,
+      "term_background_size": 58,
+      "overlap": 8,
+      "gene_ratio": 0.056338028169014086,
+      "fold_enrichment": 6.305973773676543,
+      "p_value": 3.273596195157046e-05,
+      "overlap_genes": "DLGAP1;GRIA4;GRIK3;GRM5;MCTP1;NLGN1;PLPPR4;SLC8A3",
+      "q_value": 0.038693907026756284,
+      "minus_log10_q": 1.4123574161951984
+    },
+    {
+      "cell_type": "OPC",
+      "term": "Chemical Synaptic Transmission (GO:0007268)",
+      "program": "RNA + ATAC",
+      "background_size": 6492,
+      "program_size": 142,
+      "term_background_size": 81,
+      "overlap": 11,
+      "gene_ratio": 0.07746478873239436,
+      "fold_enrichment": 6.20865936358894,
+      "p_value": 1.2168727931200799e-06,
+      "overlap_genes": "CACNA1E;DLGAP1;GABRB3;GPR176;GRIA4;GRIK3;KCNIP1;PTPRN2;RIT2;SLC1A1;SNAP25",
+      "q_value": 0.006472546386605705,
+      "minus_log10_q": 2.188924828436589
+    },
+    {
+      "cell_type": "OPC",
+      "term": "Chemical Synaptic Transmission (GO:0007268)",
+      "program": "RNA",
+      "background_size": 6492,
+      "program_size": 403,
+      "term_background_size": 81,
+      "overlap": 17,
+      "gene_ratio": 0.04218362282878412,
+      "fold_enrichment": 3.380939251906994,
+      "p_value": 6.9461214281070265e-06,
+      "overlap_genes": "CACNA1E;DLGAP1;GABRB3;GPR176;GRIA4;GRID2;GRIK3;GRIK4;GRIK5;HOMER1;KCNIP1;NRXN2;PTPRN2;RIT2;RPS6KA3;SLC1A1;SNAP25",
+      "q_value": 0.01477856795044051,
+      "minus_log10_q": 1.8303676472235493
+    }
+  ],
+  "candidates": [
+    "CPE",
+    "GABBR1",
+    "RNF180",
+    "TRMT13"
+  ],
+  "cohort": [
+    {
+      "study_id": "GSE193688",
+      "study_code": "H1",
+      "species": "Human",
+      "context": "Unaffected midbrain",
+      "selected_libraries": 19,
+      "complete_libraries": 17,
+      "glial_cells": 35319,
+      "Astrocyte": 2762,
+      "Oligodendrocyte": 29723,
+      "OPC": 2834
+    },
+    {
+      "study_id": "GSE212630",
+      "study_code": "H2",
+      "species": "Human",
+      "context": "Control dlPFC",
+      "selected_libraries": 7,
+      "complete_libraries": 7,
+      "glial_cells": 15156,
+      "Astrocyte": 2980,
+      "Oligodendrocyte": 10902,
+      "OPC": 1274
+    },
+    {
+      "study_id": "GSE272082",
+      "study_code": "H3",
+      "species": "Human",
+      "context": "Control PFC",
+      "selected_libraries": 5,
+      "complete_libraries": 3,
+      "glial_cells": 1839,
+      "Astrocyte": 716,
+      "Oligodendrocyte": 697,
+      "OPC": 426
+    },
+    {
+      "study_id": "GSE267831",
+      "study_code": "M1",
+      "species": "Mouse",
+      "context": "Substantia nigra",
+      "selected_libraries": 8,
+      "complete_libraries": 8,
+      "glial_cells": 33845,
+      "Astrocyte": 1095,
+      "Oligodendrocyte": 31482,
+      "OPC": 1268
+    },
+    {
+      "study_id": "GSE276656",
+      "study_code": "M2",
+      "species": "Mouse",
+      "context": "mPFC, WT GFP controls",
+      "selected_libraries": 3,
+      "complete_libraries": 2,
+      "glial_cells": 1507,
+      "Astrocyte": 238,
+      "Oligodendrocyte": 1042,
+      "OPC": 227
+    }
+  ],
+  "seed": 20261102,
+  "correlation_bootstrap": 300,
+  "candidate_bootstrap": 2000
+}

@@ -1,0 +1,26 @@
+study_id	species	cell_type	libraries	cells
+GSE193688	Homo_sapiens	Astrocyte	17	2762
+GSE193688	Homo_sapiens	Brain myeloid	11	1841
+GSE193688	Homo_sapiens	Neuron	4	278
+GSE193688	Homo_sapiens	OPC	19	3058
+GSE193688	Homo_sapiens	Oligodendrocyte	19	30890
+GSE212630	Homo_sapiens	Astrocyte	7	2980
+GSE212630	Homo_sapiens	Brain myeloid	1	159
+GSE212630	Homo_sapiens	Neuron	7	10728
+GSE212630	Homo_sapiens	OPC	7	1274
+GSE212630	Homo_sapiens	Oligodendrocyte	7	10902
+GSE267831	Mus_musculus	Astrocyte	8	1095
+GSE267831	Mus_musculus	Brain myeloid	8	2966
+GSE267831	Mus_musculus	Neuron	8	29141
+GSE267831	Mus_musculus	OPC	8	1268
+GSE267831	Mus_musculus	Oligodendrocyte	8	31482
+GSE272082	Homo_sapiens	Astrocyte	5	991
+GSE272082	Homo_sapiens	Brain myeloid	3	272
+GSE272082	Homo_sapiens	Neuron	5	5659
+GSE272082	Homo_sapiens	OPC	3	426
+GSE272082	Homo_sapiens	Oligodendrocyte	5	1936
+GSE276656	Mus_musculus	Astrocyte	2	238
+GSE276656	Mus_musculus	Brain myeloid	3	833
+GSE276656	Mus_musculus	Neuron	3	7455
+GSE276656	Mus_musculus	OPC	3	290
+GSE276656	Mus_musculus	Oligodendrocyte	3	1384

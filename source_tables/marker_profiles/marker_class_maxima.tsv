@@ -1,0 +1,65 @@
+analysis	modality	gene	expected_class	highest_classes	libraries_for_expected_class	evaluable	unique_highest_in_expected
+all	rna	RBFOX3	Neuron	Neuron	366	True	True
+all	rna	SYT1	Neuron	Neuron	412	True	True
+all	rna	AQP4	Glial cell	Glial cell	344	True	True
+all	rna	PLP1	Glial cell	Glial cell	329	True	True
+all	rna	EPCAM	Epithelial cell	Epithelial cell	348	True	True
+all	rna	KRT8	Epithelial cell	Epithelial cell	356	True	True
+all	rna	PECAM1	Endothelial cell	Endothelial cell	187	True	True
+all	rna	CLDN5	Endothelial cell	Endothelial cell	191	True	True
+all	rna	COL1A1	Mesenchymal cell	Mesenchymal cell	419	True	True
+all	rna	DCN	Mesenchymal cell	Mesenchymal cell	298	True	True
+all	rna	TYROBP	Myeloid cell	Myeloid cell	531	True	True
+all	rna	CSF1R	Myeloid cell	Myeloid cell	432	True	True
+all	rna	CD3D	T cell	T cell	299	True	True
+all	rna	CD3E	T cell	T cell	318	True	True
+all	rna	MS4A1	B cell	B cell	201	True	True
+all	rna	CD79A	B cell	B cell	206	True	True
+all	atac	RBFOX3	Neuron	Neuron	366	True	True
+all	atac	SYT1	Neuron	Neuron	412	True	True
+all	atac	AQP4	Glial cell	Glial cell	344	True	True
+all	atac	PLP1	Glial cell	Glial cell	329	True	True
+all	atac	EPCAM	Epithelial cell	Epithelial cell	348	True	True
+all	atac	KRT8	Epithelial cell	Epithelial cell	356	True	True
+all	atac	PECAM1	Endothelial cell	Endothelial cell	187	True	True
+all	atac	CLDN5	Endothelial cell	Endothelial cell	191	True	True
+all	atac	COL1A1	Mesenchymal cell	Mesenchymal cell	419	True	True
+all	atac	DCN	Mesenchymal cell	Mesenchymal cell	298	True	True
+all	atac	TYROBP	Myeloid cell	Myeloid cell	531	True	True
+all	atac	CSF1R	Myeloid cell	Myeloid cell	432	True	True
+all	atac	CD3D	T cell	T cell	299	True	True
+all	atac	CD3E	T cell	T cell	318	True	True
+all	atac	MS4A1	B cell	B cell	201	True	True
+all	atac	CD79A	B cell	B cell	206	True	True
+no_recorded_reuse	rna	RBFOX3	Neuron	Glial cell	35	True	False
+no_recorded_reuse	rna	SYT1	Neuron	Glial cell	7	True	False
+no_recorded_reuse	rna	AQP4	Glial cell	Glial cell	55	True	True
+no_recorded_reuse	rna	PLP1	Glial cell	Neuron	79	True	False
+no_recorded_reuse	rna	EPCAM	Epithelial cell	Mesenchymal cell	42	True	False
+no_recorded_reuse	rna	KRT8	Epithelial cell	Epithelial cell	52	True	True
+no_recorded_reuse	rna	PECAM1	Endothelial cell	Myeloid cell	0	False	False
+no_recorded_reuse	rna	CLDN5	Endothelial cell	Endothelial cell	176	True	True
+no_recorded_reuse	rna	COL1A1	Mesenchymal cell	Mesenchymal cell	60	True	True
+no_recorded_reuse	rna	DCN	Mesenchymal cell	Endothelial cell	67	True	False
+no_recorded_reuse	rna	TYROBP	Myeloid cell	Myeloid cell	56	True	True
+no_recorded_reuse	rna	CSF1R	Myeloid cell	Myeloid cell	58	True	True
+no_recorded_reuse	rna	CD3D	T cell	T cell	11	True	True
+no_recorded_reuse	rna	CD3E	T cell	T cell	19	True	True
+no_recorded_reuse	rna	MS4A1	B cell	Myeloid cell	12	True	False
+no_recorded_reuse	rna	CD79A	B cell	B cell	22	True	True
+no_recorded_reuse	atac	RBFOX3	Neuron	Neuron	35	True	True
+no_recorded_reuse	atac	SYT1	Neuron	Neuron	7	True	True
+no_recorded_reuse	atac	AQP4	Glial cell	Glial cell	55	True	True
+no_recorded_reuse	atac	PLP1	Glial cell	Glial cell	79	True	True
+no_recorded_reuse	atac	EPCAM	Epithelial cell	Epithelial cell	42	True	True
+no_recorded_reuse	atac	KRT8	Epithelial cell	Epithelial cell	52	True	True
+no_recorded_reuse	atac	PECAM1	Endothelial cell	Myeloid cell	0	False	False
+no_recorded_reuse	atac	CLDN5	Endothelial cell	Endothelial cell	176	True	True
+no_recorded_reuse	atac	COL1A1	Mesenchymal cell	Mesenchymal cell	60	True	True
+no_recorded_reuse	atac	DCN	Mesenchymal cell	Mesenchymal cell	67	True	True
+no_recorded_reuse	atac	TYROBP	Myeloid cell	Myeloid cell	56	True	True
+no_recorded_reuse	atac	CSF1R	Myeloid cell	Myeloid cell	58	True	True
+no_recorded_reuse	atac	CD3D	T cell	T cell	11	True	True
+no_recorded_reuse	atac	CD3E	T cell	T cell	19	True	True
+no_recorded_reuse	atac	MS4A1	B cell	B cell	12	True	True
+no_recorded_reuse	atac	CD79A	B cell	T cell	22	True	False

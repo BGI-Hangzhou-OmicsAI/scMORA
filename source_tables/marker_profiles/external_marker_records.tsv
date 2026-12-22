@@ -1,0 +1,65 @@
+species	official gene symbol	cell type	nicknames	ubiquitousness index	product description	gene type	canonical marker	germ layer	organ	sensitivity_human	sensitivity_mouse	specificity_human	specificity_mouse
+Mm Hs	SYT1	Adrenergic neurons	SVP65	0.093	synaptotagmin 1	protein-coding gene	1.0	Ectoderm	Brain	0.0	0.0	0.02099	0.0
+Mm Hs	AQP4	Astrocytes	MIWC	0.024	aquaporin 4	protein-coding gene	1.0	Ectoderm	Brain	1.0	0.878689	0.00408035	0.0124346
+Mm Hs	MS4A1	B cells	Bp35|MS4A2|CD20	0.014	membrane spanning 4-domains A1	protein-coding gene	1.0	Mesoderm	Immune system	0.483871	0.620155	0.0111821	0.00156586
+Mm Hs	CD79A	B cells	MB-1|IGA	0.024	CD79a molecule	protein-coding gene	1.0	Mesoderm	Immune system	0.983871	0.914729	0.0246006	0.00339271
+Mm Hs	CD79A	B cells memory	MB-1|IGA	0.024	CD79a molecule	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.0	0.0432331	0.0184793
+Mm Hs	MS4A1	B cells memory	Bp35|MS4A2|CD20	0.014	membrane spanning 4-domains A1	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.0	0.0203634	0.0118062
+Mm Hs	CD79A	B cells naive	MB-1|IGA	0.024	CD79a molecule	protein-coding gene	1.0	Mesoderm	Immune system	0.933333	0.0	0.0390305	0.0184793
+Mm Hs	MS4A1	B cells naive	Bp35|MS4A2|CD20	0.014	membrane spanning 4-domains A1	protein-coding gene	1.0	Mesoderm	Immune system	1.0	0.0	0.0157381	0.0118062
+Mm Hs	AQP4	Bergmann glia	MIWC	0.024	aquaporin 4	protein-coding gene	1.0	Ectoderm	Brain	0.0	1.0	0.00595238	0.0292004
+Mm Hs	AQP4	Cholangiocytes	MIWC	0.024	aquaporin 4	protein-coding gene	1.0	Endoderm	Liver	0.0	0.0	0.0060956	0.029391
+Mm Hs	EPCAM	Cholangiocytes	Ly74|TROP1|GA733-2|EGP34|EGP40|EGP-2|KSA|CD326|Ep-CAM|HEA125|KS1/4|MK-1|MH99|MOC31|323/A3|17-1A|TACST-1|CO-17A|M4S1|MIC18|TACSTD1	0.117	epithelial cell adhesion molecule	protein-coding gene	1.0	Endoderm	Liver	0.653333	1.0	0.157202	0.104088
+Mm Hs	EPCAM	Embryonic stem cells	Ly74|TROP1|GA733-2|EGP34|EGP40|EGP-2|KSA|CD326|Ep-CAM|HEA125|KS1/4|MK-1|MH99|MOC31|323/A3|17-1A|TACST-1|CO-17A|M4S1|MIC18|TACSTD1	0.117	epithelial cell adhesion molecule	protein-coding gene	1.0	Epiblast	Zygote	0.0	0.818182	0.16886	0.103698
+Mm Hs	PECAM1	Embryonic stem cells	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene	1.0	Epiblast	Zygote	0.0	0.545455	0.0441729	0.0531655
+Mm Hs	PECAM1	Endothelial cells	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene	1.0	Mesoderm	Vasculature	0.798077	0.910156	0.0187824	0.00911116
+Mm Hs	CLDN5	Endothelial cells	CPETRL1|AWAL|TMVCF	0.054	claudin 5	protein-coding gene	1.0	Mesoderm	Vasculature	0.971154	0.880208	0.0210492	0.0128231
+Mm Hs	AQP4	Ependymal cells	MIWC	0.024	aquaporin 4	protein-coding gene	1.0	Ectoderm	Brain	0.0	0.56	0.00596359	0.0242306
+Mm Hs	EPCAM	Epiblast cells	Ly74|TROP1|GA733-2|EGP34|EGP40|EGP-2|KSA|CD326|Ep-CAM|HEA125|KS1/4|MK-1|MH99|MOC31|323/A3|17-1A|TACST-1|CO-17A|M4S1|MIC18|TACSTD1	0.117	epithelial cell adhesion molecule	protein-coding gene	1.0	Zygote	Embryo	0.0	0.0	0.16886	0.104203
+Mm Hs	EPCAM	Epithelial cells	Ly74|TROP1|GA733-2|EGP34|EGP40|EGP-2|KSA|CD326|Ep-CAM|HEA125|KS1/4|MK-1|MH99|MOC31|323/A3|17-1A|TACST-1|CO-17A|M4S1|MIC18|TACSTD1	0.117	epithelial cell adhesion molecule	protein-coding gene	1.0	Mesoderm	Epithelium	0.911765	0.645161	0.160861	0.103125
+Mm Hs	KRT8	Epsilon cells	K8|CK8|CYK8|K2C8|KO	0.12	keratin 8	protein-coding gene	1.0	Endoderm	Pancreas	0.0	0.0	0.211153	0.0931023
+Mm Hs	COL1A1	Fibroblasts		0.081	collagen type I alpha 1 chain	protein-coding gene	1.0	Mesoderm	Connective tissue	0.657658	0.970588	0.0798442	0.0470845
+Mm Hs	DCN	Fibroblasts	DSPG2|SLRR1B	0.084	decorin	protein-coding gene	1.0	Mesoderm	Connective tissue	0.936937	0.923077	0.0772476	0.0573202
+Mm Hs	COL1A1	Hepatic stellate cells		0.081	collagen type I alpha 1 chain	protein-coding gene	1.0	Endoderm	Liver	1.0	0.5	0.099373	0.0732208
+Mm Hs	DCN	Hepatic stellate cells	DSPG2|SLRR1B	0.084	decorin	protein-coding gene	1.0	Endoderm	Liver	1.0	0.5	0.106583	0.0818199
+Mm Hs	KRT8	Hepatoblasts	K8|CK8|CYK8|K2C8|KO	0.12	keratin 8	protein-coding gene	1.0	Endoderm	Liver	0.0	0.0	0.211153	0.0931023
+Mm Hs	RBFOX3	Immature neurons	FOX-3|NeuN|HRNBP3	0.04	RNA binding fox-1 homolog 3	protein-coding gene	1.0	Ectoderm	Brain	0.0	0.0	0.0109649	0.0
+Mm Hs	AQP4	Interneurons	MIWC	0.024	aquaporin 4	protein-coding gene		Ectoderm	Brain	0.0	0.0534759	0.00595238	0.0290947
+Mm Hs	CSF1R	Kupffer cells	C-FMS|CSFR|CD115|FMS	0.064	colony stimulating factor 1 receptor	protein-coding gene	1.0	Mesoderm	Liver	0.0	0.96875	0.0178571	0.074005
+Mm Hs	EPCAM	Langerhans cells	Ly74|TROP1|GA733-2|EGP34|EGP40|EGP-2|KSA|CD326|Ep-CAM|HEA125|KS1/4|MK-1|MH99|MOC31|323/A3|17-1A|TACST-1|CO-17A|M4S1|MIC18|TACSTD1	0.117	epithelial cell adhesion molecule	protein-coding gene	1.0	Mesoderm	Skin	0.0	0.0	0.17122	0.104203
+Mm Hs	KRT8	Luminal epithelial cells	K8|CK8|CYK8|K2C8|KO	0.12	keratin 8	protein-coding gene	1.0	Ectoderm	Mammary gland	0.933333	1.0	0.207743	0.0923452
+Mm Hs	CD3E	Macrophages		0.041	CD3e molecule	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.00808081	0.1	0.03055
+Mm Hs	CSF1R	Macrophages	C-FMS|CSFR|CD115|FMS	0.064	colony stimulating factor 1 receptor	protein-coding gene	1.0	Mesoderm	Immune system	0.5	0.925252	0.0160377	0.0479788
+Mm Hs	TYROBP	Macrophages	DAP12|PLO-SL|KARAP|PLOSL	0.149	TYRO protein tyrosine kinase binding protein	protein-coding gene	1.0	Mesoderm	Immune system	1.0	0.0	0.139623	0.0
+Mm Hs	KRT8	Mammary epithelial cells	K8|CK8|CYK8|K2C8|KO	0.12	keratin 8	protein-coding gene	1.0	Mesoderm	Mammary gland	1.0	1.0	0.210658	0.0912948
+Mm Hs	PECAM1	Megakaryocytes	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.0	0.0441729	0.053513
+Mm Hs	DCN	Meningeal cells	DSPG2|SLRR1B	0.084	decorin	protein-coding gene	1.0	Ectoderm	Brain	0.0	0.846154	0.107143	0.0812356
+Mm Hs	KRT8	Merkel cells	K8|CK8|CYK8|K2C8|KO	0.12	keratin 8	protein-coding gene	1.0	Mesoderm	Skin	0.0	0.0	0.211153	0.0931023
+Mm Hs	CSF1R	Microglia	C-FMS|CSFR|CD115|FMS	0.064	colony stimulating factor 1 receptor	protein-coding gene	1.0	Ectoderm	Brain	0.0	0.997727	0.0178571	0.0490591
+Mm Hs	CSF1R	Monocytes	C-FMS|CSFR|CD115|FMS	0.064	colony stimulating factor 1 receptor	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.666667	0.0180038	0.0757284
+Mm Hs	PECAM1	Monocytes	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.0	0.0445357	0.0535233
+Mm Hs	AQP4	Müller cells	MIWC	0.024	aquaporin 4	protein-coding gene	1.0	Ectoderm	Eye	0.0	0.842105	0.00595238	0.0283952
+Mm Hs	COL1A1	Müller cells		0.081	collagen type I alpha 1 chain	protein-coding gene	1.0	Ectoderm	Eye	0.0	0.0	0.0999373	0.073365
+Mm Hs	RBFOX3	Neurons	FOX-3|NeuN|HRNBP3	0.04	RNA binding fox-1 homolog 3	protein-coding gene	1.0	Ectoderm	Brain	0.0	0.0	0.0109959	0.0
+Mm Hs	PECAM1	Neutrophils	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.0	0.0443536	0.0545383
+Mm Hs	PLP1	Oligodendrocytes	GPM6C|SPG2	0.123	proteolipid protein 1	protein-coding gene	1.0	Ectoderm	Brain	1.0	1.0	0.0218078	0.103174
+Mm Hs	COL1A1	Osteoblasts		0.081	collagen type I alpha 1 chain	protein-coding gene	1.0	Mesoderm	Bone	0.0	1.0	0.0999373	0.0710702
+Mm Hs	COL1A1	Pancreatic stellate cells		0.081	collagen type I alpha 1 chain	protein-coding gene	1.0	Endoderm	Pancreas	0.869565	1.0	0.0943515	0.0731566
+Mm Hs	AQP4	Parietal cells	MIWC	0.024	aquaporin 4	protein-coding gene		Endoderm	GI tract	0.0	0.0	0.00595238	0.0293872
+Mm Hs	PECAM1	Pericytes	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene	1.0	Mesoderm	Vasculature	0.0	0.0289256	0.04427	0.0539008
+Mm Hs	COL1A1	Pericytes		0.081	collagen type I alpha 1 chain	protein-coding gene	1.0	Mesoderm	Vasculature	0.142857	0.0826446	0.099843	0.0731278
+Mm Hs	MS4A1	Plasma cells	Bp35|MS4A2|CD20	0.014	membrane spanning 4-domains A1	protein-coding gene	1.0	Mesoderm	Immune system	0.0	0.0	0.0205957	0.011807
+Mm Hs	CD79A	Plasma cells	MB-1|IGA	0.024	CD79a molecule	protein-coding gene	1.0	Mesoderm	Immune system	0.75	0.0	0.0351711	0.0184805
+Mm Hs	PECAM1	Platelets	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene	1.0	Mesoderm	Blood	0.0	0.333333	0.0442284	0.0534591
+Mm Hs	AQP4	Principal cells	MIWC	0.024	aquaporin 4	protein-coding gene	1.0	Mesoderm	Kidney	0.0	0.0	0.00595238	0.0294004
+Mm Hs	CD3E	Pyramidal cells		0.041	CD3e molecule	protein-coding gene		Ectoderm	Brain	0.0	0.0	0.0996241	0.0298383
+Mm Hs	AQP4	Satellite glial cells	MIWC	0.024	aquaporin 4	protein-coding gene	1.0	Ectoderm	Brain	0.0	0.0	0.00595238	0.0293872
+Mm Hs	PLP1	Schwann cells	GPM6C|SPG2	0.123	proteolipid protein 1	protein-coding gene	1.0	Ectoderm	Brain	0.0	1.0	0.0303885	0.141309
+Mm Hs	PECAM1	Stromal cells	CD31	0.051	platelet and endothelial cell adhesion molecule 1	protein-coding gene		Mesoderm	Connective tissue	0.0	0.0	0.0441729	0.0535302
+Mm Hs	CD3D	T cells	T3D	0.053	CD3d molecule	protein-coding gene	1.0	Mesoderm	Immune system	0.964427	0.864486	0.0571623	0.0262833
+Mm Hs	CD3E	T cells		0.041	CD3e molecule	protein-coding gene	1.0	Mesoderm	Immune system	0.810277	0.766355	0.0384485	0.0195823
+Mm Hs	CD3D	T cells naive	T3D	0.053	CD3d molecule	protein-coding gene				1.0	0.0	0.1288	0.0377927
+Mm Hs	CD3D	T follicular helper cells	T3D	0.053	CD3d molecule	protein-coding gene		Mesoderm	Immune system	0.0	0.0	0.129073	0.0377927
+Mm Hs	CD3D	T helper cells	T3D	0.053	CD3d molecule	protein-coding gene		Mesoderm	Immune system	0.0	0.0	0.129073	0.0377927
+Mm Hs	CD3E	T memory cells		0.041	CD3e molecule	protein-coding gene		Mesoderm	Immune system	0.926829	0.78125	0.0888607	0.0140845
+Mm Hs	CD3D	T memory cells	T3D	0.053	CD3d molecule	protein-coding gene		Mesoderm	Immune system	1.0	0.921875	0.11774	0.0192597

@@ -1,0 +1,43 @@
+cohort	modality	human_symbol	target_type	preference_score	classes
+Bos_taurus	atac	PDGFRA	OPC	0.894389090157473	Astrocyte;Oligodendrocyte;OPC
+Bos_taurus	atac	PLP1	Oligodendrocyte	0.8536232189521303	Astrocyte;Oligodendrocyte;OPC
+Bos_taurus	atac	SLC4A4	Astrocyte	0.4822836032979302	Astrocyte;Oligodendrocyte;OPC
+Bos_taurus	rna	PDGFRA	OPC	0.9641921249413374	Astrocyte;Oligodendrocyte;OPC
+Bos_taurus	rna	PLP1	Oligodendrocyte	0.8593234185678192	Astrocyte;Oligodendrocyte;OPC
+Bos_taurus	rna	SLC4A4	Astrocyte	0.9332724519241761	Astrocyte;Oligodendrocyte;OPC
+Felis_catus	atac	PDGFRA	OPC	0.7860692632208615	Astrocyte;Oligodendrocyte;OPC
+Felis_catus	atac	PLP1	Oligodendrocyte	0.6548204446576126	Astrocyte;Oligodendrocyte;OPC
+Felis_catus	atac	SLC4A4	Astrocyte	0.8312948647073772	Astrocyte;Oligodendrocyte;OPC
+Felis_catus	rna	PDGFRA	OPC	0.9662260986972754	Astrocyte;Oligodendrocyte;OPC
+Felis_catus	rna	PLP1	Oligodendrocyte	0.9274333483503905	Astrocyte;Oligodendrocyte;OPC
+Felis_catus	rna	SLC4A4	Astrocyte	0.9873462824746758	Astrocyte;Oligodendrocyte;OPC
+Homo_sapiens	atac	PDGFRA	OPC	0.6813140046440763	Astrocyte;OPC;Oligodendrocyte
+Homo_sapiens	atac	PLP1	Oligodendrocyte	0.444619554128063	Astrocyte;OPC;Oligodendrocyte
+Homo_sapiens	atac	SLC4A4	Astrocyte	0.5595151372093299	Astrocyte;OPC;Oligodendrocyte
+Homo_sapiens	rna	PDGFRA	OPC	0.9802546067139334	Astrocyte;OPC;Oligodendrocyte
+Homo_sapiens	rna	PLP1	Oligodendrocyte	0.750428579679099	Astrocyte;OPC;Oligodendrocyte
+Homo_sapiens	rna	SLC4A4	Astrocyte	0.9161305607281547	Astrocyte;OPC;Oligodendrocyte
+Macaque_pcd155	atac	PDGFRA	OPC	0.6746109580330674	Astrocyte;OPC
+Macaque_pcd155	atac	PLP1	Oligodendrocyte		Astrocyte;OPC
+Macaque_pcd155	atac	SLC4A4	Astrocyte	0.2776801007430572	Astrocyte;OPC
+Macaque_pcd155	rna	PDGFRA	OPC	0.7277442513764946	Astrocyte;OPC
+Macaque_pcd155	rna	PLP1	Oligodendrocyte		Astrocyte;OPC
+Macaque_pcd155	rna	SLC4A4	Astrocyte	0.7868798864321831	Astrocyte;OPC
+Macaque_pcd87	atac	PDGFRA	OPC	0.3392020862647776	Astrocyte;OPC
+Macaque_pcd87	atac	PLP1	Oligodendrocyte		Astrocyte;OPC
+Macaque_pcd87	atac	SLC4A4	Astrocyte	0.21008761342101576	Astrocyte;OPC
+Macaque_pcd87	rna	PDGFRA	OPC	0.5518077978673048	Astrocyte;OPC
+Macaque_pcd87	rna	PLP1	Oligodendrocyte		Astrocyte;OPC
+Macaque_pcd87	rna	SLC4A4	Astrocyte	0.6811976256440725	Astrocyte;OPC
+Mus_musculus	atac	PDGFRA	OPC	0.5825090291947427	Astrocyte;OPC;Oligodendrocyte
+Mus_musculus	atac	PLP1	Oligodendrocyte	0.6466439251221281	Astrocyte;OPC;Oligodendrocyte
+Mus_musculus	atac	SLC4A4	Astrocyte	0.7384857287568788	Astrocyte;OPC;Oligodendrocyte
+Mus_musculus	rna	PDGFRA	OPC	0.9935891714252071	Astrocyte;OPC;Oligodendrocyte
+Mus_musculus	rna	PLP1	Oligodendrocyte	0.7760431368547795	Astrocyte;OPC;Oligodendrocyte
+Mus_musculus	rna	SLC4A4	Astrocyte	0.9626997255571658	Astrocyte;OPC;Oligodendrocyte
+Rattus_norvegicus	atac	PDGFRA	OPC	0.7806146973127558	Astrocyte;Oligodendrocyte;OPC
+Rattus_norvegicus	atac	PLP1	Oligodendrocyte	0.50472305206922	Astrocyte;Oligodendrocyte;OPC
+Rattus_norvegicus	atac	SLC4A4	Astrocyte	0.823965859355991	Astrocyte;Oligodendrocyte;OPC
+Rattus_norvegicus	rna	PDGFRA	OPC	0.973694690621768	Astrocyte;Oligodendrocyte;OPC
+Rattus_norvegicus	rna	PLP1	Oligodendrocyte	0.9194242311556771	Astrocyte;Oligodendrocyte;OPC
+Rattus_norvegicus	rna	SLC4A4	Astrocyte	0.98922292009477	Astrocyte;Oligodendrocyte;OPC

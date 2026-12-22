@@ -1,0 +1,246 @@
+{
+  "revision": "scMORA_canonical_reuse_20261109",
+  "libraries": 1520,
+  "retained_cells": 9608137,
+  "source_qc_cells": 9648535,
+  "excluded_qc_cells": 40398,
+  "species": 24,
+  "source_geo_series": 253,
+  "primary_geo_series": 252,
+  "unresolved_major_cells": 174216,
+  "subtype_identified_cells": 4509482,
+  "supervised_major_cells": 8928246,
+  "native_feature_groups": 1410,
+  "count_semantics_verified": {
+    "libraries": 1507,
+    "cells": 9551873
+  },
+  "native_unadjusted_counts": {
+    "libraries": 1464,
+    "cells": 9307593
+  },
+  "coordinates_verified": {
+    "libraries": 1492,
+    "cells": 9358673
+  },
+  "exact_reference_verified": {
+    "libraries": 0,
+    "cells": 0
+  },
+  "single_native_anatomy": {
+    "libraries": 1076,
+    "cells": 6351637
+  },
+  "sample_mapping_verified": {
+    "libraries": 1441,
+    "cells": 9124157
+  },
+  "health_reported": {
+    "libraries": 954,
+    "cells": 5933239
+  },
+  "state_resolved": {
+    "libraries": 1308,
+    "cells": 8250906
+  },
+  "technology_reported": {
+    "libraries": 1464,
+    "cells": 9354212
+  },
+  "donor_grouping_supported": {
+    "libraries": 148,
+    "cells": 821490
+  },
+  "source_tss_available": {
+    "libraries": 20,
+    "cells": 208784
+  },
+  "source_mito_available": {
+    "libraries": 259,
+    "cells": 1677033
+  },
+  "fragment_barcodes_verified": {
+    "libraries": 0,
+    "cells": 0
+  },
+  "major_supervision_available": {
+    "libraries": 1463,
+    "cells": 9102462
+  },
+  "independent_atac_ground_truth": {
+    "libraries": 0,
+    "cells": 0
+  },
+  "cross_species_feature_space_verified": {
+    "libraries": 0,
+    "cells": 0
+  },
+  "metadata_curation_revision": "scMORA_ncbi_metadata_20261109",
+  "fragment_distribution": {
+    "libraries_with_distributed_fragments": 0,
+    "previous_local_links_removed": 171,
+    "retention_policy": "not_retained_due_to_storage_cost",
+    "missing_file_repair_required": false
+  },
+  "ncbi_metadata_review": {
+    "series_checked": 176,
+    "libraries_reviewed": 909,
+    "anatomy_target_libraries": 46,
+    "anatomy_newly_resolved": 16,
+    "confirmed_mixed_libraries": 4,
+    "anatomy_remaining_unknown": 26,
+    "anatomy_remaining_cells": 119288,
+    "health_target_libraries": 869,
+    "health_newly_contextualized": 25,
+    "health_remaining_unknown": 844,
+    "scope": "GEO series and linked sample metadata, plus selected NCBI full-text methods; no new GSM mapping or full literature audit"
+  },
+  "native_anatomy_eligible": {
+    "libraries": 1143,
+    "cells": 6827149
+  },
+  "specimen_review_20261206": {
+    "reviewed_libraries": 26,
+    "reviewed_cells": 119288,
+    "newly_verified_sites": {
+      "libraries": 11,
+      "cells": 41273
+    },
+    "confirmed_specimen_only": {
+      "libraries": 15,
+      "cells": 78015
+    },
+    "native_sites": 42,
+    "native_navigation_groups": 41
+  },
+  "specimen_review_20261209": {
+    "library_accession": "SCMORA-L000335",
+    "organ": "Brain",
+    "scope": "curator_confirmed_organ_only",
+    "brain_region": null,
+    "single_native_anatomy_strict": false,
+    "remaining_unspecified_sites": {
+      "libraries": 0,
+      "cells": 0
+    },
+    "coverage_only": {
+      "libraries": 67,
+      "cells": 475512
+    }
+  },
+  "ovary_meninges_review_20261209": {
+    "added_ovary": {
+      "libraries": 10,
+      "cells": 35375
+    },
+    "added_meninges": {
+      "libraries": 4,
+      "cells": 39624
+    },
+    "scope": "curator_confirmed_organ_only",
+    "recorded_sites": 43,
+    "navigation_groups": 42
+  },
+  "health_context_20261209": {
+    "evidence": {
+      "Project-assigned": {
+        "libraries": 35,
+        "cells": 210606
+      },
+      "Source-supported": {
+        "libraries": 954,
+        "cells": 5933239
+      },
+      "Unresolved": {
+        "libraries": 531,
+        "cells": 3464292
+      }
+    },
+    "groups": {
+      "Case-control cohort": {
+        "libraries": 13,
+        "cells": 88464
+      },
+      "Developmental": {
+        "libraries": 17,
+        "cells": 65875
+      },
+      "Disease or disease model": {
+        "libraries": 630,
+        "cells": 3666758
+      },
+      "Healthy or control": {
+        "libraries": 318,
+        "cells": 2202296
+      },
+      "Mixed disease/model context": {
+        "libraries": 11,
+        "cells": 120452
+      },
+      "Unresolved": {
+        "libraries": 531,
+        "cells": 3464292
+      }
+    },
+    "three_criteria_eligible": {
+      "libraries": 745,
+      "cells": 4186975
+    },
+    "three_criteria_source_supported": {
+      "libraries": 710,
+      "cells": 3976369
+    },
+    "eligible_groups": {
+      "Case-control cohort": {
+        "libraries": 13,
+        "cells": 88464
+      },
+      "Developmental": {
+        "libraries": 17,
+        "cells": 65875
+      },
+      "Disease or disease model": {
+        "libraries": 509,
+        "cells": 2740801
+      },
+      "Healthy or control": {
+        "libraries": 206,
+        "cells": 1291835
+      }
+    }
+  },
+  "common_coordinate_atac_projection_qc": {
+    "table": "01_paper/tables/Table_S_projection_QC.tsv",
+    "projection_rule": "ref40_mean_20261217",
+    "minimum_reference_overlap": 0.4,
+    "aggregation": "per-cell arithmetic mean across all mapped native columns, including zeros",
+    "libraries": 1321,
+    "retained_cells": 8356534,
+    "libraries_by_reference": {
+      "hg38_cPeaks": 909,
+      "mm10_ENCODE4_cCREs": 412
+    },
+    "projection_liftover": {
+      "none": 1301,
+      "hg19_to_hg38": 10,
+      "mm39_to_mm10": 10
+    },
+    "upstream_native_liftover": {
+      "none": 1304,
+      "replayed_hg19_to_hg38": 17
+    },
+    "other_species_libraries": 199
+  },
+  "source_row_audit_20261210": {
+    "previously_passed": 56,
+    "newly_selected": 28,
+    "newly_passed": 28,
+    "cumulative_passed": 84,
+    "all_library_id_order_checked": 1520,
+    "new_source_qc_cells": 106685,
+    "cumulative_source_qc_cells": 414541,
+    "cumulative_retained_cells": 413053,
+    "coverage_table": "01_paper/tables/Table_S2A_pairing_by_workflow_platform.tsv",
+    "receipt_table": "01_paper/tables/Table_S2A_joint_source_row_checks.tsv"
+  }
+}

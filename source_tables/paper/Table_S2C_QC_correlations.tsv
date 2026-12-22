@@ -1,0 +1,9 @@
+post_count_qc_platform	libraries	per_library_median_x	per_library_median_y	adjustment	spearman_rho
+All	1520	rna_n_genes	atac_n_peaks	unadjusted	0.408492
+All	1520	rna_n_genes	rna_total_counts	unadjusted	0.980610
+All	1520	atac_n_peaks	atac_total_peak_counts	unadjusted	0.986476
+All	1520	rna_total_counts	atac_total_peak_counts	unadjusted	0.431994
+All	1520	rna_n_genes	atac_n_peaks	adjusted for ranks of both median total counts	0.143291
+10x Multiome	1434	rna_n_genes	atac_n_peaks	unadjusted	0.410730
+DOGMA-seq	30	rna_n_genes	atac_n_peaks	unadjusted	0.294772
+Unreported	56	rna_n_genes	atac_n_peaks	unadjusted	0.398811

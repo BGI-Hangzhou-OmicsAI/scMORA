@@ -1,0 +1,163 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<svg xmlns="http://www.w3.org/2000/svg" width="139.64692mm" height="155.48747mm" viewBox="0 0 670 746" font-family="Arial, Helvetica, sans-serif" fill="#172A34">
+  <title>Tissue coverage and annotation evidence</title>
+  <desc>Top 15 sampled sites and a pooled remainder, followed by the observed annotation evidence categories across all retained paired cells.</desc>
+  <metadata>{"release": "scMORA_canonical_reuse_20261109", "source": "https://www.scmora.cn/api/download/catalog", "eligible_field": "native_anatomy_eligible", "tissue_cells": 6827149, "tissue_libraries": 1143, "all_retained_cells": 9608137, "bar_rule": "Total length proportional to square root of tissue total. Segments proportional to species shares within tissue."}</metadata>
+  <rect x="0" y="0" width="670" height="746" fill="white"/>
+  <g id="panel-heading">
+    <text x="17" y="36" font-size="28" fill="#172A34" font-weight="bold" text-anchor="start">C</text>
+    <text x="53" y="35" font-size="25" fill="#172A34" font-weight="bold" text-anchor="start">Tissue coverage and annotation evidence</text>
+    <text x="54" y="57" font-size="13.4" fill="#52656C" font-weight="normal" text-anchor="start">43 single native sites  ·  1,143 of 1,520 libraries (6.83M of 9.61M cells)</text>
+    <line x1="18" y1="73" x2="652" y2="73" stroke="#91A4A8" stroke-width="1"/>
+  </g>
+  <g id="tissue-coverage">
+    <text x="18" y="98" font-size="15" fill="#172A34" font-weight="bold" text-anchor="start">Sampled tissue</text>
+    <rect x="168" y="88" width="10" height="10" fill="#436B91"/>
+    <text x="183" y="97.5" font-size="12.5" fill="#52656C" font-weight="normal" text-anchor="start">Human</text>
+    <rect x="245" y="88" width="10" height="10" fill="#087F74"/>
+    <text x="260" y="97.5" font-size="12.5" fill="#52656C" font-weight="normal" text-anchor="start">Mouse</text>
+    <rect x="323" y="88" width="10" height="10" fill="#A7BEBD"/>
+    <text x="338" y="97.5" font-size="12.5" fill="#52656C" font-weight="normal" text-anchor="start">Other 22 species</text>
+    <text x="652" y="98" font-size="13" fill="#172A34" font-weight="bold" text-anchor="end">Cells (libraries)</text>
+    <line x1="158.0" y1="126" x2="158.0" y2="460" stroke="#DAE3E4" stroke-width="0.85"/>
+    <text x="158.0" y="121" font-size="11" fill="#52656C" font-weight="normal" text-anchor="middle">0</text>
+    <line x1="230.70833333333334" y1="126" x2="230.70833333333334" y2="460" stroke="#DAE3E4" stroke-width="0.85"/>
+    <text x="230.70833333333334" y="121" font-size="11" fill="#52656C" font-weight="normal" text-anchor="middle">62.5k</text>
+    <line x1="303.4166666666667" y1="126" x2="303.4166666666667" y2="460" stroke="#DAE3E4" stroke-width="0.85"/>
+    <text x="303.4166666666667" y="121" font-size="11" fill="#52656C" font-weight="normal" text-anchor="middle">250k</text>
+    <line x1="376.125" y1="126" x2="376.125" y2="460" stroke="#DAE3E4" stroke-width="0.85"/>
+    <text x="376.125" y="121" font-size="11" fill="#52656C" font-weight="normal" text-anchor="middle">562.5k</text>
+    <line x1="448.83333333333337" y1="126" x2="448.83333333333337" y2="460" stroke="#DAE3E4" stroke-width="0.85"/>
+    <text x="448.83333333333337" y="121" font-size="11" fill="#52656C" font-weight="normal" text-anchor="middle">1M</text>
+    <g id="tissue-1">
+      <text x="18" y="143.0" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Brain</text>
+      <rect x="158" y="134.5" width="168.651816" height="9" fill="#436B91"/>
+      <rect x="326.651816" y="134.5" width="87.965173" height="9" fill="#087F74"/>
+      <rect x="414.616989" y="134.5" width="91.456203" height="9" fill="#A7BEBD"/>
+      <text x="652" y="143.0" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">1,432,362 (308)</text>
+    </g>
+    <g id="tissue-2">
+      <text x="18" y="162.9" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Blood</text>
+      <rect x="158" y="154.4" width="305.741656" height="9" fill="#436B91"/>
+      <rect x="463.741656" y="154.4" width="4.580781" height="9" fill="#087F74"/>
+      <text x="652" y="162.9" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">1,138,513 (171)</text>
+    </g>
+    <g id="tissue-3">
+      <text x="18" y="182.8" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Eye</text>
+      <rect x="158" y="174.3" width="52.834707" height="9" fill="#436B91"/>
+      <rect x="210.834707" y="174.3" width="86.949667" height="9" fill="#087F74"/>
+      <rect x="297.784374" y="174.3" width="89.756837" height="9" fill="#A7BEBD"/>
+      <text x="652" y="182.8" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">622,921 (69)</text>
+    </g>
+    <g id="tissue-4">
+      <text x="18" y="202.7" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Kidney</text>
+      <rect x="158" y="194.2" width="21.353703" height="9" fill="#436B91"/>
+      <rect x="179.353703" y="194.2" width="156.570976" height="9" fill="#087F74"/>
+      <rect x="335.924679" y="194.2" width="9.67274" height="9" fill="#A7BEBD"/>
+      <text x="652" y="202.7" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">416,069 (52)</text>
+    </g>
+    <g id="tissue-5">
+      <text x="18" y="222.6" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Spleen</text>
+      <rect x="158" y="214.1" width="23.729733" height="9" fill="#436B91"/>
+      <rect x="181.729733" y="214.1" width="144.595445" height="9" fill="#087F74"/>
+      <text x="652" y="222.6" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">334,973 (59)</text>
+    </g>
+    <g id="tissue-6">
+      <text x="18" y="242.5" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Bone marrow</text>
+      <rect x="158" y="234.0" width="120.979154" height="9" fill="#436B91"/>
+      <rect x="278.979154" y="234.0" width="25.128925" height="9" fill="#087F74"/>
+      <text x="652" y="242.5" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">252,383 (39)</text>
+    </g>
+    <g id="tissue-7">
+      <text x="18" y="262.4" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Lung</text>
+      <rect x="158" y="253.89999999999998" width="121.840022" height="9" fill="#436B91"/>
+      <rect x="279.840022" y="253.89999999999998" width="11.10894" height="9" fill="#087F74"/>
+      <rect x="290.948961" y="253.89999999999998" width="4.202932" height="9" fill="#A7BEBD"/>
+      <text x="652" y="262.4" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">222,390 (46)</text>
+    </g>
+    <g id="tissue-8">
+      <text x="18" y="282.29999999999995" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Pituitary gland</text>
+      <rect x="158" y="273.79999999999995" width="21.605575" height="9" fill="#436B91"/>
+      <rect x="179.605575" y="273.79999999999995" width="112.323728" height="9" fill="#087F74"/>
+      <text x="652" y="282.29999999999995" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">212,062 (24)</text>
+    </g>
+    <g id="tissue-9">
+      <text x="18" y="302.2" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Insect optic lobe</text>
+      <rect x="158.0" y="293.7" width="129.747527" height="9" fill="#A7BEBD"/>
+      <text x="652" y="302.2" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">199,026 (17)</text>
+    </g>
+    <g id="tissue-10">
+      <text x="18" y="322.1" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Lymph node</text>
+      <rect x="158" y="313.6" width="101.948495" height="9" fill="#436B91"/>
+      <rect x="259.948495" y="313.6" width="23.187933" height="9" fill="#087F74"/>
+      <text x="652" y="322.1" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">185,131 (21)</text>
+    </g>
+    <g id="tissue-11">
+      <text x="18" y="342.0" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Orofacial region</text>
+      <rect x="158" y="333.5" width="44.766002" height="9" fill="#436B91"/>
+      <rect x="202.766002" y="333.5" width="73.376828" height="9" fill="#087F74"/>
+      <rect x="276.14283" y="333.5" width="6.326022" height="9" fill="#A7BEBD"/>
+      <text x="652" y="342.0" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">183,161 (40)</text>
+    </g>
+    <g id="tissue-12">
+      <text x="18" y="361.9" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Prostate</text>
+      <rect x="158" y="353.4" width="118.113731" height="9" fill="#436B91"/>
+      <rect x="276.113731" y="353.4" width="4.951389" height="9" fill="#087F74"/>
+      <text x="652" y="361.9" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">179,053 (29)</text>
+    </g>
+    <g id="tissue-13">
+      <text x="18" y="381.79999999999995" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Spinal cord</text>
+      <rect x="158.0" y="373.29999999999995" width="113.295888" height="9" fill="#087F74"/>
+      <rect x="271.295888" y="373.29999999999995" width="7.650223" height="9" fill="#A7BEBD"/>
+      <text x="652" y="381.79999999999995" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">172,940 (32)</text>
+    </g>
+    <g id="tissue-14">
+      <text x="18" y="401.7" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Heart</text>
+      <rect x="158" y="393.2" width="33.488366" height="9" fill="#436B91"/>
+      <rect x="191.488366" y="393.2" width="86.940517" height="9" fill="#087F74"/>
+      <text x="652" y="401.7" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">171,464 (47)</text>
+    </g>
+    <g id="tissue-15">
+      <text x="18" y="421.59999999999997" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Pancreas</text>
+      <rect x="158" y="413.09999999999997" width="74.658236" height="9" fill="#436B91"/>
+      <rect x="232.658236" y="413.09999999999997" width="33.584914" height="9" fill="#087F74"/>
+      <text x="652" y="421.59999999999997" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">138,520 (20)</text>
+    </g>
+    <line x1="18" y1="432.5" x2="652" y2="432.5" stroke="#C2CED0" stroke-width="0.8"/>
+    <g id="tissue-16">
+      <text x="18" y="449.5" font-size="13.3" fill="#172A34" font-weight="normal" text-anchor="start">Other tissues</text>
+      <rect x="158" y="441.0" width="134.988235" height="9" fill="#436B91"/>
+      <rect x="292.988235" y="441.0" width="74.161615" height="9" fill="#087F74"/>
+      <rect x="367.14985" y="441.0" width="76.72334" height="9" fill="#A7BEBD"/>
+      <text x="652" y="449.5" font-size="13.1" fill="#172A34" font-weight="normal" text-anchor="end">966,181 (169)</text>
+    </g>
+    <text x="18" y="477" font-size="12" fill="#52656C" font-weight="normal" text-anchor="start">Total bar length uses a square-root scale. Segments show each species group’s cell share.</text>
+    <line x1="18" y1="492" x2="652" y2="492" stroke="#91A4A8" stroke-width="1"/>
+  </g>
+  <g id="annotation-evidence">
+    <text x="18" y="517" font-size="16" fill="#172A34" font-weight="bold" text-anchor="start">Annotation evidence</text>
+    <text x="652" y="517" font-size="13.4" fill="#52656C" font-weight="normal" text-anchor="end">All 9,608,137 retained paired cells</text>
+    <rect x="18" y="537" width="511.449838" height="23" fill="#346E79"/>
+    <rect x="529.449838" y="537" width="77.687054" height="23" fill="#5F869F"/>
+    <rect x="607.136891" y="537" width="33.367337" height="23" fill="#A68968"/>
+    <rect x="640.504229" y="537" width="11.495771" height="23" fill="#A3AFB2"/>
+    <rect x="18" y="579" width="10" height="10" fill="#346E79"/>
+    <text x="37" y="588" font-size="14" fill="#172A34" font-weight="normal" text-anchor="start">Marker supported</text>
+    <text x="578" y="588" font-size="14" fill="#172A34" font-weight="normal" text-anchor="end">7,750,915</text>
+    <text x="652" y="588" font-size="14" fill="#52656C" font-weight="normal" text-anchor="end">(80.7%)</text>
+    <rect x="18" y="610" width="10" height="10" fill="#5F869F"/>
+    <text x="37" y="619" font-size="14" fill="#172A34" font-weight="normal" text-anchor="start">Broad supported</text>
+    <text x="578" y="619" font-size="14" fill="#172A34" font-weight="normal" text-anchor="end">1,177,331</text>
+    <text x="652" y="619" font-size="14" fill="#52656C" font-weight="normal" text-anchor="end">(12.3%)</text>
+    <rect x="18" y="641" width="10" height="10" fill="#A68968"/>
+    <text x="37" y="650" font-size="14" fill="#172A34" font-weight="normal" text-anchor="start">Source identity</text>
+    <text x="578" y="650" font-size="14" fill="#172A34" font-weight="normal" text-anchor="end">505,675</text>
+    <text x="652" y="650" font-size="14" fill="#52656C" font-weight="normal" text-anchor="end">(5.3%)</text>
+    <rect x="18" y="672" width="10" height="10" fill="#A3AFB2"/>
+    <text x="37" y="681" font-size="14" fill="#172A34" font-weight="normal" text-anchor="start">Unresolved</text>
+    <text x="578" y="681" font-size="14" fill="#172A34" font-weight="normal" text-anchor="end">174,216</text>
+    <text x="652" y="681" font-size="14" fill="#52656C" font-weight="normal" text-anchor="end">(1.8%)</text>
+    <line x1="18" y1="704" x2="652" y2="704" stroke="#91A4A8" stroke-width="1"/>
+    <text x="18" y="723" font-size="11.5" fill="#52656C" font-weight="normal" text-anchor="start">Evidence categories follow the scMORA release definitions.</text>
+  </g>
+</svg>

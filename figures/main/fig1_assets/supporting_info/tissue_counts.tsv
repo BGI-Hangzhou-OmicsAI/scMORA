@@ -1,0 +1,44 @@
+﻿source_sampled_anatomy	figure_group	human_cells	mouse_cells	other_species_cells	human_libraries	mouse_libraries	other_species_libraries	paired_cells	libraries
+Brain	Brain	694022	361987	376353	155	79	74	1432362	308
+Blood	Blood	1121707	16806	0	169	2	0	1138513	171
+Eye	Eye	143381	235961	243579	25	24	20	622921	69
+Kidney	Kidney	47360	347256	21453	6	40	6	416069	52
+Spleen	Spleen	47223	287750	0	8	51	0	334973	59
+Bone marrow	Bone marrow	208976	43407	0	28	11	0	252383	39
+Lung	Lung	197562	18013	6815	36	9	1	222390	46
+Pituitary gland	Pituitary gland	34210	177852	0	7	17	0	212062	24
+Insect optic lobe	Insect optic lobe	0	0	199026	0	0	17	199026	17
+Lymph node	Lymph node	150826	34305	0	17	4	0	185131	21
+Orofacial region	Orofacial region	65875	107977	9309	17	21	2	183161	40
+Prostate	Prostate	171849	7204	0	27	2	0	179053	29
+Spinal cord	Spinal cord	0	162001	10939	0	30	2	172940	32
+Heart	Heart	47680	123784	0	24	23	0	171464	47
+Pancreas	Pancreas	95541	42979	0	14	6	0	138520	20
+Skin	Other tissues	75075	45111	0	24	5	0	120186	29
+Caudal fin	Other tissues	0	0	99907	0	0	10	99907	10
+Peripheral ganglia	Other tissues	0	92262	0	0	18	0	92262	18
+Intestine	Other tissues	29929	39656	0	6	5	0	69585	11
+Ovary	Other tissues	62762	0	0	18	0	0	62762	18
+Plant spikelet	Other tissues	0	0	59170	0	0	6	59170	6
+Liver	Other tissues	0	53639	0	0	8	0	53639	8
+Adrenal gland	Other tissues	44441	0	0	6	0	0	44441	6
+Uterus	Other tissues	42355	0	0	4	0	0	42355	4
+Testis	Other tissues	20969	0	20869	2	0	4	41838	6
+Meninges	Other tissues	39624	0	0	4	0	0	39624	4
+Retroperitoneum	Other tissues	36028	0	0	9	0	0	36028	9
+Tonsil	Other tissues	34644	0	0	3	0	0	34644	3
+Umbilical cord blood	Other tissues	29888	0	0	2	0	0	29888	2
+Plant root	Other tissues	0	0	26128	0	0	6	26128	6
+Bone	Other tissues	18560	0	5586	2	0	1	24146	3
+Insect antenna	Other tissues	0	0	21034	0	0	3	21034	3
+Skeletal muscle	Other tissues	0	12311	0	0	7	0	12311	7
+Head	Other tissues	0	0	10473	0	0	2	10473	2
+Plant seed	Other tissues	0	0	7751	0	0	1	7751	1
+Joint	Other tissues	0	7669	0	0	1	0	7669	1
+Limb	Other tissues	7365	0	0	3	0	0	7365	3
+Retina	Other tissues	7136	0	0	1	0	0	7136	1
+Trunk	Other tissues	0	0	5563	0	0	4	5563	4
+Adipose tissue	Other tissues	3840	0	0	1	0	0	3840	1
+Ear	Other tissues	0	0	2825	0	0	1	2825	1
+Peritoneum	Other tissues	2478	0	0	1	0	0	2478	1
+Fallopian tube	Other tissues	1133	0	0	1	0	0	1133	1

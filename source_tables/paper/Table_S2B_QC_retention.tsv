@@ -1,0 +1,7 @@
+stratum	group	libraries	source_accepted_before_count_qc	passing_count_qc_before_display_selection	pooled_count_qc_pass_percent	median_library_count_qc_pass_percent	post_qc_median_of_library_medians_rna_n_genes	post_qc_median_of_library_medians_rna_total_counts	post_qc_median_of_library_medians_atac_n_peaks	post_qc_median_of_library_medians_atac_total_peak_counts	fold_over_floor_rna_n_genes_200	fold_over_floor_rna_total_counts_500	fold_over_floor_atac_n_peaks_500	fold_over_floor_atac_total_peak_counts_1000
+All	All canonical libraries	1520	11797393	9648535	81.785315	85.996797	2080.000000	4249.500000	5175.000000	11057.250000	10.400000	8.499000	10.350000	11.057250
+platform	10x Multiome	1434	11118320	9091400	81.769548	86.186090	2132.500000	4355.500000	5214.750000	11265.750000	10.662500	8.711000	10.429500	11.265750
+platform	DOGMA-seq	30	363389	301995	83.105157	83.542720	1707.000000	3961.000000	3579.000000	8690.000000	8.535000	7.922000	7.158000	8.690000
+platform	Unreported	56	315684	255140	80.821328	85.342672	1103.500000	1961.000000	5302.500000	8444.000000	5.517500	3.922000	10.605000	8.444000
+reuse_count_semantics_verified	False	13	62961	56478	89.703150	89.451974	1248.500000	2308.500000	4632.000000	7174.500000	6.242500	4.617000	9.264000	7.174500
+reuse_count_semantics_verified	True	1507	11734432	9592057	81.742832	85.995928	2084.000000	4252.000000	5194.500000	11134.000000	10.420000	8.504000	10.389000	11.134000

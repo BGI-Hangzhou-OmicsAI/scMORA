@@ -1,0 +1,16 @@
+pairing_method	platform	release_libraries	previously_passed	newly_selected	newly_passed	cumulative_passed
+ARC_whitelist_mapping_then_intersection	10x Multiome	6	6	0	0	6
+ARC_whitelist_mapping_then_intersection	DOGMA-seq	0	0	0	0	0
+ARC_whitelist_mapping_then_intersection	unreported	0	0	0	0	0
+exact_full_cell_id_intersection_then_reorder	10x Multiome	2	2	0	0	2
+exact_full_cell_id_intersection_then_reorder	DOGMA-seq	0	0	0	0	0
+exact_full_cell_id_intersection_then_reorder	unreported	0	0	0	0	0
+same_Seurat_object_exact_cell_ids	10x Multiome	15	15	0	0	15
+same_Seurat_object_exact_cell_ids	DOGMA-seq	0	0	0	0	0
+same_Seurat_object_exact_cell_ids	unreported	33	33	0	0	33
+same_barcode_on_joint_source_axis	10x Multiome	234	0	7	7	7
+same_barcode_on_joint_source_axis	DOGMA-seq	0	0	0	0	0
+same_barcode_on_joint_source_axis	unreported	2	0	1	1	1
+same_joint_matrix_barcode_axis	10x Multiome	1177	0	13	13	13
+same_joint_matrix_barcode_axis	DOGMA-seq	30	0	5	5	5
+same_joint_matrix_barcode_axis	unreported	21	0	2	2	2

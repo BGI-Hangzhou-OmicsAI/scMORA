@@ -1,0 +1,7 @@
+modality	cell_type	spearman	bootstrap_low	bootstrap_high	bootstrap_unit	replicates
+rna	Astrocyte	0.4399620841418208	0.4008587172809724	0.4433692834315827	library, three cell types sampled together	200
+rna	Oligodendrocyte	0.49461269869763347	0.46308637227071603	0.5044456913409119	library, three cell types sampled together	200
+rna	OPC	0.47533306394348324	0.4435772571875237	0.4780580302340313	library, three cell types sampled together	200
+atac	Astrocyte	0.3510570897259274	0.2801774736674862	0.3557168033183209	library, three cell types sampled together	200
+atac	Oligodendrocyte	0.31488868424677946	0.28010339263576517	0.32627119046387765	library, three cell types sampled together	200
+atac	OPC	0.345341183721348	0.2896389829669543	0.3583667703495826	library, three cell types sampled together	200

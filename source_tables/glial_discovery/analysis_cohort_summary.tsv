@@ -1,0 +1,6 @@
+study_id	species	selected_libraries	retained_cells	analysis_context	three_glial_libraries
+GSE193688	Homo_sapiens	19	39573	人中脑，未患目标疾病对照	17
+GSE212630	Homo_sapiens	7	26967	人背外侧前额叶，健康对照	7
+GSE267831	Mus_musculus	8	66103	小鼠黑质，2/6/12/18月龄	8
+GSE272082	Homo_sapiens	5	9516	人前额叶，未记录神经精神/神经系统诊断的对照	3
+GSE276656	Mus_musculus	3	10225	小鼠内侧前额叶，WT GFP 对照	2

@@ -1,0 +1,3 @@
+gene	transcript	chrom	strand	txStart	txEnd	tss	exons
+Trpm3	NM_001191562.1	chr1	+	219673199	220557610	219673199	25
+Trpm3	NM_001354180.1	chr1	+	220008969	220557610	220008969	25

@@ -1,0 +1,115 @@
+modality	cell_type	human_symbol	mean_log1p	species	eligible_both	cohort
+atac	Astrocyte	PDGFRA	0.134103220568453	Homo_sapiens	True	Homo_sapiens
+atac	Astrocyte	PLP1	0.15171976610345472	Homo_sapiens	True	Homo_sapiens
+atac	Astrocyte	SLC4A4	0.26611454140266216	Homo_sapiens	True	Homo_sapiens
+atac	OPC	PDGFRA	0.40480983394110265	Homo_sapiens	True	Homo_sapiens
+atac	OPC	PLP1	0.14482278006321206	Homo_sapiens	True	Homo_sapiens
+atac	OPC	SLC4A4	0.18616925586766886	Homo_sapiens	True	Homo_sapiens
+atac	Oligodendrocyte	PDGFRA	0.12391122915031993	Homo_sapiens	True	Homo_sapiens
+atac	Oligodendrocyte	PLP1	0.2669724405772879	Homo_sapiens	True	Homo_sapiens
+atac	Oligodendrocyte	SLC4A4	0.048269598645038624	Homo_sapiens	True	Homo_sapiens
+rna	Astrocyte	PDGFRA	0.05970645080990122	Homo_sapiens	True	Homo_sapiens
+rna	Astrocyte	PLP1	0.8310156392196468	Homo_sapiens	True	Homo_sapiens
+rna	Astrocyte	SLC4A4	1.883403375668833	Homo_sapiens	True	Homo_sapiens
+rna	OPC	PDGFRA	1.6889692905331481	Homo_sapiens	True	Homo_sapiens
+rna	OPC	PLP1	0.5649895919070697	Homo_sapiens	True	Homo_sapiens
+rna	OPC	SLC4A4	0.2813930062877111	Homo_sapiens	True	Homo_sapiens
+rna	Oligodendrocyte	PDGFRA	0.006992274969430684	Homo_sapiens	True	Homo_sapiens
+rna	Oligodendrocyte	PLP1	2.7968050775439792	Homo_sapiens	True	Homo_sapiens
+rna	Oligodendrocyte	SLC4A4	0.03452696379238055	Homo_sapiens	True	Homo_sapiens
+atac	Astrocyte	PDGFRA	0.1387394485464403	Mus_musculus	True	Mus_musculus
+atac	Astrocyte	PLP1	0.0874218258166182	Mus_musculus	True	Mus_musculus
+atac	Astrocyte	SLC4A4	0.30330345465801095	Mus_musculus	True	Mus_musculus
+atac	OPC	PDGFRA	0.31124863820487325	Mus_musculus	True	Mus_musculus
+atac	OPC	PLP1	0.08977480008106477	Mus_musculus	True	Mus_musculus
+atac	OPC	SLC4A4	0.1498080992472708	Mus_musculus	True	Mus_musculus
+atac	Oligodendrocyte	PDGFRA	0.1211475437054934	Mus_musculus	True	Mus_musculus
+atac	Oligodendrocyte	PLP1	0.25073380436281767	Mus_musculus	True	Mus_musculus
+atac	Oligodendrocyte	SLC4A4	0.008828264573550772	Mus_musculus	True	Mus_musculus
+rna	Astrocyte	PDGFRA	0.02177266727648918	Mus_musculus	True	Mus_musculus
+rna	Astrocyte	PLP1	0.8776870057675819	Mus_musculus	True	Mus_musculus
+rna	Astrocyte	SLC4A4	2.8103194081441347	Mus_musculus	True	Mus_musculus
+rna	OPC	PDGFRA	1.8696501421095824	Mus_musculus	True	Mus_musculus
+rna	OPC	PLP1	1.1769765261203353	Mus_musculus	True	Mus_musculus
+rna	OPC	SLC4A4	0.19862647088664592	Mus_musculus	True	Mus_musculus
+rna	Oligodendrocyte	PDGFRA	0.0021993458353139783	Mus_musculus	True	Mus_musculus
+rna	Oligodendrocyte	PLP1	4.587185904982986	Mus_musculus	True	Mus_musculus
+rna	Oligodendrocyte	SLC4A4	0.011024899504952928	Mus_musculus	True	Mus_musculus
+rna	Astrocyte	PDGFRA	0.11035578888102653	Rattus_norvegicus	True	Rattus_norvegicus
+rna	Astrocyte	PLP1	0.4323842963009631	Rattus_norvegicus	True	Rattus_norvegicus
+rna	Astrocyte	SLC4A4	1.8634541201246182	Rattus_norvegicus	True	Rattus_norvegicus
+rna	Oligodendrocyte	PDGFRA	0.008700404142930145	Rattus_norvegicus	True	Rattus_norvegicus
+rna	Oligodendrocyte	PLP1	5.248076911230944	Rattus_norvegicus	True	Rattus_norvegicus
+rna	Oligodendrocyte	SLC4A4	0.007069803941422639	Rattus_norvegicus	True	Rattus_norvegicus
+rna	OPC	PDGFRA	2.262968880390304	Rattus_norvegicus	True	Rattus_norvegicus
+rna	OPC	PLP1	0.41335136785218346	Rattus_norvegicus	True	Rattus_norvegicus
+rna	OPC	SLC4A4	0.033095383963203225	Rattus_norvegicus	True	Rattus_norvegicus
+atac	Astrocyte	PDGFRA	0.05926103422805534	Rattus_norvegicus	True	Rattus_norvegicus
+atac	Astrocyte	PLP1	0.029107530190378157	Rattus_norvegicus	True	Rattus_norvegicus
+atac	Astrocyte	SLC4A4	0.31903894044240233	Rattus_norvegicus	True	Rattus_norvegicus
+atac	Oligodendrocyte	PDGFRA	0.04200811294761241	Rattus_norvegicus	True	Rattus_norvegicus
+atac	Oligodendrocyte	PLP1	0.047766436536140114	Rattus_norvegicus	True	Rattus_norvegicus
+atac	Oligodendrocyte	SLC4A4	0.015159058571811494	Rattus_norvegicus	True	Rattus_norvegicus
+atac	OPC	PDGFRA	0.2308020317113884	Rattus_norvegicus	True	Rattus_norvegicus
+atac	OPC	PLP1	0.018207699611919398	Rattus_norvegicus	True	Rattus_norvegicus
+atac	OPC	SLC4A4	0.09716443285369541	Rattus_norvegicus	True	Rattus_norvegicus
+rna	Astrocyte	PDGFRA	0.09506758762747285	Felis_catus	True	Felis_catus
+rna	Astrocyte	PLP1	0.14579255929488877	Felis_catus	True	Felis_catus
+rna	Astrocyte	SLC4A4	2.880181998979188	Felis_catus	True	Felis_catus
+rna	Oligodendrocyte	PDGFRA	0.023393542664414495	Felis_catus	True	Felis_catus
+rna	Oligodendrocyte	PLP1	3.52117390456886	Felis_catus	True	Felis_catus
+rna	Oligodendrocyte	SLC4A4	0.022095025012954534	Felis_catus	True	Felis_catus
+rna	OPC	PDGFRA	1.7537377342061913	Felis_catus	True	Felis_catus
+rna	OPC	PLP1	0.3652470409661988	Felis_catus	True	Felis_catus
+rna	OPC	SLC4A4	0.050794993860257896	Felis_catus	True	Felis_catus
+atac	Astrocyte	PDGFRA	0.11065008232748673	Felis_catus	True	Felis_catus
+atac	Astrocyte	PLP1	0.017221146266583682	Felis_catus	True	Felis_catus
+atac	Astrocyte	SLC4A4	0.39645868174937665	Felis_catus	True	Felis_catus
+atac	Oligodendrocyte	PDGFRA	0.08679442607060667	Felis_catus	True	Felis_catus
+atac	Oligodendrocyte	PLP1	0.08295456171939444	Felis_catus	True	Felis_catus
+atac	Oligodendrocyte	SLC4A4	0.02293637484281677	Felis_catus	True	Felis_catus
+atac	OPC	PDGFRA	0.4614683036452461	Felis_catus	True	Felis_catus
+atac	OPC	PLP1	0.04004729118926272	Felis_catus	True	Felis_catus
+atac	OPC	SLC4A4	0.11083285624211019	Felis_catus	True	Felis_catus
+rna	Astrocyte	PDGFRA	0.18266383304776437	Bos_taurus	True	Bos_taurus
+rna	Astrocyte	PLP1	0.4496266248324852	Bos_taurus	True	Bos_taurus
+rna	Astrocyte	SLC4A4	2.719046574979855	Bos_taurus	True	Bos_taurus
+rna	Oligodendrocyte	PDGFRA	0.030251739685339972	Bos_taurus	True	Bos_taurus
+rna	Oligodendrocyte	PLP1	3.2083089768328725	Bos_taurus	True	Bos_taurus
+rna	Oligodendrocyte	SLC4A4	0.08266491088238906	Bos_taurus	True	Bos_taurus
+rna	OPC	PDGFRA	2.973027195614004	Bos_taurus	True	Bos_taurus
+rna	OPC	PLP1	0.45304125324556704	Bos_taurus	True	Bos_taurus
+rna	OPC	SLC4A4	0.28020571122235666	Bos_taurus	True	Bos_taurus
+atac	Astrocyte	PDGFRA	0.09774289822990567	Bos_taurus	True	Bos_taurus
+atac	Astrocyte	PLP1	0.02151126942792303	Bos_taurus	True	Bos_taurus
+atac	Astrocyte	SLC4A4	0.37299700801710767	Bos_taurus	True	Bos_taurus
+atac	Oligodendrocyte	PDGFRA	0.09296569381017536	Bos_taurus	True	Bos_taurus
+atac	Oligodendrocyte	PLP1	0.16921203191984197	Bos_taurus	True	Bos_taurus
+atac	Oligodendrocyte	SLC4A4	0.13093803782162983	Bos_taurus	True	Bos_taurus
+atac	OPC	PDGFRA	0.9028830086041327	Bos_taurus	True	Bos_taurus
+atac	OPC	PLP1	0.02802615566606866	Bos_taurus	True	Bos_taurus
+atac	OPC	SLC4A4	0.2552752961209102	Bos_taurus	True	Bos_taurus
+rna	Astrocyte	PDGFRA	1.1241132044456335	Macaca_mulatta		Macaque_pcd87
+rna	Astrocyte	PLP1	0.03298711095428623	Macaca_mulatta		Macaque_pcd87
+rna	Astrocyte	SLC4A4	2.374718059346674	Macaca_mulatta		Macaque_pcd87
+rna	OPC	PDGFRA	2.508105226053933	Macaca_mulatta		Macaque_pcd87
+rna	OPC	PLP1	0.25264009697294043	Macaca_mulatta		Macaque_pcd87
+rna	OPC	SLC4A4	0.75706575574562	Macaca_mulatta		Macaque_pcd87
+atac	Astrocyte	PDGFRA	0.11439220673123289	Macaca_mulatta		Macaque_pcd87
+atac	Astrocyte	PLP1		Macaca_mulatta		Macaque_pcd87
+atac	Astrocyte	SLC4A4	0.27607387644998893	Macaca_mulatta		Macaque_pcd87
+atac	OPC	PDGFRA	0.1731122395417688	Macaca_mulatta		Macaque_pcd87
+atac	OPC	PLP1		Macaca_mulatta		Macaque_pcd87
+atac	OPC	SLC4A4	0.2180741746187224	Macaca_mulatta		Macaque_pcd87
+rna	Astrocyte	PDGFRA	0.6077519153031559	Macaca_mulatta		Macaque_pcd155
+rna	Astrocyte	PLP1	0.024778542424970646	Macaca_mulatta		Macaque_pcd155
+rna	Astrocyte	SLC4A4	3.2142361306532368	Macaca_mulatta		Macaque_pcd155
+rna	OPC	PDGFRA	2.2322831322235857	Macaca_mulatta		Macaque_pcd155
+rna	OPC	PLP1	0.2610538659611207	Macaca_mulatta		Macaque_pcd155
+rna	OPC	SLC4A4	0.6850183691985984	Macaca_mulatta		Macaque_pcd155
+atac	Astrocyte	PDGFRA	0.059756957278584426	Macaca_mulatta		Macaque_pcd155
+atac	Astrocyte	PLP1		Macaca_mulatta		Macaque_pcd155
+atac	Astrocyte	SLC4A4	0.24709289436602777	Macaca_mulatta		Macaque_pcd155
+atac	OPC	PDGFRA	0.18364772494292286	Macaca_mulatta		Macaque_pcd155
+atac	OPC	PLP1		Macaca_mulatta		Macaque_pcd155
+atac	OPC	SLC4A4	0.17848011456557558	Macaca_mulatta		Macaque_pcd155

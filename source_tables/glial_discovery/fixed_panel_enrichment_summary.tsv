@@ -1,0 +1,26 @@
+study_id	species	expected_type	combinations	joint_positive	fraction
+GSE193688	Homo_sapiens	Astrocyte	136	125	0.9191176470588235
+GSE193688	Homo_sapiens	Brain myeloid	98	98	1.0
+GSE193688	Homo_sapiens	Neuron	36	34	0.9444444444444444
+GSE193688	Homo_sapiens	OPC	102	102	1.0
+GSE193688	Homo_sapiens	Oligodendrocyte	170	167	0.9823529411764705
+GSE212630	Homo_sapiens	Astrocyte	53	46	0.8679245283018868
+GSE212630	Homo_sapiens	Brain myeloid	4	4	1.0
+GSE212630	Homo_sapiens	Neuron	55	45	0.8181818181818182
+GSE212630	Homo_sapiens	OPC	39	39	1.0
+GSE212630	Homo_sapiens	Oligodendrocyte	69	69	1.0
+GSE267831	Mus_musculus	Astrocyte	51	50	0.9803921568627451
+GSE267831	Mus_musculus	Brain myeloid	60	60	1.0
+GSE267831	Mus_musculus	Neuron	72	72	1.0
+GSE267831	Mus_musculus	OPC	41	41	1.0
+GSE267831	Mus_musculus	Oligodendrocyte	80	80	1.0
+GSE272082	Homo_sapiens	Astrocyte	33	27	0.8181818181818182
+GSE272082	Homo_sapiens	Brain myeloid	4	3	0.75
+GSE272082	Homo_sapiens	Neuron	38	32	0.8421052631578947
+GSE272082	Homo_sapiens	OPC	17	15	0.8823529411764706
+GSE272082	Homo_sapiens	Oligodendrocyte	32	30	0.9375
+GSE276656	Mus_musculus	Astrocyte	14	12	0.8571428571428571
+GSE276656	Mus_musculus	Brain myeloid	25	25	1.0
+GSE276656	Mus_musculus	Neuron	27	26	0.9629629629629629
+GSE276656	Mus_musculus	OPC	14	14	1.0
+GSE276656	Mus_musculus	Oligodendrocyte	30	30	1.0

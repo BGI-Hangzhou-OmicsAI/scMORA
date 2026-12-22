@@ -1,0 +1,71 @@
+cohort	modality	human_symbol	target_type	preference_score	selection
+Bos_taurus	atac	SLC4A4	Astrocyte	0.4822836032979302	reference
+Bos_taurus	atac	PLP1	Oligodendrocyte	0.8536232189521304	reference
+Bos_taurus	atac	PDGFRA	OPC	0.8943890901574733	reference
+Bos_taurus	atac	AIFM3	Astrocyte	0.9749901366025219	strict-core example
+Bos_taurus	atac	KSR2	OPC	0.8799335293025561	strict-core example
+Bos_taurus	rna	SLC4A4	Astrocyte	0.9332724519241761	reference
+Bos_taurus	rna	PLP1	Oligodendrocyte	0.8593234185678192	reference
+Bos_taurus	rna	PDGFRA	OPC	0.9641921249413374	reference
+Bos_taurus	rna	AIFM3	Astrocyte	0.9900703112865114	strict-core example
+Bos_taurus	rna	KSR2	OPC	0.8450361535328139	strict-core example
+Felis_catus	atac	SLC4A4	Astrocyte	0.8312948647073773	reference
+Felis_catus	atac	PLP1	Oligodendrocyte	0.6548204446576131	reference
+Felis_catus	atac	PDGFRA	OPC	0.7860692632208617	reference
+Felis_catus	atac	AIFM3	Astrocyte	0.8379626556790942	strict-core example
+Felis_catus	atac	KSR2	OPC	0.8429320718184181	strict-core example
+Felis_catus	rna	SLC4A4	Astrocyte	0.9873462824746758	reference
+Felis_catus	rna	PLP1	Oligodendrocyte	0.9274333483503905	reference
+Felis_catus	rna	PDGFRA	OPC	0.9662260986972756	reference
+Felis_catus	rna	AIFM3	Astrocyte	0.9956131745607745	strict-core example
+Felis_catus	rna	KSR2	OPC	0.9256078985926888	strict-core example
+Homo_sapiens	atac	SLC4A4	Astrocyte	0.55951513720933	reference
+Homo_sapiens	atac	PLP1	Oligodendrocyte	0.4446195541280631	reference
+Homo_sapiens	atac	PDGFRA	OPC	0.6813140046440764	reference
+Homo_sapiens	atac	AIFM3	Astrocyte	0.8531293730801216	strict-core example
+Homo_sapiens	atac	KSR2	OPC	0.8119312430085402	strict-core example
+Homo_sapiens	rna	SLC4A4	Astrocyte	0.9161305607281547	reference
+Homo_sapiens	rna	PLP1	Oligodendrocyte	0.750428579679099	reference
+Homo_sapiens	rna	PDGFRA	OPC	0.9802546067139334	reference
+Homo_sapiens	rna	AIFM3	Astrocyte	0.9715856203339389	strict-core example
+Homo_sapiens	rna	KSR2	OPC	0.8076445719205655	strict-core example
+Macaque_pcd155	atac	SLC4A4	Astrocyte	0.2776801007430572	reference
+Macaque_pcd155	atac	PLP1	Oligodendrocyte	NA	reference
+Macaque_pcd155	atac	PDGFRA	OPC	0.6746109580330674	reference
+Macaque_pcd155	atac	AIFM3	Astrocyte	NA	strict-core example
+Macaque_pcd155	atac	KSR2	OPC	0.7008292132989754	strict-core example
+Macaque_pcd155	rna	SLC4A4	Astrocyte	0.7868798864321831	reference
+Macaque_pcd155	rna	PLP1	Oligodendrocyte	NA	reference
+Macaque_pcd155	rna	PDGFRA	OPC	0.7277442513764946	reference
+Macaque_pcd155	rna	AIFM3	Astrocyte	0.5940311294389484	strict-core example
+Macaque_pcd155	rna	KSR2	OPC	0.9493423524273749	strict-core example
+Macaque_pcd87	atac	SLC4A4	Astrocyte	0.21008761342101576	reference
+Macaque_pcd87	atac	PLP1	Oligodendrocyte	NA	reference
+Macaque_pcd87	atac	PDGFRA	OPC	0.3392020862647776	reference
+Macaque_pcd87	atac	AIFM3	Astrocyte	NA	strict-core example
+Macaque_pcd87	atac	KSR2	OPC	0.4200080597615287	strict-core example
+Macaque_pcd87	rna	SLC4A4	Astrocyte	0.6811976256440725	reference
+Macaque_pcd87	rna	PLP1	Oligodendrocyte	NA	reference
+Macaque_pcd87	rna	PDGFRA	OPC	0.5518077978673048	reference
+Macaque_pcd87	rna	AIFM3	Astrocyte	0.3938008807869878	strict-core example
+Macaque_pcd87	rna	KSR2	OPC	0.8982674475918767	strict-core example
+Mus_musculus	atac	SLC4A4	Astrocyte	0.7384857287568789	reference
+Mus_musculus	atac	PLP1	Oligodendrocyte	0.6466439251221281	reference
+Mus_musculus	atac	PDGFRA	OPC	0.5825090291947426	reference
+Mus_musculus	atac	AIFM3	Astrocyte	0.8448176852624525	strict-core example
+Mus_musculus	atac	KSR2	OPC	0.876647276460646	strict-core example
+Mus_musculus	rna	SLC4A4	Astrocyte	0.9626997255571658	reference
+Mus_musculus	rna	PLP1	Oligodendrocyte	0.7760431368547797	reference
+Mus_musculus	rna	PDGFRA	OPC	0.9935891714252073	reference
+Mus_musculus	rna	AIFM3	Astrocyte	0.9738583631537704	strict-core example
+Mus_musculus	rna	KSR2	OPC	0.9190298024682917	strict-core example
+Rattus_norvegicus	atac	SLC4A4	Astrocyte	0.8239658593559912	reference
+Rattus_norvegicus	atac	PLP1	Oligodendrocyte	0.5047230520692214	reference
+Rattus_norvegicus	atac	PDGFRA	OPC	0.7806146973127559	reference
+Rattus_norvegicus	atac	AIFM3	Astrocyte	0.9452069125934442	strict-core example
+Rattus_norvegicus	atac	KSR2	OPC	0.914169874209433	strict-core example
+Rattus_norvegicus	rna	SLC4A4	Astrocyte	0.9892229200947701	reference
+Rattus_norvegicus	rna	PLP1	Oligodendrocyte	0.9194242311556771	reference
+Rattus_norvegicus	rna	PDGFRA	OPC	0.973694690621768	reference
+Rattus_norvegicus	rna	AIFM3	Astrocyte	0.987639033149467	strict-core example
+Rattus_norvegicus	rna	KSR2	OPC	0.9290037393902312	strict-core example
