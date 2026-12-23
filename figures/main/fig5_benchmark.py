@@ -79,12 +79,12 @@ def panel_b(fig,oldg,sg,lr,oldm):
   a.set(xlim=(.46,4.68),ylim=(-.15,.94),xticks=[1,2,3,4],yticks=[0,.3,.6,.9],xlabel='Training RNA variance',ylabel='Test Pearson r'); a.grid(axis='y',color=GRID,lw=.3)
   a.legend(frameon=False,fontsize=6.0,loc='lower right',handletextpad=0.3,borderaxespad=0.3)
   # summary intervals
-  b=ax(fig,330,220,235,96); b.set(xlim=(0,.76),ylim=(-.7,2.7),yticks=[0,1,2],yticklabels=['Within-library','Leaky random','Source-grouped'],xlabel='Per-gene Pearson r'); b.axvline(0,color=GRAY,lw=.5)
+  b=ax(fig,352,220,213,96); b.set(xlim=(0,.78),ylim=(-.7,2.7),yticks=[0,1,2],yticklabels=['Within-library (PFC)','Leaky random (Blood)','Source-grouped (Blood)'],xlabel='Per-gene Pearson r'); b.axvline(0,color=GRAY,lw=.5); b.axhline(0.5,color=GRID,lw=.6,ls='--')
   stats=[('Within-library',oldg.test_pearson),('Leaky random',lr.pearson),('Source-grouped',sg.pearson)]
   for i,(name,vals) in enumerate(stats):
-    q25,med,q75=q(vals); col=COND_COL[name]; b.plot([q25,q75],[i,i],color=col,lw=5,solid_capstyle='butt'); b.plot(med,i,'o',color=col,ms=6); b.text(min(q75+.016,.565),i,f'{med:.3f} [{q25:.3f}–{q75:.3f}]',va='center',fontsize=6.3)
+    q25,med,q75=q(vals); col=COND_COL[name]; b.plot([q25,q75],[i,i],color=col,lw=5,solid_capstyle='butt'); b.plot(med,i,'o',color=col,ms=6); b.text(min(q75+.016,.575),i,f'{med:.3f} [{q25:.3f}–{q75:.3f}]',va='center',fontsize=6.2)
   b.set_xticks([0,.2,.4,.6]); b.grid(axis='x',color=GRID,lw=.3); b.spines['left'].set_visible(False)
-  lab(fig,330,348,'Δ median r (leaky − source-grouped) = 0.192',6.7,weight='bold',color=TEAL)
+  lab(fig,352,348,'Δ median r (Blood: leaky − source-grouped) = 0.192',6.5,weight='bold',color=TEAL)
 
 def panel_c(fig,sg,lr,sgc,lrc,fair):
   head(fig,374,'C')
