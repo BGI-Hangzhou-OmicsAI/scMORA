@@ -107,9 +107,10 @@ def render():
     fig = plt.figure(figsize=(8.27,11.69),facecolor="white")
     def label(x,y,text,size=7,**kw):
         return fig.text(x,y,text,fontsize=size,va="center",**kw)
-    def heading(y,letter,title):
-        label(.045,y,letter,13,weight="bold")
-        label(.088,y,title,11,weight="bold")
+    def heading(y,letter,title=None):
+        label(.045,y,letter,13.5,weight="bold")
+        if title:
+            label(.080,y,title,9.0,weight="bold",color=MUTED)
     def paired(y,h,labels,values):
         ax = fig.add_axes([.365,y,.338,h])
         n=len(labels)
@@ -117,88 +118,85 @@ def render():
         for off,col,j in [(-.17,BLUE,0),(.17,TEAL,1)]:
             ax.barh(yy+off,values[:,j]/totals[j]*100,height=.25,color=col,zorder=2)
         ax.set(xlim=(0,100),ylim=(n-.5,-.5),xticks=[0,25,50,75,100],yticks=[])
-        ax.set_xticklabels(["0","25","50","75","100%"],fontsize=6.1)
+        ax.set_xticklabels(["0","25","50","75","100%"],fontsize=6.3)
         ax.tick_params(axis="x",length=0,pad=2)
         ax.grid(axis="x",color="#DCE5E5",linewidth=.6)
         for s in ax.spines.values():s.set_visible(False)
         for i,name in enumerate(labels):
             row=y+h*(1-(i+.5)/n)
-            label(.058,row,name,7.25)
+            label(.058,row,name,7.3)
             label(.798,row,f"{values[i,0]:,}",7.3,ha="right")
             label(.951,row,f"{values[i,1]:,}",7.3,ha="right")
-        label(.798,y+h+.006,"Libraries",6.7,color=BLUE,weight="bold",ha="right")
-        label(.951,y+h+.006,"Paired cells",6.7,color=TEAL,weight="bold",ha="right")
+        label(.798,y+h+.008,"Libraries",6.8,color=BLUE,weight="bold",ha="right")
+        label(.951,y+h+.008,"Paired cells",6.8,color=TEAL,weight="bold",ha="right")
 
-    label(.045,.976,"Supplementary Figure S1",14,weight="bold")
-    label(.045,.955,"Biological materials, sampling sites and metadata coverage",11,color=MUTED)
-    heading(.920,"A","Biological materials across the release")
-    label(.058,.893,"Share of all",7,color=MUTED)
-    label(.151,.893,"■  1,520 libraries",7.2,color=BLUE)
-    label(.310,.893,"■  9,608,137 paired cells",7.2,color=TEAL)
-    paired(.797,.078,list(MATERIAL.values()),mat[["libraries","cells"]].to_numpy())
-    material_note=f"Of {tissue.sum():,} tissue libraries, {len(native):,} have one native site and {unassigned.get('mixed_sites',0)} pool multiple sites."
-    if unassigned.get("not_reported",0):
-        material_note+=f" Another {unassigned['not_reported']} have an unspecified site."
-    label(.058,.768,material_note,7.2)
-    label(.058,.752,f"Fig. 1C excludes {unassigned.sum()} tissue libraries and {(~tissue).sum()} libraries of other materials ({len(outside)} libraries, {outside.cells_retained.sum():,} cells).",7.2)
-    heading(.719,"B","Single-site coverage across the 24 species")
-    label(.058,.695,f"{len(counts)} anatomical groups  ·  {len(native):,} libraries  ·  {native.cells_retained.sum():,} paired cells",7.3,color=MUTED)
-    ax=fig.add_axes([.205,.302,.742,.374])
+    heading(.965,"A","Biological materials")
+    label(.365,.965,"■  Libraries (1,520)",7.1,color=BLUE)
+    label(.535,.965,"■  Paired cells (9,608,137)",7.1,color=TEAL)
+    paired(.848,.092,list(MATERIAL.values()),mat[["libraries","cells"]].to_numpy())
+
+    heading(.804,"B","Single-site coverage (42 groups · 24 species)")
+    ax=fig.add_axes([.205,.355,.742,.425])
     z=counts.to_numpy()
     cmap=LinearSegmentedColormap.from_list("coverage",["#ECF5F4","#A4D4D1","#429D9C","#176276","#143951"])
     img=ax.pcolormesh(np.ma.masked_where(z==0,np.log10(1+z)),cmap=cmap,vmin=0,vmax=6,edgecolors="#D6E1E1",linewidth=.22)
     ax.set(ylim=(len(z),0),xlim=(0,len(order)))
-    ax.set_yticks(np.arange(len(z))+.5,counts.index,fontsize=6.1)
+    ax.set_yticks(np.arange(len(z))+.5,counts.index,fontsize=6.2)
     ax.set_xticks(np.arange(len(order))+.5,[s.replace("_"," ")+("*" if s in missing else "") for s in order],
-                  rotation=61,ha="right",rotation_mode="anchor",fontsize=6.1,fontstyle="italic")
+                  rotation=61,ha="right",rotation_mode="anchor",fontsize=6.2,fontstyle="italic")
     ax.tick_params(length=0,pad=2)
     for s in ax.spines.values():s.set_visible(False)
-    cbax=fig.add_axes([.735,.694,.208,.006])
+    cbax=fig.add_axes([.738,.800,.208,.007])
     cb=fig.colorbar(img,cax=cbax,orientation="horizontal",ticks=[0,2,4,6])
-    cb.ax.tick_params(labelsize=5.7,length=1,pad=1); cb.outline.set_visible(False)
-    label(.727,.697,"log₁₀(1 + cells)",6.3,ha="right",color=MUTED)
-    label(.058,.211,"White squares contain no eligible cells. * All 8 M. fascicularis and 3 C. griseus libraries are cell cultures.",7.0)
-    label(.058,.198,"All 11 S. bicolor libraries represent whole-organism or developmental material.",7.0)
-    label(.045,.173,"C",13,weight="bold")
-    label(.080,.173,"Metadata coverage",10.5,weight="bold")
-    label(.517,.173,"D",13,weight="bold")
-    label(.552,.173,"Health or disease context",10.5,weight="bold")
-    def rule(left, right, y):
-        fig.add_artist(plt.Line2D([left,right],[y,y],transform=fig.transFigure,
-                                  color="#C5D3D5",linewidth=.5))
-    label(.054,.152,"Attribute",7,color=MUTED,weight="bold")
-    label(.379,.152,"Libraries",7,color=BLUE,weight="bold",ha="right")
-    label(.476,.152,"Paired cells",7,color=TEAL,weight="bold",ha="right")
-    rule(.054,.476,.145)
-    for i,(field,name) in enumerate(FIELDS.items()):
-        row=.135-.0122*i
-        mask=masks[field]
-        label(.054,row,name,7.1)
-        label(.379,row,f"{mask.sum():,}",7.1,ha="right")
-        label(.476,row,f"{d.loc[mask,'cells_retained'].sum():,}",7.1,ha="right")
-    label(.525,.152,"Context group",7,color=MUTED,weight="bold")
-    label(.833,.152,"All libraries",7,color=BLUE,weight="bold",ha="right")
-    label(.951,.152,"All 3 criteria",7,color=TEAL,weight="bold",ha="right")
-    rule(.525,.951,.145)
+    cb.ax.tick_params(labelsize=5.8,length=1,pad=1); cb.outline.set_visible(False)
+    label(.730,.803,"log₁₀(1 + cells)",6.4,ha="right",color=MUTED)
+
+    # Panel C: Metadata coverage as clean horizontal bar chart
+    label(.045,.242,"C",13.5,weight="bold")
+    label(.080,.242,"Metadata coverage",9.0,weight="bold",color=MUTED)
+    label(.522,.242,"D",13.5,weight="bold")
+    label(.557,.242,"Health or study context",9.0,weight="bold",color=MUTED)
+
+    ax_c = fig.add_axes([.265,.052,.135,.162])
+    f_items = list(FIELDS.items())
+    yc = np.arange(len(f_items))
+    c_libs = [int(masks[f].sum()) for f, _ in f_items]
+    c_cells = [int(d.loc[masks[f], "cells_retained"].sum()) for f, _ in f_items]
+    ax_c.barh(yc, [100 * v / len(d) for v in c_libs], height=.56, color=BLUE, alpha=.88, zorder=2)
+    ax_c.set(xlim=(0,100), ylim=(len(f_items)-.5,-.5), xticks=[0,50,100], yticks=[])
+    ax_c.set_xticklabels(["0","50","100%"], fontsize=5.8)
+    ax_c.tick_params(axis="x", length=0, pad=2)
+    ax_c.grid(axis="x", color="#DCE5E5", lw=.5)
+    for s in ax_c.spines.values(): s.set_visible(False)
+    label(.458,.220,"Libraries",6.6,color=BLUE,weight="bold",ha="right")
+    for i,((_,name), nl) in enumerate(zip(f_items, c_libs)):
+        row = .052 + .162 * (1 - (i + .5) / len(f_items))
+        label(.052, row, name, 6.9)
+        label(.458, row, f"{nl:,}", 6.9, ha="right")
+
+    # Panel D: Health or study context as clean paired horizontal bars
+    ax_d = fig.add_axes([.715,.072,.130,.142])
+    yd = np.arange(len(grouped))
+    ax_d.barh(yd-.17, grouped.all_libraries, height=.28, color=BLUE, alpha=.9, zorder=2)
+    ax_d.barh(yd+.17, grouped.three_criteria_libraries, height=.28, color=TEAL, alpha=.9, zorder=2)
+    ax_d.set(xlim=(0, grouped.all_libraries.max()*1.05), ylim=(len(grouped)-.5,-.5), xticks=[0,300,600], yticks=[])
+    ax_d.set_xticklabels(["0","300","600"], fontsize=5.8)
+    ax_d.tick_params(axis="x", length=0, pad=2)
+    ax_d.grid(axis="x", color="#DCE5E5", lw=.5)
+    for s in ax_d.spines.values(): s.set_visible(False)
+    label(.898,.220,"All",6.6,color=BLUE,weight="bold",ha="right")
+    label(.954,.220,"All 3",6.6,color=TEAL,weight="bold",ha="right")
     for i,r in enumerate(grouped.itertuples(index=False)):
-        row=.135-.0122*i
-        label(.525,row,r.health_context_group,7.1)
-        for value, color, offset in ((r.all_libraries, BLUE, .0018),
-                                     (r.three_criteria_libraries, TEAL, -.0018)):
-            width = .066 * value / grouped.all_libraries.max()
-            fig.add_artist(plt.Rectangle((.707, row + offset - .0012), width, .0024,
-                                         transform=fig.transFigure, color=color, linewidth=0))
-        label(.833,row,f"{r.all_libraries:,}",7.1,ha="right")
-        label(.951,row,f"{r.three_criteria_libraries:,}",7.1,ha="right")
-    rule(.525,.951,.0655)
-    label(.525,.055,"Total libraries",7.2,weight="bold")
-    label(.833,.055,f"{len(d):,}",7.2,ha="right",weight="bold")
-    label(.951,.055,f"{complete.sum():,}",7.2,ha="right",weight="bold")
+        row = .072 + .142 * (1 - (i + .5) / len(grouped))
+        label(.530, row, r.health_context_group, 6.9)
+        label(.898, row, f"{r.all_libraries:,}", 6.9, ha="right")
+        label(.954, row, f"{r.three_criteria_libraries:,}", 6.9, ha="right")
+    label(.530,.046,"Total libraries",7.0,weight="bold")
+    label(.898,.046,f"{len(d):,}",7.0,ha="right",weight="bold")
+    label(.954,.046,f"{complete.sum():,}",7.0,ha="right",weight="bold")
     source_context = (complete & masks["health_reported"]).sum()
     project_context = (complete & d.health_context_evidence.eq("Project-assigned")).sum()
     assert source_context + project_context == complete.sum()
-    label(.054,.030,"D requires a verified library-level GSM, one native sampling site and an assigned context.",7.0,color=MUTED)
-    label(.054,.016,f"Of the {complete.sum():,} qualifying libraries ({d.loc[complete,'cells_retained'].sum():,} cells), {source_context:,} have source-supported context and {project_context:,} have project-assigned context.",7.0,color=MUTED)
     for ext in ("pdf","svg","png"):
         fig.savefig(output/("SupplementaryFigure1_tissue_scope."+ext),dpi=300)
     plt.close(fig)

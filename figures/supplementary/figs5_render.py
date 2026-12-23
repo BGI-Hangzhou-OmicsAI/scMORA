@@ -35,9 +35,10 @@ def label(fig,x,y,s,size=7,**kw):
 def axes(fig,x,y,w,h):
     return fig.add_axes([x/W,1-(y+h)/H,w/W,h/H])
 
-def title(fig,y,letter,s,x=20):
-    label(fig,x,y,letter,13,weight="bold")
-    label(fig,x+16,y,s,9.3,weight="bold")
+def title(fig,y,letter,s=None,x=20):
+    label(fig,x,y,letter,13.5,weight="bold")
+    if s:
+        label(fig,x+16,y,s,8.6,weight="bold",color=GRAY)
 
 def blend(color,strength):
     return 1-(1-np.asarray(to_rgb(color)))*strength
@@ -178,12 +179,11 @@ def locus(fig):
         frame=scan[scan.accession==sid].drop_duplicates("peak")
         assert len(frame)==[58,80][i]
         axis.vlines((frame.start+frame.end)/2e6,i+1.83,i+2.17,color=("#55565C","#897282")[i],lw=.65)
-    label(fig,25,670,"rn7 chr1 (Mb) · transcript span and ±100 kb flanks",6.7,color=GRAY)
-    label(fig,312,670,"Nonpromoter peaks: Rat 1, 58 · Rat 2, 80",6.7,color=GRAY)
-    label(fig,25,684,"Rat 1 discovery: 7 eligible peak–class tests · minimum BH q = 0.379 · no peak advanced to Rat 2 confirmation.",6.5,color=GRAY)
+    label(fig,25,670,"rn7 chr1 (Mb)",6.7,color=GRAY)
+    label(fig,312,670,"Nonpromoter peaks: Rat 1 (58) · Rat 2 (80)",6.7,color=GRAY)
 
-    label(fig,23,706,"Class signal  ·  mean log1p per 10,000",7.5,weight="bold")
-    mat=axes(fig,67,721,183,87);mat.set(xlim=(-.5,3.5),ylim=(5.9,-1.2));mat.axis("off")
+    label(fig,23,698,"Class signal  ·  mean log1p per 10,000",7.5,weight="bold")
+    mat=axes(fig,67,713,183,87);mat.set(xlim=(-.5,3.5),ylim=(5.9,-1.2));mat.axis("off")
     for j,key in enumerate(["RNA","TSS 1","TSS 2","Union"]):
         mat.text(j,-.72,key,ha="center",va="center",fontsize=6.8,weight="bold")
     for i,sid in enumerate(lib):
@@ -197,11 +197,10 @@ def locus(fig):
                 ratio=value/vals[region].max()
                 mat.add_patch(Rectangle((j-.47,y-.45),.94,.90,color=blend(COL[k],.09+.31*ratio),lw=0))
                 mat.text(j,y,f"{value:.3f}",ha="center",va="center",fontsize=6.7,weight="bold" if ratio==1 else "normal")
-    label(fig,25,819,"Intensity is scaled to the maximum in each library and column.",6.1,color=GRAY)
 
-    label(fig,294,706,"Native peaks relative to each TSS",7.5,weight="bold")
+    label(fig,294,698,"Native peaks relative to each TSS",7.5,weight="bold")
     for i,r in enumerate(tx.itertuples()):
-        ax=axes(fig,309+136*i,741,116,42);ax.set(xlim=(-2000,2000),ylim=(1.4,-.5))
+        ax=axes(fig,309+136*i,733,116,42);ax.set(xlim=(-2000,2000),ylim=(1.4,-.5))
         ax.set_title(f"TSS {i+1} · {r.transcript}\n{r.tss:,} bp",fontsize=6.8,pad=3)
         for k,sid in enumerate(lib):
             interval=peaks.at[(r.transcript,sid),"peaks"].split(":")[1]
@@ -214,8 +213,7 @@ def locus(fig):
         ax.axvline(0,ls=":",color=INK,lw=.7)
         ax.set(xticks=[-2000,0,2000],xticklabels=["−2","0","+2"],yticks=[0,1],yticklabels=["Rat 1","Rat 2"] if i==0 else ["",""])
         ax.tick_params(length=0);ax.spines[:].set_visible(False)
-    label(fig,435,804,"Position relative to TSS (kb)",6.4,ha="center",color=GRAY)
-    label(fig,435,819,"Downstream window: no overlap between the two native peaks.",6.1,ha="center",color=GRAY)
+    label(fig,435,796,"Position relative to TSS (kb)",6.5,ha="center",color=GRAY)
 
 def render():
     style={"font.family":"Arial","font.size":7,"axes.labelsize":7,"xtick.labelsize":6.4,
@@ -223,9 +221,7 @@ def render():
            "axes.linewidth":.55,"axes.edgecolor":GRAY,"text.color":INK,"axes.labelcolor":INK,
            "pdf.fonttype":42,"svg.fonttype":"none","savefig.facecolor":"white"}
     with plt.rc_context(style):
-        fig=plt.figure(figsize=(W/72,H/72))
-        label(fig,20,21,"Supplementary Figure S5",14,weight="bold")
-        label(fig,20,40,"Robustness of glial preferences and native-peak evidence across species",10)
+        fig=plt.figure(figsize=(W/72,H/72),facecolor="white")
         robustness(fig);stability(fig)
         prefs=preferences()
         target=DEST/"supporting_info";target.mkdir(parents=True,exist_ok=True)

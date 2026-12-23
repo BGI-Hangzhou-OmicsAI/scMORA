@@ -75,15 +75,9 @@ def plot(summary, data, destination):
                          "axes.labelcolor": GRAY, "xtick.color": GRAY,
                          "pdf.fonttype": 42, "svg.fonttype": "none"})
     fig, axes = plt.subplots(4, 2, figsize=(210 / 25.4, 297 / 25.4))
-    fig.subplots_adjust(left=.179, right=.951, bottom=.118, top=.844, hspace=.60, wspace=.28)
-    fig.text(.045, .969, "Supplementary Figure S6", weight="bold", fontsize=15)
-    fig.text(.045, .944, "ATAC projection with 40% reference overlap and per-target averaging",
-             fontsize=11, color=GRAY)
-    fig.text(.045, .912, "Human  ·  909 libraries on hg38 cPeaks", color=COLOR["Human"], weight="bold")
-    fig.text(.485, .912, "Mouse  ·  412 libraries on mm10 ENCODE4 cCREs",
-             color=COLOR["Mouse"], weight="bold")
-    fig.text(.045, .890, "One measurement per library. Points show medians, thick lines show the interquartile range,")
-    fig.text(.045, .875, "and thin lines span the minimum and maximum.")
+    fig.subplots_adjust(left=.180, right=.955, bottom=.062, top=.918, hspace=.48, wspace=.26)
+    fig.text(.045, .962, "■  Human · hg38 cPeaks (909 libraries)", color=COLOR["Human"], weight="bold", fontsize=8.4)
+    fig.text(.495, .962, "■  Mouse · mm10 ENCODE4 cCREs (412 libraries)", color=COLOR["Mouse"], weight="bold", fontsize=8.4)
     fields = METRICS + [("loss", "Peaks lost during liftOver", "Peaks entering that liftOver step (%)")]
     summary = summary.set_index(["species", "coordinate_history", "metric"])
     for i, (ax, (key, title, unit)) in enumerate(zip(axes.flat, fields)):
@@ -126,12 +120,6 @@ def plot(summary, data, destination):
             ax.set_xlim(left=0)
         if key in ["reference_structural_coverage", "projected_nonzero_column_fraction"]:
             ax.set_xlim(0, 105 * data.reference_structural_coverage.max())
-    fig.text(.045, .071, "Direct denotes projection in the target assembly without a recorded upstream liftOver.", fontsize=8)
-    fig.text(.045, .054, "Panel H uses pre-conversion peak counts for the indicated step. Direct libraries have no such step.", fontsize=8)
-    fig.text(.045, .037, "The projection-stage liftOver libraries came from one human study and two mouse studies.", fontsize=8)
-    example = data.set_index("library_accession").loc["SCMORA-L001232"]
-    fig.text(.045, .016, f"SCMORA-L001232 mapped {example.source_peak_mapped_fraction:.1%} of its native peaks, "
-             f"which carried {example.source_count_mapped_fraction:.1%} of its native counts.", fontsize=8)
     destination.mkdir(parents=True, exist_ok=True)
     for suffix in ["pdf", "svg", "png"]:
         fig.savefig(destination / f"{NAME}.{suffix}", dpi=300,

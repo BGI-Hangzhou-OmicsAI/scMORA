@@ -121,18 +121,15 @@ def full_figure():
 def supplement():
     plt.rcParams.update({"font.family":"DejaVu Sans","font.size":8,"pdf.fonttype":42,"svg.fonttype":"none"})
     fig=plt.figure(figsize=(210/25.4,297/25.4))
-    fig.text(.04,.969,"Supplementary Figure S4",fontsize=14,weight="bold",color=INK)
-    fig.text(.04,.945,"Within-library marker effects before and after annotation-overlap exclusion",fontsize=10.5)
-    fig.text(.04,.921,"Point and line: library median and IQR. Counts beside each row refer to the excluded-overlap analysis.",fontsize=8)
-    fig.legend(handles=[Line2D([0],[0],color="#92A1AA",marker="o",mfc="white",label="All eligible observations"),
+    fig.legend(handles=[Line2D([0],[0],color="#92A1AA",marker="o",mfc="white",label="All eligible libraries"),
                         Line2D([0],[0],color=TEAL,marker="o",label="Overlap excluded (blue: RNA; green: ATAC)")],
-               bbox_to_anchor=(.035,.909),loc="upper left",ncol=2,frameon=False,fontsize=7.5)
+               bbox_to_anchor=(.045,.975),loc="upper left",ncol=2,frameon=False,fontsize=7.8)
     for i,(mod,c) in enumerate([("rna",BLUE),("atac",TEAL)]):
         for j,comp in enumerate(["mean","max"]):
-            left=.16+.486*j
-            bottom=.565-.343*i
-            ax=fig.add_axes([left,bottom,.204,.270])
-            counts=fig.add_axes([left+.210,bottom,.093,.270])
+            left=.155+.485*j
+            bottom=.535-.445*i
+            ax=fig.add_axes([left,bottom,.212,.365])
+            counts=fig.add_axes([left+.218,bottom,.095,.365])
             for pos in range(0,16,2):
                 for a in [ax,counts]:
                     a.axhspan(pos-.5,pos+.5,color="#F0F4F5",zorder=-2)
@@ -142,32 +139,29 @@ def supplement():
                 for row,gene in enumerate(GENES):
                     r=sub.loc[gene]
                     if r.libraries:
-                        ax.plot([r.q25,r.q75],[row+dy]*2,color=col,lw=1.15)
-                        ax.plot(r["median"],row+dy,"o",mec=col,mfc=fill,ms=3.7,mew=.7)
+                        ax.plot([r.q25,r.q75],[row+dy]*2,color=col,lw=1.2)
+                        ax.plot(r["median"],row+dy,"o",mec=col,mfc=fill,ms=4.0,mew=.7)
                     if key=="excluded_overlap":
-                        counts.text(.47,row,f"{r.positive_libraries}/{r.libraries}" if r.libraries else "NA",va="center",ha="right",fontsize=6.9)
-                        counts.text(.99,row,str(r.studies),va="center",ha="right",fontsize=6.9)
+                        counts.text(.47,row,f"{r.positive_libraries}/{r.libraries}" if r.libraries else "NA",va="center",ha="right",fontsize=7.1)
+                        counts.text(.99,row,str(r.studies),va="center",ha="right",fontsize=7.1)
             for a in [ax,counts]:
                 a.set_ylim(15.5,-.5)
                 for side in ["left","right","top"]: a.spines[side].set_visible(False)
-            ax.set_yticks(range(16),GENES if j==0 else [""]*16,fontsize=7.2)
+            ax.set_yticks(range(16),GENES if j==0 else [""]*16,fontsize=7.5)
             ax.tick_params(axis="y",length=0,pad=3)
-            ax.tick_params(axis="x",labelsize=7,length=2)
+            ax.tick_params(axis="x",labelsize=7.2,length=2)
             limits,ticks=((-0.12,3.0),[0,1,2,3]) if i==0 else ((-.045,.60),[0,.2,.4,.6])
             ax.set_xlim(*limits);ax.set_xticks(ticks)
-            ax.set_xlabel("Within-library difference",fontsize=7.2)
+            ax.set_xlabel("Within-library difference",fontsize=7.5)
             counts.axis("off")
-            counts.text(.47,1.008,"+ / N",fontsize=7,transform=counts.transAxes,ha="right")
-            counts.text(.99,1.008,"GSE",fontsize=7,transform=counts.transAxes,ha="right")
+            counts.text(.47,1.012,"+ / N",fontsize=7.1,transform=counts.transAxes,ha="right",weight="bold",color=GRAY)
+            counts.text(.99,1.012,"GSE",fontsize=7.1,transform=counts.transAxes,ha="right",weight="bold",color=GRAY)
             name="RNA" if i==0 else "Promoter ATAC"
-            title="other-class mean" if j==0 else "highest other class"
-            fig.text(left-.11,bottom+.287,chr(ord("A")+i*2+j)+"   "+name+" · target minus "+title,fontsize=9,weight="bold",color=INK)
-    fig.text(.04,.164,"CD79A promoter accessibility after overlap exclusion",fontsize=9,weight="bold")
-    fig.text(.04,.143,"Separate class medians: B cells 0.362 (22 libraries), T cells 0.436 (274 libraries).",fontsize=8)
-    fig.text(.04,.124,"Within the 14 libraries containing both classes, 12 had higher B-cell signal (median B − T, +0.163).",fontsize=8)
-    fig.text(.04,.092,"Species represented in the paired analysis",fontsize=9,weight="bold")
-    fig.text(.04,.072,"47 of 49 libraries from rat, rhesus macaque, cat and cow contributed paired estimates before exclusion.",fontsize=8)
-    fig.text(.04,.053,"After exclusion, three rhesus macaque libraries contributed paired estimates outside human and mouse.",fontsize=8)
+            title="vs. mean" if j==0 else "vs. max"
+            fig.text(left-.11,bottom+.385,chr(ord("A")+i*2+j),fontsize=13.5,weight="bold",color=INK)
+            fig.text(left-.075,bottom+.386,f"{name} ({title})",fontsize=8.8,weight="bold",color=GRAY)
+    FIGS4.mkdir(parents=True,exist_ok=True)
+    LATEX.mkdir(parents=True,exist_ok=True)
     for ext in ["pdf","svg","png"]:
         fig.savefig(FIGS4/f"Figure_S4_marker_overlap_sensitivity.{ext}",dpi=300)
     plt.close(fig)
