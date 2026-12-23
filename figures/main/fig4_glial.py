@@ -259,8 +259,8 @@ def funnel():
     panel(19,411,"D","Fates of the frozen reference genes")
     split=read("five_species_outcome_counts",INPUT_SUPPORT).set_index("category").total
     scale=.37
-    text(20,431,"268 reference",7.2,bold=True)
-    text(79,445,"166 assessable",6.8,bold=True)
+    text(20,436,"268 reference",7.0,bold=True)
+    text(79,436,"166 assessable",7.0,bold=True)
     src=452;mid=452;dest=445
     rect(21,src,3,len(ref)*scale,"#657580")
     ribbon(24,src,83,mid,len(tested)*scale,"#BFCCD0")
@@ -276,7 +276,7 @@ def funnel():
         ribbon(86,mid+offset,144,dest,h,c)
         rect(144,dest,3,h,c)
         if key=="strict":
-            text(151,437,f"{n} strict core",7.1,bold=True)
+            text(151,436,f"{n} strict core",7.0,bold=True)
             origin=dest;target=dest
             for t,size,col in zip(SHORT,class_sizes,COLORS):
                 hh=size*scale

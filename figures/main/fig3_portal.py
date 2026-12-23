@@ -77,12 +77,10 @@ def main():
         iw, ih = img.width * ratio, img.height * ratio
         c.drawImage(ImageReader(img), x + (w - iw) / 2, H - y - (h + ih) / 2, iw, ih, preserveAspectRatio=True, mask="auto")
 
-    def heading(y, letter, title, subtitle=None):
+    def heading(y, letter, title=None, subtitle=None):
         txt(17, y, letter, 15, "B")
-        txt(37, y + 1, title, 10.8, "B")
         if subtitle:
-            txt(577, y + 2, subtitle, 8.2, "R", MUTED, "r")
-        rule(18, y + 8, 577, color="#80A8A7", width=.7)
+            txt(577, y + 1, subtitle, 8.0, "R", MUTED, "r")
 
     def colorbar(x, y, w, h, start="#E9F5F3", end=TEAL, n=40):
         import colorsys
@@ -102,7 +100,7 @@ def main():
         c.circle(x, H-y, radius, stroke=1, fill=0)
 
     # A. linked embeddings
-    heading(19, "A", "Linked embeddings and cell-class composition", "Mouse atria  /  SCMORA-L001399  /  8,966 paired cells")
+    heading(22, "A", None, "Mouse atria · SCMORA-L001399 (8,966 cells)")
     for j, (left, name) in enumerate(zip([40, 352, 664], ["RNA", "ATAC", "Joint WNN"])):
         center = 74 + j * 116
         txt(center, 43, name, 8.8, "B", INK, "c")
@@ -132,16 +130,15 @@ def main():
     txt(576, 176, "4,315", 8.9, "B", TEAL, "r")
 
     # B. expression, marker table and legends
-    heading(204, "B", "Pomc expression in the mouse pituitary", "SCMORA-L001214  /  16,270 paired cells")
-    txt(19, 228, "Joint WNN", 8.8, "B")
+    heading(206, "B", None, "Mouse pituitary · SCMORA-L001214 (16,270 cells)")
+    txt(19, 228, "Joint WNN", 8.6, "B")
     plot("06_analysis_gene_expr", (238, 237, 630, 589), 22, 232, 170, 150)
     colorbar(32, 389, 96, 6)
     txt(28, 394.5, "0", 7.8, align="r")
     txt(132, 394.5, "8.4", 7.8, align="l")
-    txt(20, 410, "Pomc RNA (log1p CP10k)", 8.2, color=MUTED)
+    txt(20, 410, "Pomc RNA (log1p CP10k)", 8.0, color=MUTED)
     rule(201, 223, 201, 404)
-    txt(216, 228, "Expression by cell type", 8.8, "B")
-    txt(577, 228, "Vertical lines indicate medians", 8.0, color=MUTED, align="r")
+    txt(216, 228, "Pomc expression by cell type", 8.6, "B")
     plot("07_analysis_gene_dist", (171, 136, 472, 249), 305, 234, 186, 70)
     plot("07_analysis_gene_dist", (790, 155, 821, 263), 528, 234, 20, 70)
     for j, label in enumerate(["Endocrine", "Neuron", "Myeloid", "Mesenchymal"]):
@@ -150,13 +147,13 @@ def main():
         txt(306+j*48, 312, label, 7.7, color=MUTED, align="c")
     txt(539, 312, "Mean RNA", 7.7, color=MUTED, align="c")
     # dot-size legend required for the portal glyphs
-    txt(451, 320, "% cells detected", 7.6, "B", MUTED)
+    txt(451, 320, "% detected", 7.5, "B", MUTED)
     for x, r, lab in [(458, 2.7, "25%"), (490, 4.1, "50%"), (530, 5.7, "100%")]:
         bubble(x, 330, r, "#2E9E98")
         txt(x, 342, lab, 7.0, color=MUTED, align="c")
 
-    txt(216, 348, "Source-cluster markers and queried feature", 8.4, "B")
-    txt(577, 348, "Cluster 4: Endocrine", 7.7, color=MUTED, align="r")
+    txt(216, 349, "Cluster markers", 8.4, "B")
+    txt(577, 349, "Cluster 4: Endocrine", 7.5, color=MUTED, align="r")
     fill_rect(215, 354, 362, 12, PALE)
     cols = [220, 298, 370, 438, 500, 574]
     for x, v in zip(cols, ["Gene", "Cluster", "Mean log1p", "Detected", "Approx. log2FC", "q-value"]):
@@ -177,40 +174,37 @@ def main():
         rule(215, y+2.8, 577)
 
     # C. locus and paired scatter
-    heading(423, "C", "Pomc accessibility and peak-to-gene links", "mm10 ENCODE4 cCREs")
-    txt(18, 444, "Chromosome 12", 8.8, "B")
-    txt(354, 444, "Accessibility scale  0–58.4 CPM", 7.8, color=MUTED, align="r")
-    txt(376, 444, "Same-cell RNA and ATAC", 8.8, "B")
-    txt(577, 444, "EM10E1328349", 8.0, "B", TEAL, "r")
+    heading(426, "C", None, "Pomc locus · mm10 ENCODE4 cCREs")
+    txt(18, 446, "Chromosome 12", 8.6, "B")
+    txt(354, 446, "0–58.4 CPM", 7.6, color=MUTED, align="r")
+    txt(376, 446, "Same-cell RNA vs. ATAC", 8.6, "B")
+    txt(577, 446, "EM10E1328349", 7.9, "B", TEAL, "r")
     rule(365, 438, 365, 610)
     plot("09_analysis_locus_tracks", (180, 166, 960, 441), 18, 455, 335, 132)
     # Add vector labels and link sign legend over the plot margin.
-    txt(20, 594, "+ρ", 7.9, "B", TEAL)
-    txt(46, 594, "positive link", 7.6, color=MUTED)
-    rule(111, 591, 129, color=TEAL, width=1.3)
-    txt(143, 594, "−ρ", 7.9, "B", NEGATIVE)
-    txt(169, 594, "negative link", 7.6, color=MUTED)
-    rule(241, 591, 259, color=NEGATIVE, width=1.3)
-    txt(18, 610, "3 mapped cCREs", 7.8, "B", TEAL)
-    txt(103, 610, "3 tested links across 16,270 cells", 7.6, color=MUTED)
+    txt(20, 598, "+ρ", 7.9, "B", TEAL)
+    txt(42, 598, "positive", 7.6, color=MUTED)
+    rule(84, 595, 102, color=TEAL, width=1.3)
+    txt(118, 598, "−ρ", 7.9, "B", NEGATIVE)
+    txt(140, 598, "negative", 7.6, color=MUTED)
+    rule(184, 595, 202, color=NEGATIVE, width=1.3)
+    txt(222, 598, "3 mapped cCREs", 7.6, "B", TEAL)
     plot("10_analysis_paired_scatter", (78, 268, 479, 468), 374, 455, 202, 132)
     # Compact vector axis labels make the paired scatter interpretable after
     # the high-resolution crop is placed on the page.
     txt(475, 586, "EM10E1328349 ATAC", 7.1, "R", MUTED, "c")
     c.saveState()
     c.setFillColor(HexColor(MUTED))
-    c.setFont("R", 7.1)
+    c.setFont(FONT_MAP.get("R", "R"), 7.1)
     c.translate(368, H - 521)
     c.rotate(90)
     c.drawCentredString(0, 0, "Pomc RNA")
     c.restoreState()
-    txt(376, 603, "Spearman ρ = 0.170", 8.2, "B", TEAL)
-    txt(577, 603, "Pearson r = 0.207", 8.0, "R", INK, "r")
-    txt(376, 618, "3,254 cells plotted", 7.7, color=MUTED)
-    txt(577, 618, "16,270 tested", 7.7, color=MUTED, align="r")
+    txt(376, 603, "Spearman ρ = 0.170", 8.1, "B", TEAL)
+    txt(577, 603, "Pearson r = 0.207", 7.9, "R", INK, "r")
 
     # D. fully vector compare and download cards
-    heading(628, "D", "Cross-library comparison and release downloads", "Pomc  /  pituitary and atria")
+    heading(630, "D", None, "Pomc · pituitary vs. atria")
     txt(18, 650, "Pomc across libraries", 8.8, "B")
     txt(286, 650, "Mean log1p CP10k", 7.8, color=MUTED, align="r")
     txt(18, 664, "Cell type", 7.5, "B", MUTED)
@@ -269,14 +263,9 @@ def main():
             txt(x+7, 701+i*11, v, 7.3)
         fill_rect(x+7, 730, 114, 16, col)
         txt(x+64, 741, "Download", 7.5, "B", "#FFFFFF", "c")
-    txt(316, 767, "Human and mouse ATAC projections in NPZ files", 8.3, "B", TEAL)
-    txt(316, 779, "Each source peak must overlap ≥40% of the reference interval length.", 7.7)
-    txt(316, 790, "Per-target arithmetic mean across mapped source peaks, including zeros.", 7.7)
-    txt(316, 802, "Mouse projected/native signal ratio", 7.5, "B")
-    txt(577, 802, "Median 1.956    Maximum 11.902", 7.5, "B", TEAL, "r")
-    rule(316, 808, 577)
-    txt(316, 818, "Human  /  hg38 cPeaks  ·  909 libraries  ·  1,657,194 columns", 7.25, "B", MUTED)
-    txt(316, 829, "Mouse  /  mm10 ENCODE4 cCREs  ·  412 libraries  ·  926,843 columns", 7.25, "B", MUTED)
+    txt(316, 772, "ATAC projections in NPZ: ≥40% ref. overlap, mean (incl. zeros)", 7.5, "B", TEAL)
+    txt(316, 786, "Human hg38 cPeaks (909 libs) · Mouse mm10 cCREs (412 libs)", 7.3, color=MUTED)
+    txt(316, 800, "Mouse projected/native ratio: median 1.956 (max 11.902)", 7.3, color=MUTED)
 
     c.showPage()
     c.save()
