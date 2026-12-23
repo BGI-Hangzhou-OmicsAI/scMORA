@@ -95,7 +95,7 @@ for r in species:
 panel_path = out / "scMORA_Figure1B.svg"
 panel_path.write_bytes(ET.tostring(panel_b, encoding="utf-8", xml_declaration=True))
 svg=ET.Element(tag("svg"),nsmap={None:ns},attrib={"width":f"{W}pt","height":"630pt","viewBox":f"0 0 {W} 630","font-family":"Arial","fill":"#172A34"})
-ink,muted,blue,teal,gray="#172A34","#52656C","#436B91","#087F74","#A7BEBD"
+ink,muted,blue,teal,gray="#172A34","#374151","#436B91","#087F74","#A7BEBD"
 # Panel A retains the original four-stage vector drawing and its real UMAP points.
 tx(svg,22,28,"A",14,bold=True)
 a=add(svg,"g",id="panelA",transform="translate(10.15 -7) scale(.655)")

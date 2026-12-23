@@ -16,7 +16,7 @@ OLD = Path(os.environ.get("SCMORA_BENCHMARK_ROOT", str(RELEASE_ROOT / "analysis"
 FIGDIR = Path(os.environ.get("SCMORA_FIGURE_OUT", str(RELEASE_ROOT / "figures" / "main" / "output"))).resolve()
 FIGDIR.mkdir(parents=True, exist_ok=True)
 W,H=np.array([210,297])*72/25.4
-INK='#172E3B'; GRAY='#526571'; GRID='#D4DADD'; TEAL='#15806F'; PURPLE='#584766'; ORANGE='#BB6C23'; BLUE='#326CB0'; MT='#9D667A'; NUC='#284B58'
+INK='#172E3B'; GRAY='#374151'; GRID='#D4DADD'; TEAL='#15806F'; PURPLE='#584766'; ORANGE='#A35B18'; BLUE='#326CB0'; MT='#9D667A'; NUC='#284B58'
 COND_COL={'Within-library':'#6C8DA3','Leaky random':'#A98F5B','Source-grouped':'#15806F'}
 CLASSES=['B cell','T cell','Myeloid cell']; CLASS_COL=['#326CB0','#15806F','#BB6C23']
 

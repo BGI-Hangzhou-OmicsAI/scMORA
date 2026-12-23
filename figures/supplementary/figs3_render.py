@@ -71,15 +71,15 @@ def s2():
     def flow_box(x,y,w,h,top,mid,bot,edge="#C5D4D7",fill="#F6F9FA",num_col=INK):
         ax_flow.add_patch(FancyBboxPatch((x,y),w,h,boxstyle="round,pad=0.18,rounding_size=0.45",
                                          facecolor=fill,edgecolor=edge,linewidth=.75))
-        ax_flow.text(x+w/2,y+h*0.72,top,ha="center",va="center",size=5.6,color=MUTED,weight="bold")
+        ax_flow.text(x+w/2,y+h*0.72,top,ha="center",va="center",size=5.6,color="#333333",weight="bold")
         ax_flow.text(x+w/2,y+h*0.42,mid,ha="center",va="center",size=7.0,color=num_col,weight="bold")
-        ax_flow.text(x+w/2,y+h*0.14,bot,ha="center",va="center",size=5.2,color=MUTED)
+        ax_flow.text(x+w/2,y+h*0.14,bot,ha="center",va="center",size=5.2,color="#333333")
 
     def flow_arrow(x1,x2,y,lbl=None):
         ax_flow.annotate("",xy=(x2,y),xytext=(x1,y),
                          arrowprops=dict(arrowstyle="-|>,head_width=0.22,head_length=0.35",color="#7E97A0",lw=.8))
         if lbl:
-            ax_flow.text((x1+x2)/2,y+0.55,lbl,ha="center",va="bottom",size=4.9,color=MUTED)
+            ax_flow.text((x1+x2)/2,y+0.55,lbl,ha="center",va="bottom",size=4.9,color="#374151")
 
     # Row 1 (y=5.6..9.3): Source-object processing track
     ax_flow.text(0.2,9.55,"Track 1 · Pre-deduplication source-object processing (1,456 objects → 1,520 canonical libraries)",
@@ -90,7 +90,7 @@ def s2():
     flow_arrow(46.3,50.8,7.35,"−232 small")
     flow_box(51.1,5.75,24.5,3.25,"1,524 → 1,521 → 1,520 libs","9,608,137 retained","−40,802 (<50) −390 empty −7,359 dup",edge="#9AC4C1",fill="#F1F8F7",num_col=TEAL)
     ax_flow.text(77.2,7.35,"vs.\nTrack 2",ha="center",va="center",size=5.0,color=MUTED,weight="bold")
-    flow_box(78.9,5.75,20.7,3.25,"Non-canonical excluded","−84,868 input","−7,981 QC-passed",edge="#D3DCE0",fill="#F8FAFB",num_col=MUTED)
+    flow_box(78.9,5.75,20.7,3.25,"Non-canonical excluded","−84,868 input","−7,981 QC-passed",edge="#D3DCE0",fill="#F8FAFB",num_col="#333333")
 
     # Row 2 (y=0.4..4.1): Canonical 1,520-library population & release files
     ax_flow.text(0.2,4.35,"Track 2 · Canonical 1,520-library release populations & distributed files",

@@ -139,7 +139,7 @@ def preference_panel(fig,table,mod,letter,top):
             else:c,txt="#E6E8E9","—"
             ax.add_patch(Rectangle((x-.485,y-.46),.97,.92,color=c,lw=0))
             ax.text(x,y,txt,ha="center",va="center",fontsize=6.4,
-                    color="white" if np.dot(to_rgb(c),[.21,.72,.07])<.49 else INK)
+                    color="white" if (finite and float(row.margin)>=0.70) else INK)
     for y,g in enumerate(GENES):
         ax.text(-.65,y,g,ha="right",va="center",fontsize=7.1,style="italic",clip_on=False)
 
