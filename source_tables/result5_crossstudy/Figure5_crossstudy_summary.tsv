@@ -1,0 +1,4 @@
+condition	per_gene_median	per_cell_median
+within_library	0.4256764364922162	
+leaky_random	0.3305043012803695	0.5641692020934779
+source_grouped	0.1381554936642721	0.4891119930385578

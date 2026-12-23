@@ -1,0 +1,214 @@
+{
+  "seed": 20261007,
+  "cohort": "Homo_sapiens sampled_anatomy=Blood; 10x Genomics Multiome ATAC + Gene Expression; cells_retained >= 500",
+  "common_gene_count": 22395,
+  "selected_roles": {
+    "train": 6,
+    "validation": 2,
+    "test": 5
+  },
+  "conditions": {
+    "source_grouped": {
+      "condition": "source_grouped",
+      "n_train": 1200,
+      "n_validation": 400,
+      "n_test": 1000,
+      "n_atac_features": 10000,
+      "n_rna_targets": 1000,
+      "alpha": 1.0,
+      "validation_grid": [
+        {
+          "alpha": 1.0,
+          "validation_mse": 0.9897516282040907
+        },
+        {
+          "alpha": 10.0,
+          "validation_mse": 0.9897635542260894
+        },
+        {
+          "alpha": 100.0,
+          "validation_mse": 0.9898822130188394
+        },
+        {
+          "alpha": 1000.0,
+          "validation_mse": 0.9910097402192037
+        }
+      ],
+      "test_mse": 0.9995045144031629,
+      "per_gene": {
+        "n": 1000,
+        "median": 0.13815549366427216,
+        "q25": 0.07389521346172011,
+        "q75": 0.24466131227007565,
+        "positive_fraction": 0.924,
+        "gt_0_3_fraction": 0.17,
+        "gt_0_5_fraction": 0.026
+      },
+      "per_cell": {
+        "n": 1000,
+        "median": 0.4891119930385578,
+        "q25": 0.3634498687846305,
+        "q75": 0.5734171363003335,
+        "positive_fraction": 0.999,
+        "gt_0_3_fraction": 0.833,
+        "gt_0_5_fraction": 0.462
+      },
+      "mitochondrial_targets": 11,
+      "elapsed_seconds": 3.881230592727661,
+      "per_class": {
+        "B cell": {
+          "n": 997,
+          "median": 0.11335168828108612,
+          "q25": 0.014434803908894813,
+          "q75": 0.20866132779300686,
+          "positive_fraction": 0.7743229689067201,
+          "gt_0_3_fraction": 0.10030090270812438,
+          "gt_0_5_fraction": 0.012036108324974924
+        },
+        "T cell": {
+          "n": 1000,
+          "median": 0.10635944022708829,
+          "q25": 0.030891017273587357,
+          "q75": 0.1781467612231428,
+          "positive_fraction": 0.803,
+          "gt_0_3_fraction": 0.066,
+          "gt_0_5_fraction": 0.004
+        },
+        "Myeloid cell": {
+          "n": 999,
+          "median": 0.09574289174322526,
+          "q25": 0.03177057865063207,
+          "q75": 0.1801278881103846,
+          "positive_fraction": 0.8388388388388388,
+          "gt_0_3_fraction": 0.1031031031031031,
+          "gt_0_5_fraction": 0.018018018018018018
+        }
+      },
+      "test_groups": {
+        "SG_18c3f04862545b97": 200,
+        "SG_8d679bd2aa39942b": 200,
+        "SG_9e08fd280f7f4e70": 200,
+        "SG_b7844de17fb1f339": 200,
+        "SG_e11e9ec583df090f": 200
+      },
+      "mitochondrial_target_names": [
+        "MT-CYB",
+        "MT-CO2",
+        "MT-ND2",
+        "MT-CO3",
+        "MT-ND5",
+        "MT-ND1",
+        "MT-ND4",
+        "MT-ND4L",
+        "MT-ATP8",
+        "MT-ATP6",
+        "MT-ND3"
+      ]
+    },
+    "leaky_random": {
+      "condition": "leaky_random",
+      "n_train": 1200,
+      "n_validation": 400,
+      "n_test": 1000,
+      "n_atac_features": 10000,
+      "n_rna_targets": 1000,
+      "alpha": 1.0,
+      "validation_grid": [
+        {
+          "alpha": 1.0,
+          "validation_mse": 0.8986156303352905
+        },
+        {
+          "alpha": 10.0,
+          "validation_mse": 0.8986394726460782
+        },
+        {
+          "alpha": 100.0,
+          "validation_mse": 0.898877878582665
+        },
+        {
+          "alpha": 1000.0,
+          "validation_mse": 0.9012535937451808
+        }
+      ],
+      "test_mse": 0.8633918531952136,
+      "per_gene": {
+        "n": 1000,
+        "median": 0.33050430128036956,
+        "q25": 0.25483632022776936,
+        "q75": 0.4393407463610051,
+        "positive_fraction": 1.0,
+        "gt_0_3_fraction": 0.583,
+        "gt_0_5_fraction": 0.153
+      },
+      "per_cell": {
+        "n": 1000,
+        "median": 0.5641692020934779,
+        "q25": 0.5063813494358836,
+        "q75": 0.6388527376860897,
+        "positive_fraction": 1.0,
+        "gt_0_3_fraction": 0.992,
+        "gt_0_5_fraction": 0.772
+      },
+      "mitochondrial_targets": 12,
+      "elapsed_seconds": 3.7937684059143066,
+      "per_class": {
+        "B cell": {
+          "n": 999,
+          "median": 0.2503458357457879,
+          "q25": 0.1289801364202191,
+          "q75": 0.38738777135196806,
+          "positive_fraction": 0.948948948948949,
+          "gt_0_3_fraction": 0.3953953953953954,
+          "gt_0_5_fraction": 0.13313313313313313
+        },
+        "T cell": {
+          "n": 1000,
+          "median": 0.3008202811245638,
+          "q25": 0.22153827422422334,
+          "q75": 0.4075439265888907,
+          "positive_fraction": 0.999,
+          "gt_0_3_fraction": 0.502,
+          "gt_0_5_fraction": 0.13
+        },
+        "Myeloid cell": {
+          "n": 1000,
+          "median": 0.21155001087065906,
+          "q25": 0.127922848967017,
+          "q75": 0.32767557832492095,
+          "positive_fraction": 0.985,
+          "gt_0_3_fraction": 0.301,
+          "gt_0_5_fraction": 0.042
+        }
+      },
+      "test_groups": {
+        "SG_12f1f3a52308465b": 86,
+        "SG_18c3f04862545b97": 88,
+        "SG_49cc13478759df0b": 70,
+        "SG_67155ce2589e8ef9": 67,
+        "SG_6a51fb1139079b0b": 65,
+        "SG_8d679bd2aa39942b": 85,
+        "SG_9e08fd280f7f4e70": 84,
+        "SG_b7844de17fb1f339": 73,
+        "SG_b87bf56f3cc4945d": 72,
+        "SG_cc65ce1bb9b22465": 74,
+        "SG_e11e9ec583df090f": 76,
+        "SG_ef1136a0549d125c": 160
+      },
+      "mitochondrial_target_names": [
+        "MT-CO1",
+        "MT-CYB",
+        "MT-CO2",
+        "MT-CO3",
+        "MT-ND5",
+        "MT-ND2",
+        "MT-ND1",
+        "MT-ATP6",
+        "MT-ND4",
+        "MT-ND3",
+        "MT-ND4L",
+        "MT-ATP8"
+      ]
+    }
+  }
+}
