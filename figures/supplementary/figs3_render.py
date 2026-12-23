@@ -157,17 +157,29 @@ def s2():
         yy=.088-i*.013
         fig.text(.05,yy,r.group.replace("_"," "),size=6.6)
         fig.text(.445,yy,f"{r.removed_cells:,}/{r.source_cells:,}  ({r.removed_percent:.2f}%)",size=6.4,ha="right")
-    checks=read("R6_pairing_56_library_checks")
-    assert checks.passed.all() and checks.current_count_rows_exactly_match_original.all()
-    assert checks.rna_rows_verified.equals(checks.atac_rows_verified) and checks.rna_rows_verified.sum()==307856
-    methods=checks.groupby("method").agg(libraries=("dataset_id","size"),source_rows=("rna_rows_verified","sum"),retained=("cells_retained","sum"))
-    fig.text(.51,.203,"Initial audit: RNA and ATAC row hashes in 56 libraries",size=7.4,weight="bold")
-    for x,heading in [(.51,"Pairing method"),(.825,"Libs"),(.952,"Source cells")]:fig.text(x,.179,heading,ha="left" if x==.51 else "right",size=6.5,color=MUTED)
-    for i,(key,name) in enumerate([("same_Seurat_object_exact_cell_ids","Original Seurat object"),("ARC_whitelist_mapping_then_intersection","ARC whitelist mapping"),("exact_full_cell_id_intersection_then_reorder","Intersection and reorder")]):
-        y0=.158-i*.022
-        fig.text(.51,y0,name,size=7);fig.text(.825,y0,str(methods.at[key,"libraries"]),ha="right",size=7)
-        fig.text(.952,y0,f'{methods.at[key,"source_rows"]:,}',ha="right",size=7)
-    fig.text(.51,.079,"307,856 source cells  ·  100% SHA256 agreement",size=7.2,color=TEAL,weight="bold")
+    checks56=read("R6_pairing_56_library_checks")
+    checks28=pd.read_csv(PAPER/"Table_S2A_joint_source_row_checks.tsv",sep="\t")
+    assert checks56.passed.all() and checks56.current_count_rows_exactly_match_original.all()
+    assert checks56.rna_rows_verified.equals(checks56.atac_rows_verified) and checks56.rna_rows_verified.sum()==307856
+    assert (checks28.status=="passed").all() and checks28.rna_rows.sum()==106685
+    m56=checks56.groupby("method").agg(libraries=("dataset_id","size"),source_rows=("rna_rows_verified","sum"))
+    m28=checks28.groupby("method").agg(libraries=("dataset_id","size"),source_rows=("rna_rows","sum"))
+    methods=pd.concat([m56,m28]).groupby(level=0).sum()
+    assert methods.libraries.sum()==84 and methods.source_rows.sum()==414541
+    fig.text(.51,.206,"Source-row SHA256 audit (84 libraries · 5 workflows)",size=7.3,weight="bold")
+    for x,heading in [(.51,"Pairing workflow"),(.825,"Libs"),(.952,"QC-passed cells")]:fig.text(x,.184,heading,ha="left" if x==.51 else "right",size=6.4,color=MUTED)
+    wf_rows=[
+        ("same_Seurat_object_exact_cell_ids","Joint Seurat object"),
+        ("same_joint_matrix_barcode_axis","Joint matrix barcode axis"),
+        ("same_barcode_on_joint_source_axis","Shared source barcode axis"),
+        ("ARC_whitelist_mapping_then_intersection","ARC whitelist mapping"),
+        ("exact_full_cell_id_intersection_then_reorder","Full-ID intersection & reorder"),
+    ]
+    for i,(key,name) in enumerate(wf_rows):
+        y0=.164-i*.0195
+        fig.text(.51,y0,name,size=6.7);fig.text(.825,y0,str(int(methods.at[key,"libraries"])),ha="right",size=6.7)
+        fig.text(.952,y0,f'{int(methods.at[key,"source_rows"]):,}',ha="right",size=6.7)
+    fig.text(.51,.058,"84 libraries · 414,541 QC-passed cells · 100% SHA256 match",size=7.0,color=TEAL,weight="bold")
     save(fig,2,"Figure_S2_paired_count_QC",{"S2A_material_quantiles":pd.DataFrame(boxes,columns=["metric","material","stage","libraries","p05","q25","median","q75","p95"]),
          "S2B_species_medians":agg.join(lib.rename("libraries"),on="species").reset_index(),"S2C_thresholds":totals.reset_index(),"S2C_largest_fractions":top,"S2C_pairing_checks":methods.reset_index()})
 
